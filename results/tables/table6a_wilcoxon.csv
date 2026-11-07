@@ -1,0 +1,13 @@
+,Protocol,Comparison,Pairs,Mean diff (pp),Wins/Ties/Losses,p (Wilcoxon),p (Holm)
+0,Linear probe,PRBD-MAE vs ImageNet-MAE,16,2.55,14/1/1,0.0026,0.0179
+1,Linear probe,PRBD-MAE vs Supervised ViT-B/16,16,8.68,16/0/0,0.0004,0.0048
+2,Linear probe,PRBD-MAE vs ResNet-50,16,13.38,16/0/0,0.0,0.0004
+3,Linear probe,PRBD-MAE vs ConvNeXt-T,16,3.98,14/0/2,0.0021,0.0167
+4,k-NN (k=20),PRBD-MAE vs ImageNet-MAE,16,4.64,15/0/1,0.0005,0.0053
+5,k-NN (k=20),PRBD-MAE vs Supervised ViT-B/16,16,6.41,13/1/2,0.0018,0.016
+6,k-NN (k=20),PRBD-MAE vs ResNet-50,16,1.47,11/0/5,0.1705,0.5114
+7,k-NN (k=20),PRBD-MAE vs ConvNeXt-T,16,-0.72,6/0/10,0.5868,0.6538
+8,Full fine-tuning,PRBD-MAE vs ImageNet-MAE,18,1.73,11/0/7,0.0772,0.309
+9,Full fine-tuning,PRBD-MAE vs Supervised ViT-B/16,18,2.28,13/0/5,0.0089,0.0536
+10,Full fine-tuning,PRBD-MAE vs ResNet-50,18,-0.32,8/0/10,0.3269,0.6538
+11,Full fine-tuning,PRBD-MAE vs ConvNeXt-T,18,-1.31,4/1/13,0.0157,0.0786

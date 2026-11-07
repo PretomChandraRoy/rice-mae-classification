@@ -1,0 +1,4 @@
+,Accuracy (%),Accuracy (%),Accuracy (%),Macro-F1 (%),Macro-F1 (%),Macro-F1 (%),Seeds,Seeds,Seeds,leaky minus clean (pp),augsplit minus clean (pp)
+,clean,leaky,augsplit,clean,leaky,augsplit,clean,leaky,augsplit,,
+PRBD-MAE (ours),96.32 ± 0.14,98.16 ± 0.81,97.54 ± 0.40,96.29 ± 0.16,98.15 ± 0.81,97.53 ± 0.41,3,3,3,+1.84 ± 0.77,+1.22 ± 0.47
+Supervised ViT-B/16,95.07 ± 0.52,99.16 ± 0.38,98.29 ± 0.71,94.99 ± 0.55,99.16 ± 0.39,98.29 ± 0.70,3,3,3,+4.09 ± 0.63,+3.22 ± 1.06

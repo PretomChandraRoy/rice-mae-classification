@@ -1,0 +1,12 @@
+Variety,train,val,test,originals,grain groups,augmented (not used for splits)
+Aush,120,40,40,200,200,800
+BR-28,122,39,39,200,198,800
+BR-29,120,41,39,200,200,800
+Beroi,120,40,40,200,200,800
+Chinigura,118,40,42,200,200,800
+Ghee Bhog,120,40,40,200,200,800
+Katari Najir,122,39,39,200,200,800
+Katari Siddho,118,41,41,200,200,800
+Miniket,121,39,40,200,200,800
+Swarna,120,41,39,200,200,800
+Total,1201,400,399,2000,1998,8000

@@ -1,0 +1,17 @@
+# Notebook outputs and caches
+outputs/
+prbd_mae_outputs*/
+prbd_cache/
+prbd_lib.py
+*.zip
+*.pt
+*.pth
+*.npy
+
+# Data (PRBD is not redistributed here)
+data/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

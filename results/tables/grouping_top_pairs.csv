@@ -1,0 +1,501 @@
+variety,file_a,file_b,similarity,file_number_gap,linked
+BR-28,processed_S20250311_0145,processed_S20250311_0146,0.9943,1,True
+BR-28,processed_S20250312_0148,processed_S20250312_0150,0.9763,2,True
+Swarna,processed_S20250322_0082,processed_S20250322_0156,0.9697,74,False
+Swarna,processed_S20250322_0018,processed_S20250322_0165,0.968,147,False
+Swarna,processed_S20250322_0019,processed_S20250322_0180,0.9678,161,False
+Swarna,processed_S20250322_0127,processed_S20250322_0134,0.9674,7,False
+Swarna,processed_S20250322_0051,processed_S20250322_0143,0.967,92,False
+Swarna,processed_S20250322_0052,processed_S20250322_0105,0.9651,53,False
+Ghee Bhog,processed_S20250323_0023,processed_S20250323_0105,0.9649,82,False
+Swarna,processed_S20250322_0051,processed_S20250322_0095,0.9647,44,False
+Swarna,processed_S20250322_0055,processed_S20250322_0072,0.9643,17,False
+Swarna,processed_S20250322_0134,processed_S20250322_0171,0.9637,37,False
+Swarna,processed_S20250322_0121,processed_S20250322_0135,0.9632,14,False
+Swarna,processed_S20250322_0040,processed_S20250322_0174,0.963,134,False
+Swarna,processed_S20250322_0102,processed_S20250322_0176,0.9629,74,False
+Swarna,processed_S20250322_0066,processed_S20250322_0146,0.9622,80,False
+Miniket,processed_S20250423_0148,processed_S20250423_0203,0.962,55,False
+Swarna,processed_S20250322_0016,processed_S20250322_0096,0.9619,80,False
+Swarna,processed_S20250322_0148,processed_S20250322_0159,0.9619,11,False
+Katari Siddho,processed_S20250323_0090,processed_S20250323_0156,0.9617,66,False
+Chinigura,processed_S20250423_0045,processed_S20250423_0097,0.9616,52,False
+Swarna,processed_S20250322_0095,processed_S20250322_0148,0.9613,53,False
+Swarna,processed_S20250322_0092,processed_S20250322_0153,0.961,61,False
+Swarna,processed_S20250322_0075,processed_S20250322_0152,0.961,77,False
+Swarna,processed_S20250322_0126,processed_S20250322_0143,0.9608,17,False
+Miniket,processed_S20250423_0076,processed_S20250423_0127,0.9608,51,False
+Swarna,processed_S20250322_0095,processed_S20250322_0135,0.9605,40,False
+Miniket,processed_S20250423_0025,processed_S20250423_0099,0.9605,74,False
+BR-28,processed_S20250311_0232,processed_S20250312_0072,0.9604,160,False
+Miniket,processed_S20250423_0116,processed_S20250423_0152,0.9602,36,False
+Miniket,processed_S20250423_0152,processed_S20250423_0181,0.9601,29,False
+Swarna,processed_S20250322_0013,processed_S20250322_0180,0.96,167,False
+Miniket,processed_S20250423_0157,processed_S20250423_0181,0.96,24,False
+Swarna,processed_S20250322_0017,processed_S20250322_0082,0.9599,65,False
+Miniket,processed_S20250423_0051,processed_S20250423_0148,0.9599,97,False
+Katari Najir,processed_S20250325_0082,processed_S20250325_0094,0.9598,12,False
+Katari Siddho,processed_S20250323_0077,processed_S20250323_0155,0.9598,78,False
+Swarna,processed_S20250322_0152,processed_S20250322_0174,0.9596,22,False
+Miniket,processed_S20250423_0124,processed_S20250423_0152,0.9595,28,False
+Katari Siddho,processed_S20250323_0005,processed_S20250323_0155,0.9594,150,False
+Swarna,processed_S20250322_0017,processed_S20250322_0108,0.9593,91,False
+BR-28,processed_S20250312_0073,processed_S20250312_0290,0.9593,217,False
+Ghee Bhog,processed_S20250323_0057,processed_S20250323_0097,0.9592,40,False
+Swarna,processed_S20250322_0075,processed_S20250322_0135,0.9592,60,False
+Swarna,processed_S20250322_0031,processed_S20250322_0095,0.9591,64,False
+Swarna,processed_S20250322_0047,processed_S20250322_0109,0.9591,62,False
+Swarna,processed_S20250322_0049,processed_S20250322_0124,0.9591,75,False
+Swarna,processed_S20250322_0122,processed_S20250322_0163,0.959,41,False
+Swarna,processed_S20250322_0046,processed_S20250322_0074,0.959,28,False
+Ghee Bhog,processed_S20250323_0027,processed_S20250323_0188,0.959,161,False
+Swarna,processed_S20250322_0108,processed_S20250322_0152,0.959,44,False
+Katari Siddho,processed_S20250323_0162,processed_S20250323_0168,0.959,6,False
+Swarna,processed_S20250322_0017,processed_S20250322_0134,0.959,117,False
+Katari Siddho,processed_S20250323_0003,processed_S20250323_0165,0.9589,162,False
+Swarna,processed_S20250322_0018,processed_S20250322_0117,0.9589,99,False
+Swarna,processed_S20250322_0124,processed_S20250322_0182,0.9588,58,False
+Katari Siddho,processed_S20250323_0047,processed_S20250323_0140,0.9588,93,False
+Swarna,processed_S20250322_0096,processed_S20250322_0152,0.9586,56,False
+Katari Siddho,processed_S20250323_0008,processed_S20250323_0099,0.9586,91,False
+Ghee Bhog,processed_S20250323_0026,processed_S20250323_0031,0.9585,5,False
+Katari Siddho,processed_S20250323_0131,processed_S20250323_0150,0.9584,19,False
+Miniket,processed_S20250423_0103,processed_S20250423_0142,0.9584,39,False
+Katari Siddho,processed_S20250323_0097,processed_S20250323_0141,0.9583,44,False
+Aush,processed_S20250325_0155,processed_S20250325_0165,0.9582,10,False
+Katari Siddho,processed_S20250323_0048,processed_S20250323_0140,0.9582,92,False
+Ghee Bhog,processed_S20250323_0026,processed_S20250323_0125,0.958,99,False
+Swarna,processed_S20250322_0089,processed_S20250322_0164,0.9579,75,False
+Katari Siddho,processed_S20250323_0162,processed_S20250323_0182,0.9578,20,False
+Swarna,processed_S20250322_0122,processed_S20250322_0140,0.9577,18,False
+Swarna,processed_S20250322_0014,processed_S20250322_0109,0.9576,95,False
+Miniket,processed_S20250423_0036,processed_S20250423_0103,0.9576,67,False
+Swarna,processed_S20250322_0013,processed_S20250322_0095,0.9575,82,False
+Swarna,processed_S20250322_0077,processed_S20250322_0135,0.9575,58,False
+Miniket,processed_S20250423_0129,processed_S20250423_0191,0.9574,62,False
+Miniket,processed_S20250423_0077,processed_S20250423_0205,0.9574,128,False
+Ghee Bhog,processed_S20250323_0106,processed_S20250323_0168,0.9574,62,False
+Swarna,processed_S20250322_0082,processed_S20250322_0095,0.9573,13,False
+Swarna,processed_S20250322_0075,processed_S20250322_0103,0.9572,28,False
+Miniket,processed_S20250423_0032,processed_S20250423_0097,0.9572,65,False
+Swarna,processed_S20250322_0044,processed_S20250322_0047,0.9572,3,False
+Miniket,processed_S20250423_0007,processed_S20250423_0023,0.9571,16,False
+Katari Siddho,processed_S20250323_0116,processed_S20250323_0147,0.957,31,False
+Chinigura,processed_S20250423_0048,processed_S20250423_0130,0.957,82,False
+Miniket,processed_S20250423_0146,processed_S20250423_0148,0.957,2,False
+Katari Siddho,processed_S20250323_0155,processed_S20250323_0182,0.957,27,False
+Chinigura,processed_S20250423_0187,processed_S20250423_0195,0.9569,8,False
+Swarna,processed_S20250322_0047,processed_S20250322_0135,0.9569,88,False
+Swarna,processed_S20250322_0033,processed_S20250322_0061,0.9569,28,False
+Katari Siddho,processed_S20250323_0096,processed_S20250323_0171,0.9569,75,False
+Chinigura,processed_S20250423_0021,processed_S20250423_0121,0.9568,100,False
+Swarna,processed_S20250322_0083,processed_S20250322_0130,0.9567,47,False
+Miniket,processed_S20250423_0122,processed_S20250423_0141,0.9567,19,False
+Miniket,processed_S20250423_0021,processed_S20250423_0202,0.9567,181,False
+Ghee Bhog,processed_S20250323_0099,processed_S20250323_0158,0.9566,59,False
+Swarna,processed_S20250322_0025,processed_S20250322_0132,0.9566,107,False
+Miniket,processed_S20250423_0184,processed_S20250423_0198,0.9565,14,False
+Swarna,processed_S20250322_0049,processed_S20250322_0177,0.9565,128,False
+Swarna,processed_S20250322_0082,processed_S20250322_0098,0.9565,16,False
+Miniket,processed_S20250423_0077,processed_S20250423_0090,0.9564,13,False
+Ghee Bhog,processed_S20250323_0038,processed_S20250323_0156,0.9564,118,False
+BR-28,processed_S20250312_0024,processed_S20250312_0209,0.9563,185,False
+Ghee Bhog,processed_S20250323_0099,processed_S20250323_0107,0.9563,8,False
+Katari Siddho,processed_S20250323_0114,processed_S20250323_0135,0.9563,21,False
+Miniket,processed_S20250423_0104,processed_S20250423_0152,0.9562,48,False
+Miniket,processed_S20250423_0036,processed_S20250423_0182,0.9562,146,False
+Swarna,processed_S20250322_0134,processed_S20250322_0165,0.9562,31,False
+Miniket,processed_S20250423_0090,processed_S20250423_0125,0.9561,35,False
+BR-28,processed_S20250311_0148,processed_S20250312_0143,0.9561,5,False
+Swarna,processed_S20250322_0134,processed_S20250322_0174,0.9561,40,False
+Swarna,processed_S20250322_0140,processed_S20250322_0174,0.9561,34,False
+Swarna,processed_S20250322_0134,processed_S20250322_0135,0.9561,1,False
+Swarna,processed_S20250322_0105,processed_S20250322_0150,0.9561,45,False
+Swarna,processed_S20250322_0072,processed_S20250322_0171,0.9561,99,False
+Miniket,processed_S20250423_0076,processed_S20250423_0201,0.956,125,False
+Chinigura,processed_S20250423_0012,processed_S20250423_0017,0.956,5,False
+Swarna,processed_S20250322_0075,processed_S20250322_0129,0.956,54,False
+Miniket,processed_S20250423_0141,processed_S20250423_0175,0.956,34,False
+Chinigura,processed_S20250423_0022,processed_S20250423_0187,0.9559,165,False
+Katari Siddho,processed_S20250323_0008,processed_S20250323_0113,0.9559,105,False
+Miniket,processed_S20250423_0060,processed_S20250423_0127,0.9559,67,False
+Miniket,processed_S20250423_0080,processed_S20250423_0130,0.9559,50,False
+Katari Siddho,processed_S20250323_0004,processed_S20250323_0091,0.9558,87,False
+Katari Siddho,processed_S20250323_0003,processed_S20250323_0104,0.9558,101,False
+Swarna,processed_S20250322_0047,processed_S20250322_0089,0.9558,42,False
+Swarna,processed_S20250322_0095,processed_S20250322_0143,0.9558,48,False
+Miniket,processed_S20250423_0063,processed_S20250423_0080,0.9557,17,False
+Ghee Bhog,processed_S20250323_0046,processed_S20250323_0069,0.9557,23,False
+Miniket,processed_S20250423_0002,processed_S20250423_0037,0.9557,35,False
+Miniket,processed_S20250423_0093,processed_S20250423_0165,0.9556,72,False
+Ghee Bhog,processed_S20250323_0101,processed_S20250323_0133,0.9556,32,False
+Swarna,processed_S20250322_0082,processed_S20250322_0135,0.9555,53,False
+Ghee Bhog,processed_S20250323_0097,processed_S20250323_0216,0.9555,119,False
+Swarna,processed_S20250322_0098,processed_S20250322_0147,0.9555,49,False
+BR-29,processed_S20250323_0021,processed_S20250323_0207,0.9555,186,False
+Swarna,processed_S20250322_0079,processed_S20250322_0132,0.9554,53,False
+Miniket,processed_S20250423_0023,processed_S20250423_0160,0.9553,137,False
+Katari Siddho,processed_S20250323_0077,processed_S20250323_0125,0.9552,48,False
+Swarna,processed_S20250322_0019,processed_S20250322_0072,0.9552,53,False
+Ghee Bhog,processed_S20250323_0170,processed_S20250323_0216,0.9552,46,False
+Swarna,processed_S20250322_0129,processed_S20250322_0152,0.9552,23,False
+Swarna,processed_S20250322_0101,processed_S20250322_0152,0.9552,51,False
+Swarna,processed_S20250322_0077,processed_S20250322_0156,0.9552,79,False
+Swarna,processed_S20250322_0121,processed_S20250322_0132,0.9551,11,False
+BR-28,processed_S20250312_0281,processed_S20250312_0290,0.9551,9,False
+Swarna,processed_S20250322_0032,processed_S20250322_0072,0.9551,40,False
+BR-29,processed_S20250323_0202,processed_S20250323_0204,0.955,2,False
+Miniket,processed_S20250423_0042,processed_S20250423_0044,0.955,2,False
+Miniket,processed_S20250423_0141,processed_S20250423_0152,0.955,11,False
+Swarna,processed_S20250322_0122,processed_S20250322_0167,0.9549,45,False
+Chinigura,processed_S20250423_0053,processed_S20250423_0195,0.9549,142,False
+Ghee Bhog,processed_S20250323_0155,processed_S20250323_0168,0.9549,13,False
+Swarna,processed_S20250322_0135,processed_S20250322_0215,0.9549,80,False
+Swarna,processed_S20250322_0072,processed_S20250322_0164,0.9549,92,False
+Katari Siddho,processed_S20250323_0166,processed_S20250323_0177,0.9549,11,False
+Miniket,processed_S20250423_0025,processed_S20250423_0068,0.9548,43,False
+Katari Siddho,processed_S20250323_0003,processed_S20250323_0005,0.9548,2,False
+Miniket,processed_S20250423_0002,processed_S20250423_0044,0.9548,42,False
+BR-29,processed_S20250323_0013,processed_S20250323_0023,0.9547,10,False
+Swarna,processed_S20250322_0129,processed_S20250322_0134,0.9547,5,False
+Miniket,processed_S20250423_0152,processed_S20250423_0168,0.9547,16,False
+Miniket,processed_S20250423_0146,processed_S20250423_0158,0.9547,12,False
+BR-28,processed_S20250311_0221,processed_S20250312_0142,0.9547,79,False
+Swarna,processed_S20250322_0174,processed_S20250322_0214,0.9546,40,False
+Miniket,processed_S20250423_0011,processed_S20250423_0089,0.9545,78,False
+Miniket,processed_S20250423_0122,processed_S20250423_0180,0.9545,58,False
+Katari Siddho,processed_S20250323_0083,processed_S20250323_0140,0.9544,57,False
+Miniket,processed_S20250423_0125,processed_S20250423_0127,0.9544,2,False
+Ghee Bhog,processed_S20250323_0099,processed_S20250323_0204,0.9543,105,False
+BR-29,processed_S20250323_0166,processed_S20250323_0183,0.9543,17,False
+Katari Najir,processed_S20250325_0064,processed_S20250325_0193,0.9543,129,False
+Chinigura,processed_S20250423_0017,processed_S20250423_0028,0.9543,11,False
+Chinigura,processed_S20250423_0012,processed_S20250423_0097,0.9543,85,False
+Chinigura,processed_S20250423_0042,processed_S20250423_0076,0.9542,34,False
+Miniket,processed_S20250423_0103,processed_S20250423_0152,0.9542,49,False
+Beroi,processed_S20250323_0006,processed_S20250323_0045,0.9542,39,False
+Swarna,processed_S20250322_0051,processed_S20250322_0079,0.9542,28,False
+Swarna,processed_S20250322_0005,processed_S20250322_0141,0.9542,136,False
+Swarna,processed_S20250322_0016,processed_S20250322_0046,0.9541,30,False
+Swarna,processed_S20250322_0018,processed_S20250322_0108,0.9541,90,False
+Swarna,processed_S20250322_0095,processed_S20250322_0215,0.9541,120,False
+Katari Siddho,processed_S20250323_0064,processed_S20250323_0079,0.9541,15,False
+Miniket,processed_S20250423_0065,processed_S20250423_0129,0.9541,64,False
+Swarna,processed_S20250322_0013,processed_S20250322_0211,0.9541,198,False
+Miniket,processed_S20250423_0007,processed_S20250423_0118,0.954,111,False
+Miniket,processed_S20250423_0031,processed_S20250423_0052,0.954,21,False
+Katari Najir,processed_S20250325_0094,processed_S20250325_0108,0.9539,14,False
+Swarna,processed_S20250322_0117,processed_S20250322_0152,0.9539,35,False
+Swarna,processed_S20250322_0134,processed_S20250322_0146,0.9538,12,False
+Swarna,processed_S20250322_0095,processed_S20250322_0156,0.9538,61,False
+Katari Siddho,processed_S20250323_0137,processed_S20250323_0224,0.9537,87,False
+Miniket,processed_S20250423_0051,processed_S20250423_0203,0.9537,152,False
+Miniket,processed_S20250423_0032,processed_S20250423_0056,0.9537,24,False
+Miniket,processed_S20250423_0053,processed_S20250423_0125,0.9537,72,False
+Ghee Bhog,processed_S20250323_0106,processed_S20250323_0157,0.9536,51,False
+Miniket,processed_S20250423_0146,processed_S20250423_0203,0.9536,57,False
+Swarna,processed_S20250322_0096,processed_S20250322_0150,0.9536,54,False
+Swarna,processed_S20250322_0115,processed_S20250322_0147,0.9535,32,False
+Swarna,processed_S20250322_0047,processed_S20250322_0159,0.9535,112,False
+BR-28,processed_S20250311_0157,processed_S20250311_0217,0.9535,60,False
+Miniket,processed_S20250423_0037,processed_S20250423_0044,0.9535,7,False
+Miniket,processed_S20250423_0103,processed_S20250423_0122,0.9535,19,False
+Swarna,processed_S20250322_0134,processed_S20250322_0152,0.9535,18,False
+Swarna,processed_S20250322_0135,processed_S20250322_0160,0.9535,25,False
+Swarna,processed_S20250322_0105,processed_S20250322_0132,0.9534,27,False
+Swarna,processed_S20250322_0096,processed_S20250322_0105,0.9534,9,False
+Miniket,processed_S20250423_0098,processed_S20250423_0148,0.9534,50,False
+Swarna,processed_S20250322_0095,processed_S20250322_0096,0.9534,1,False
+Miniket,processed_S20250423_0023,processed_S20250423_0201,0.9534,178,False
+Swarna,processed_S20250322_0055,processed_S20250322_0105,0.9534,50,False
+Miniket,processed_S20250423_0092,processed_S20250423_0201,0.9533,109,False
+Miniket,processed_S20250423_0181,processed_S20250423_0189,0.9533,8,False
+Swarna,processed_S20250322_0143,processed_S20250322_0180,0.9533,37,False
+Katari Siddho,processed_S20250323_0162,processed_S20250323_0201,0.9533,39,False
+Swarna,processed_S20250322_0165,processed_S20250322_0215,0.9533,50,False
+BR-28,processed_S20250312_0191,processed_S20250312_0222,0.9532,31,False
+Swarna,processed_S20250322_0095,processed_S20250322_0098,0.9532,3,False
+Swarna,processed_S20250322_0093,processed_S20250322_0097,0.9532,4,False
+BR-28,processed_S20250311_0148,processed_S20250311_0240,0.9531,92,False
+Swarna,processed_S20250322_0140,processed_S20250322_0163,0.9531,23,False
+Swarna,processed_S20250322_0143,processed_S20250322_0146,0.9531,3,False
+Katari Siddho,processed_S20250323_0149,processed_S20250323_0155,0.9531,6,False
+Katari Siddho,processed_S20250323_0004,processed_S20250323_0149,0.9531,145,False
+Miniket,processed_S20250423_0070,processed_S20250423_0203,0.9531,133,False
+Swarna,processed_S20250322_0016,processed_S20250322_0135,0.9531,119,False
+Swarna,processed_S20250322_0098,processed_S20250322_0124,0.953,26,False
+Ghee Bhog,processed_S20250323_0044,processed_S20250323_0160,0.953,116,False
+Swarna,processed_S20250322_0020,processed_S20250322_0044,0.953,24,False
+Miniket,processed_S20250423_0129,processed_S20250423_0175,0.953,46,False
+Swarna,processed_S20250322_0098,processed_S20250322_0156,0.9529,58,False
+Miniket,processed_S20250423_0170,processed_S20250423_0189,0.9529,19,False
+Swarna,processed_S20250322_0047,processed_S20250322_0075,0.9528,28,False
+Katari Siddho,processed_S20250323_0095,processed_S20250323_0150,0.9528,55,False
+Swarna,processed_S20250322_0030,processed_S20250322_0072,0.9528,42,False
+Miniket,processed_S20250423_0052,processed_S20250423_0068,0.9528,16,False
+Swarna,processed_S20250322_0040,processed_S20250322_0214,0.9528,174,False
+Swarna,processed_S20250322_0072,processed_S20250322_0132,0.9528,60,False
+Katari Siddho,processed_S20250323_0114,processed_S20250323_0155,0.9528,41,False
+Swarna,processed_S20250322_0095,processed_S20250322_0105,0.9528,10,False
+Swarna,processed_S20250322_0095,processed_S20250322_0114,0.9527,19,False
+Katari Siddho,processed_S20250323_0149,processed_S20250323_0162,0.9527,13,False
+Swarna,processed_S20250322_0117,processed_S20250322_0127,0.9527,10,False
+Miniket,processed_S20250423_0043,processed_S20250423_0090,0.9527,47,False
+Miniket,processed_S20250423_0148,processed_S20250423_0190,0.9527,42,False
+Ghee Bhog,processed_S20250323_0183,processed_S20250323_0207,0.9527,24,False
+Swarna,processed_S20250322_0134,processed_S20250322_0148,0.9527,14,False
+BR-28,processed_S20250312_0073,processed_S20250312_0234,0.9527,161,False
+Miniket,processed_S20250423_0158,processed_S20250423_0176,0.9527,18,False
+Chinigura,processed_S20250423_0130,processed_S20250423_0213,0.9526,83,False
+Swarna,processed_S20250322_0051,processed_S20250322_0121,0.9526,70,False
+Miniket,processed_S20250423_0116,processed_S20250423_0186,0.9526,70,False
+Ghee Bhog,processed_S20250323_0158,processed_S20250323_0198,0.9525,40,False
+Miniket,processed_S20250423_0122,processed_S20250423_0127,0.9525,5,False
+Swarna,processed_S20250322_0072,processed_S20250322_0074,0.9525,2,False
+BR-29,processed_S20250323_0020,processed_S20250323_0180,0.9525,160,False
+Swarna,processed_S20250322_0117,processed_S20250322_0174,0.9524,57,False
+Swarna,processed_S20250322_0072,processed_S20250322_0178,0.9524,106,False
+BR-29,processed_S20250323_0029,processed_S20250323_0187,0.9523,158,False
+Swarna,processed_S20250322_0102,processed_S20250322_0119,0.9523,17,False
+Miniket,processed_S20250423_0157,processed_S20250423_0189,0.9523,32,False
+Katari Siddho,processed_S20250323_0046,processed_S20250323_0149,0.9522,103,False
+Katari Siddho,processed_S20250323_0115,processed_S20250323_0224,0.9522,109,False
+Swarna,processed_S20250322_0005,processed_S20250322_0174,0.9522,169,False
+Miniket,processed_S20250423_0106,processed_S20250423_0112,0.9522,6,False
+Miniket,processed_S20250423_0150,processed_S20250423_0189,0.9522,39,False
+Miniket,processed_S20250423_0060,processed_S20250423_0160,0.9522,100,False
+Miniket,processed_S20250423_0023,processed_S20250423_0043,0.9521,20,False
+Miniket,processed_S20250423_0091,processed_S20250423_0145,0.9521,54,False
+Swarna,processed_S20250322_0019,processed_S20250322_0146,0.9521,127,False
+Katari Siddho,processed_S20250323_0003,processed_S20250323_0163,0.9521,160,False
+Swarna,processed_S20250322_0074,processed_S20250322_0103,0.9521,29,False
+Miniket,processed_S20250423_0124,processed_S20250423_0189,0.9521,65,False
+Ghee Bhog,processed_S20250323_0008,processed_S20250323_0172,0.9521,164,False
+Swarna,processed_S20250322_0075,processed_S20250322_0174,0.952,99,False
+Miniket,processed_S20250423_0027,processed_S20250423_0083,0.952,56,False
+Miniket,processed_S20250423_0012,processed_S20250423_0032,0.952,20,False
+Swarna,processed_S20250322_0164,processed_S20250322_0215,0.952,51,False
+Swarna,processed_S20250322_0135,processed_S20250322_0152,0.952,17,False
+Katari Siddho,processed_S20250323_0096,processed_S20250323_0162,0.952,66,False
+Swarna,processed_S20250322_0093,processed_S20250322_0143,0.952,50,False
+Ghee Bhog,processed_S20250323_0042,processed_S20250323_0106,0.952,64,False
+Swarna,processed_S20250322_0164,processed_S20250322_0180,0.952,16,False
+Ghee Bhog,processed_S20250323_0100,processed_S20250323_0188,0.9519,88,False
+Swarna,processed_S20250322_0017,processed_S20250322_0171,0.9519,154,False
+Swarna,processed_S20250322_0029,processed_S20250322_0146,0.9519,117,False
+Katari Siddho,processed_S20250323_0003,processed_S20250323_0155,0.9519,152,False
+Ghee Bhog,processed_S20250323_0008,processed_S20250323_0033,0.9519,25,False
+Swarna,processed_S20250322_0012,processed_S20250322_0095,0.9519,83,False
+Swarna,processed_S20250322_0014,processed_S20250322_0113,0.9519,99,False
+Swarna,processed_S20250322_0046,processed_S20250322_0105,0.9519,59,False
+Katari Siddho,processed_S20250323_0140,processed_S20250323_0176,0.9519,36,False
+Katari Siddho,processed_S20250323_0096,processed_S20250323_0136,0.9519,40,False
+BR-28,processed_S20250312_0221,processed_S20250312_0291,0.9519,70,False
+Swarna,processed_S20250322_0007,processed_S20250322_0117,0.9519,110,False
+Miniket,processed_S20250423_0023,processed_S20250423_0127,0.9518,104,False
+Miniket,processed_S20250423_0053,processed_S20250423_0127,0.9518,74,False
+Swarna,processed_S20250322_0121,processed_S20250322_0211,0.9518,90,False
+Swarna,processed_S20250322_0072,processed_S20250322_0121,0.9518,49,False
+Miniket,processed_S20250423_0045,processed_S20250423_0096,0.9518,51,False
+BR-29,processed_S20250323_0128,processed_S20250323_0197,0.9518,69,False
+Miniket,processed_S20250423_0040,processed_S20250423_0065,0.9518,25,False
+Swarna,processed_S20250322_0114,processed_S20250322_0146,0.9518,32,False
+Swarna,processed_S20250322_0029,processed_S20250322_0129,0.9517,100,False
+Miniket,processed_S20250423_0063,processed_S20250423_0200,0.9517,137,False
+Swarna,processed_S20250322_0012,processed_S20250322_0174,0.9517,162,False
+Miniket,processed_S20250423_0142,processed_S20250423_0155,0.9517,13,False
+Miniket,processed_S20250423_0175,processed_S20250423_0181,0.9516,6,False
+Katari Najir,processed_S20250325_0076,processed_S20250325_0151,0.9516,75,False
+Swarna,processed_S20250322_0080,processed_S20250322_0082,0.9516,2,False
+Katari Siddho,processed_S20250323_0099,processed_S20250323_0175,0.9516,76,False
+Swarna,processed_S20250322_0031,processed_S20250322_0061,0.9516,30,False
+Miniket,processed_S20250423_0032,processed_S20250423_0152,0.9516,120,False
+Katari Siddho,processed_S20250323_0131,processed_S20250323_0134,0.9516,3,False
+BR-28,processed_S20250312_0157,processed_S20250312_0190,0.9516,33,False
+Swarna,processed_S20250322_0044,processed_S20250322_0089,0.9516,45,False
+Miniket,processed_S20250423_0122,processed_S20250423_0160,0.9515,38,False
+BR-28,processed_S20250311_0148,processed_S20250312_0200,0.9515,52,False
+Swarna,processed_S20250322_0138,processed_S20250322_0209,0.9515,71,False
+Swarna,processed_S20250322_0134,processed_S20250322_0211,0.9514,77,False
+Swarna,processed_S20250322_0013,processed_S20250322_0019,0.9514,6,False
+Swarna,processed_S20250322_0041,processed_S20250322_0047,0.9514,6,False
+Ghee Bhog,processed_S20250323_0037,processed_S20250323_0146,0.9514,109,False
+Swarna,processed_S20250322_0032,processed_S20250322_0095,0.9514,63,False
+Swarna,processed_S20250322_0121,processed_S20250322_0143,0.9514,22,False
+Ghee Bhog,processed_S20250323_0036,processed_S20250323_0040,0.9514,4,False
+Swarna,processed_S20250322_0077,processed_S20250322_0081,0.9514,4,False
+Swarna,processed_S20250322_0103,processed_S20250322_0129,0.9514,26,False
+Swarna,processed_S20250322_0060,processed_S20250322_0138,0.9514,78,False
+Ghee Bhog,processed_S20250323_0037,processed_S20250323_0116,0.9514,79,False
+Swarna,processed_S20250322_0120,processed_S20250322_0164,0.9514,44,False
+Swarna,processed_S20250322_0153,processed_S20250322_0171,0.9513,18,False
+Miniket,processed_S20250423_0160,processed_S20250423_0178,0.9513,18,False
+Miniket,processed_S20250423_0116,processed_S20250423_0189,0.9513,73,False
+Swarna,processed_S20250322_0046,processed_S20250322_0134,0.9513,88,False
+Miniket,processed_S20250423_0092,processed_S20250423_0106,0.9513,14,False
+Swarna,processed_S20250322_0016,processed_S20250322_0095,0.9512,79,False
+Swarna,processed_S20250322_0013,processed_S20250322_0132,0.9512,119,False
+Miniket,processed_S20250423_0043,processed_S20250423_0161,0.9512,118,False
+Chinigura,processed_S20250423_0003,processed_S20250423_0076,0.9512,73,False
+Katari Siddho,processed_S20250323_0149,processed_S20250323_0168,0.9512,19,False
+Miniket,processed_S20250423_0103,processed_S20250423_0124,0.9512,21,False
+Swarna,processed_S20250322_0085,processed_S20250322_0095,0.9512,10,False
+Miniket,processed_S20250423_0127,processed_S20250423_0201,0.9512,74,False
+Swarna,processed_S20250322_0129,processed_S20250322_0174,0.9512,45,False
+Ghee Bhog,processed_S20250323_0017,processed_S20250323_0152,0.9512,135,False
+Swarna,processed_S20250322_0146,processed_S20250322_0147,0.9511,1,False
+Swarna,processed_S20250322_0095,processed_S20250322_0115,0.9511,20,False
+Miniket,processed_S20250423_0077,processed_S20250423_0080,0.9511,3,False
+Swarna,processed_S20250322_0138,processed_S20250322_0140,0.9511,2,False
+Ghee Bhog,processed_S20250323_0006,processed_S20250323_0069,0.9511,63,False
+Swarna,processed_S20250322_0044,processed_S20250322_0202,0.9511,158,False
+Miniket,processed_S20250423_0081,processed_S20250423_0148,0.9511,67,False
+BR-29,processed_S20250323_0020,processed_S20250323_0207,0.9511,187,False
+Swarna,processed_S20250322_0114,processed_S20250322_0127,0.9511,13,False
+Miniket,processed_S20250423_0081,processed_S20250423_0098,0.9511,17,False
+Swarna,processed_S20250322_0083,processed_S20250322_0123,0.951,40,False
+Swarna,processed_S20250322_0048,processed_S20250322_0209,0.951,161,False
+Chinigura,processed_S20250423_0022,processed_S20250423_0213,0.951,191,False
+Katari Siddho,processed_S20250323_0031,processed_S20250323_0100,0.951,69,False
+Ghee Bhog,processed_S20250323_0099,processed_S20250323_0217,0.951,118,False
+Miniket,processed_S20250423_0168,processed_S20250423_0170,0.951,2,False
+Swarna,processed_S20250322_0047,processed_S20250322_0211,0.951,164,False
+Swarna,processed_S20250322_0095,processed_S20250322_0121,0.951,26,False
+Swarna,processed_S20250322_0079,processed_S20250322_0126,0.9509,47,False
+Miniket,processed_S20250423_0150,processed_S20250423_0152,0.9509,2,False
+Miniket,processed_S20250423_0009,processed_S20250423_0161,0.9509,152,False
+Swarna,processed_S20250322_0132,processed_S20250322_0150,0.9509,18,False
+Miniket,processed_S20250423_0025,processed_S20250423_0127,0.9509,102,False
+Miniket,processed_S20250423_0004,processed_S20250423_0181,0.9509,177,False
+Miniket,processed_S20250423_0093,processed_S20250423_0181,0.9508,88,False
+Chinigura,processed_S20250423_0024,processed_S20250423_0052,0.9508,28,False
+Swarna,processed_S20250322_0074,processed_S20250322_0200,0.9508,126,False
+Swarna,processed_S20250322_0089,processed_S20250322_0134,0.9508,45,False
+Swarna,processed_S20250322_0051,processed_S20250322_0148,0.9508,97,False
+Swarna,processed_S20250322_0095,processed_S20250322_0171,0.9508,76,False
+Chinigura,processed_S20250423_0038,processed_S20250423_0045,0.9508,7,False
+Swarna,processed_S20250322_0114,processed_S20250322_0134,0.9508,20,False
+Ghee Bhog,processed_S20250323_0008,processed_S20250323_0026,0.9508,18,False
+BR-28,processed_S20250312_0201,processed_S20250312_0213,0.9507,12,False
+Miniket,processed_S20250423_0037,processed_S20250423_0202,0.9507,165,False
+Chinigura,processed_S20250423_0045,processed_S20250423_0093,0.9507,48,False
+Swarna,processed_S20250322_0014,processed_S20250322_0175,0.9507,161,False
+Swarna,processed_S20250322_0062,processed_S20250322_0095,0.9507,33,False
+BR-29,processed_S20250323_0153,processed_S20250323_0166,0.9507,13,False
+Swarna,processed_S20250322_0152,processed_S20250322_0201,0.9507,49,False
+Swarna,processed_S20250322_0048,processed_S20250322_0060,0.9507,12,False
+Katari Siddho,processed_S20250323_0003,processed_S20250323_0149,0.9507,146,False
+Swarna,processed_S20250322_0033,processed_S20250322_0126,0.9507,93,False
+Ghee Bhog,processed_S20250323_0116,processed_S20250323_0217,0.9506,101,False
+Swarna,processed_S20250322_0051,processed_S20250322_0126,0.9506,75,False
+BR-29,processed_S20250323_0020,processed_S20250323_0137,0.9506,117,False
+Swarna,processed_S20250322_0072,processed_S20250322_0105,0.9506,33,False
+Swarna,processed_S20250322_0159,processed_S20250322_0173,0.9506,14,False
+Swarna,processed_S20250322_0003,processed_S20250322_0106,0.9506,103,False
+BR-28,processed_S20250312_0139,processed_S20250312_0213,0.9505,74,False
+Swarna,processed_S20250322_0047,processed_S20250322_0171,0.9505,124,False
+Swarna,processed_S20250322_0075,processed_S20250322_0077,0.9505,2,False
+Miniket,processed_S20250423_0025,processed_S20250423_0169,0.9505,144,False
+Ghee Bhog,processed_S20250323_0084,processed_S20250323_0143,0.9505,59,False
+Swarna,processed_S20250322_0052,processed_S20250322_0132,0.9504,80,False
+Miniket,processed_S20250423_0023,processed_S20250423_0122,0.9504,99,False
+Swarna,processed_S20250322_0096,processed_S20250322_0121,0.9504,25,False
+Swarna,processed_S20250322_0075,processed_S20250322_0159,0.9504,84,False
+Katari Siddho,processed_S20250323_0008,processed_S20250323_0147,0.9504,139,False
+Miniket,processed_S20250423_0037,processed_S20250423_0126,0.9503,89,False
+Swarna,processed_S20250322_0101,processed_S20250322_0108,0.9503,7,False
+Chinigura,processed_S20250423_0052,processed_S20250423_0094,0.9503,42,False
+Miniket,processed_S20250423_0080,processed_S20250423_0205,0.9503,125,False
+Miniket,processed_S20250423_0122,processed_S20250423_0201,0.9503,79,False
+Miniket,processed_S20250423_0051,processed_S20250423_0146,0.9502,95,False
+Miniket,processed_S20250423_0152,processed_S20250423_0165,0.9502,13,False
+Swarna,processed_S20250322_0171,processed_S20250322_0211,0.9502,40,False
+Swarna,processed_S20250322_0007,processed_S20250322_0171,0.9502,164,False
+Ghee Bhog,processed_S20250323_0045,processed_S20250323_0074,0.9502,29,False
+Swarna,processed_S20250322_0135,processed_S20250322_0159,0.9501,24,False
+Swarna,processed_S20250322_0127,processed_S20250322_0174,0.9501,47,False
+Miniket,processed_S20250423_0106,processed_S20250423_0145,0.9501,39,False
+BR-28,processed_S20250312_0216,processed_S20250312_0290,0.9501,74,False
+Ghee Bhog,processed_S20250323_0002,processed_S20250323_0157,0.9501,155,False
+Swarna,processed_S20250322_0017,processed_S20250322_0121,0.9501,104,False
+Ghee Bhog,processed_S20250323_0027,processed_S20250323_0177,0.9501,150,False
+Katari Siddho,processed_S20250323_0108,processed_S20250323_0156,0.9501,48,False
+Miniket,processed_S20250423_0057,processed_S20250423_0078,0.9501,21,False
+Miniket,processed_S20250423_0106,processed_S20250423_0163,0.9501,57,False
+Swarna,processed_S20250322_0074,processed_S20250322_0135,0.9501,61,False
+Beroi,processed_S20250323_0045,processed_S20250323_0190,0.95,145,False
+Miniket,processed_S20250423_0058,processed_S20250423_0189,0.95,131,False
+Chinigura,processed_S20250423_0031,processed_S20250423_0197,0.95,166,False
+Miniket,processed_S20250423_0032,processed_S20250423_0077,0.95,45,False
+Miniket,processed_S20250423_0070,processed_S20250423_0148,0.95,78,False
+Miniket,processed_S20250423_0065,processed_S20250423_0180,0.9499,115,False
+Swarna,processed_S20250322_0095,processed_S20250322_0097,0.9499,2,False
+Swarna,processed_S20250322_0115,processed_S20250322_0146,0.9499,31,False
+Swarna,processed_S20250322_0134,processed_S20250322_0139,0.9499,5,False
+Miniket,processed_S20250423_0122,processed_S20250423_0175,0.9499,53,False
+Swarna,processed_S20250322_0108,processed_S20250322_0122,0.9499,14,False
+Swarna,processed_S20250322_0017,processed_S20250322_0127,0.9499,110,False
+Miniket,processed_S20250423_0004,processed_S20250423_0142,0.9499,138,False
+Swarna,processed_S20250322_0177,processed_S20250322_0180,0.9498,3,False
+Chinigura,processed_S20250423_0045,processed_S20250423_0082,0.9498,37,False
+Miniket,processed_S20250423_0065,processed_S20250423_0165,0.9498,100,False
+BR-28,processed_S20250312_0176,processed_S20250312_0290,0.9498,114,False
+Swarna,processed_S20250322_0148,processed_S20250322_0152,0.9498,4,False
+Miniket,processed_S20250423_0103,processed_S20250423_0127,0.9498,24,False
+Miniket,processed_S20250423_0152,processed_S20250423_0175,0.9498,23,False
+Ghee Bhog,processed_S20250323_0043,processed_S20250323_0217,0.9498,174,False
+Ghee Bhog,processed_S20250323_0008,processed_S20250323_0125,0.9497,117,False
+Swarna,processed_S20250322_0049,processed_S20250322_0066,0.9497,17,False
+Swarna,processed_S20250322_0095,processed_S20250322_0159,0.9497,64,False
+Katari Najir,processed_S20250325_0001,processed_S20250325_0076,0.9497,75,False
+Katari Siddho,processed_S20250323_0004,processed_S20250323_0174,0.9496,170,False
+Ghee Bhog,processed_S20250323_0008,processed_S20250323_0031,0.9496,23,False
+Katari Siddho,processed_S20250323_0169,processed_S20250323_0230,0.9496,61,False
+Swarna,processed_S20250322_0016,processed_S20250322_0105,0.9496,89,False
+Swarna,processed_S20250322_0143,processed_S20250322_0201,0.9496,58,False
+Swarna,processed_S20250322_0096,processed_S20250322_0108,0.9496,12,False
+Swarna,processed_S20250322_0131,processed_S20250322_0135,0.9496,4,False
+Swarna,processed_S20250322_0127,processed_S20250322_0147,0.9496,20,False
+Swarna,processed_S20250322_0097,processed_S20250322_0211,0.9496,114,False
+BR-29,processed_S20250323_0149,processed_S20250323_0166,0.9496,17,False
+Swarna,processed_S20250322_0047,processed_S20250322_0150,0.9495,103,False
+Miniket,processed_S20250423_0023,processed_S20250423_0061,0.9495,38,False
+Miniket,processed_S20250423_0027,processed_S20250423_0181,0.9495,154,False
+Swarna,processed_S20250322_0005,processed_S20250322_0040,0.9495,35,False
+BR-28,processed_S20250312_0080,processed_S20250312_0290,0.9495,210,False
+Swarna,processed_S20250322_0159,processed_S20250322_0212,0.9495,53,False
+Swarna,processed_S20250322_0086,processed_S20250322_0143,0.9495,57,False
+BR-29,processed_S20250323_0005,processed_S20250323_0188,0.9494,183,False
+Ghee Bhog,processed_S20250323_0134,processed_S20250323_0204,0.9494,70,False
+Miniket,processed_S20250423_0076,processed_S20250423_0160,0.9494,84,False
+Swarna,processed_S20250322_0082,processed_S20250322_0114,0.9494,32,False
+Chinigura,processed_S20250423_0037,processed_S20250423_0182,0.9494,145,False
+Swarna,processed_S20250322_0098,processed_S20250322_0123,0.9494,25,False
+Swarna,processed_S20250322_0052,processed_S20250322_0136,0.9494,84,False
+Swarna,processed_S20250322_0121,processed_S20250322_0134,0.9494,13,False
+Miniket,processed_S20250423_0036,processed_S20250423_0043,0.9494,7,False
+Swarna,processed_S20250322_0119,processed_S20250322_0144,0.9494,25,False
+Swarna,processed_S20250322_0135,processed_S20250322_0156,0.9494,21,False
+BR-29,processed_S20250323_0020,processed_S20250323_0065,0.9494,45,False
+BR-28,processed_S20250312_0276,processed_S20250312_0283,0.9494,7,False
+Swarna,processed_S20250322_0047,processed_S20250322_0095,0.9494,48,False
+Katari Siddho,processed_S20250323_0003,processed_S20250323_0164,0.9493,161,False
+Chinigura,processed_S20250423_0022,processed_S20250423_0130,0.9493,108,False
+Swarna,processed_S20250322_0016,processed_S20250322_0047,0.9493,31,False
+Miniket,processed_S20250423_0025,processed_S20250423_0122,0.9493,97,False
+Swarna,processed_S20250322_0033,processed_S20250322_0180,0.9493,147,False
+Swarna,processed_S20250322_0019,processed_S20250322_0143,0.9493,124,False
+Ghee Bhog,processed_S20250323_0105,processed_S20250323_0139,0.9493,34,False
+Swarna,processed_S20250322_0014,processed_S20250322_0206,0.9493,192,False
+BR-29,processed_S20250323_0153,processed_S20250323_0183,0.9493,30,False
+Swarna,processed_S20250322_0077,processed_S20250322_0152,0.9493,75,False
+Chinigura,processed_S20250423_0052,processed_S20250423_0185,0.9493,133,False
+Miniket,processed_S20250423_0076,processed_S20250423_0200,0.9493,124,False
+Swarna,processed_S20250322_0100,processed_S20250322_0169,0.9493,69,False
+Miniket,processed_S20250423_0040,processed_S20250423_0135,0.9493,95,False
+Swarna,processed_S20250322_0007,processed_S20250322_0013,0.9492,6,False
+Miniket,processed_S20250423_0152,processed_S20250423_0170,0.9492,18,False
+Swarna,processed_S20250322_0019,processed_S20250322_0211,0.9492,192,False
+Katari Siddho,processed_S20250323_0140,processed_S20250323_0155,0.9492,15,False
+Swarna,processed_S20250322_0097,processed_S20250322_0150,0.9492,53,False
+Miniket,processed_S20250423_0053,processed_S20250423_0092,0.9491,39,False

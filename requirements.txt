@@ -1,0 +1,11 @@
+# Reported results: Kaggle, Python 3, PyTorch 2.11.0 (CUDA 12.8), torchvision 0.26, Transformers 5.16.1.
+# The notebook refuses to resume a run made with a different Transformers major version.
+torch>=2.1
+torchvision>=0.16
+transformers>=4.40
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow

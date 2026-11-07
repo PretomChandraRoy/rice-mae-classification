@@ -1,0 +1,2001 @@
+file,variety,label,grain_group,split
+Original_Images/Aush/processed_S20250325_0001.jpg,Aush,0,Aush/g0,train
+Original_Images/Aush/processed_S20250325_0003.jpg,Aush,0,Aush/g1,train
+Original_Images/Aush/processed_S20250325_0005.jpg,Aush,0,Aush/g2,train
+Original_Images/Aush/processed_S20250325_0006.jpg,Aush,0,Aush/g3,train
+Original_Images/Aush/processed_S20250325_0008.jpg,Aush,0,Aush/g4,val
+Original_Images/Aush/processed_S20250325_0009.jpg,Aush,0,Aush/g5,train
+Original_Images/Aush/processed_S20250325_0010.jpg,Aush,0,Aush/g6,train
+Original_Images/Aush/processed_S20250325_0011.jpg,Aush,0,Aush/g7,train
+Original_Images/Aush/processed_S20250325_0012.jpg,Aush,0,Aush/g8,train
+Original_Images/Aush/processed_S20250325_0013.jpg,Aush,0,Aush/g9,val
+Original_Images/Aush/processed_S20250325_0014.jpg,Aush,0,Aush/g10,train
+Original_Images/Aush/processed_S20250325_0016.jpg,Aush,0,Aush/g11,train
+Original_Images/Aush/processed_S20250325_0017.jpg,Aush,0,Aush/g12,train
+Original_Images/Aush/processed_S20250325_0020.jpg,Aush,0,Aush/g13,test
+Original_Images/Aush/processed_S20250325_0021.jpg,Aush,0,Aush/g14,train
+Original_Images/Aush/processed_S20250325_0023.jpg,Aush,0,Aush/g15,test
+Original_Images/Aush/processed_S20250325_0024.jpg,Aush,0,Aush/g16,train
+Original_Images/Aush/processed_S20250325_0025.jpg,Aush,0,Aush/g17,train
+Original_Images/Aush/processed_S20250325_0026.jpg,Aush,0,Aush/g18,val
+Original_Images/Aush/processed_S20250325_0027.jpg,Aush,0,Aush/g19,train
+Original_Images/Aush/processed_S20250325_0028.jpg,Aush,0,Aush/g20,train
+Original_Images/Aush/processed_S20250325_0029.jpg,Aush,0,Aush/g21,val
+Original_Images/Aush/processed_S20250325_0030.jpg,Aush,0,Aush/g22,train
+Original_Images/Aush/processed_S20250325_0031.jpg,Aush,0,Aush/g23,test
+Original_Images/Aush/processed_S20250325_0032.jpg,Aush,0,Aush/g24,train
+Original_Images/Aush/processed_S20250325_0033.jpg,Aush,0,Aush/g25,train
+Original_Images/Aush/processed_S20250325_0034.jpg,Aush,0,Aush/g26,val
+Original_Images/Aush/processed_S20250325_0035.jpg,Aush,0,Aush/g27,train
+Original_Images/Aush/processed_S20250325_0036.jpg,Aush,0,Aush/g28,test
+Original_Images/Aush/processed_S20250325_0037.jpg,Aush,0,Aush/g29,train
+Original_Images/Aush/processed_S20250325_0038.jpg,Aush,0,Aush/g30,train
+Original_Images/Aush/processed_S20250325_0039.jpg,Aush,0,Aush/g31,val
+Original_Images/Aush/processed_S20250325_0045.jpg,Aush,0,Aush/g32,test
+Original_Images/Aush/processed_S20250325_0046.jpg,Aush,0,Aush/g33,test
+Original_Images/Aush/processed_S20250325_0047.jpg,Aush,0,Aush/g34,train
+Original_Images/Aush/processed_S20250325_0048.jpg,Aush,0,Aush/g35,train
+Original_Images/Aush/processed_S20250325_0049.jpg,Aush,0,Aush/g36,train
+Original_Images/Aush/processed_S20250325_0050.jpg,Aush,0,Aush/g37,val
+Original_Images/Aush/processed_S20250325_0051.jpg,Aush,0,Aush/g38,train
+Original_Images/Aush/processed_S20250325_0052.jpg,Aush,0,Aush/g39,train
+Original_Images/Aush/processed_S20250325_0053.jpg,Aush,0,Aush/g40,test
+Original_Images/Aush/processed_S20250325_0077.jpg,Aush,0,Aush/g41,val
+Original_Images/Aush/processed_S20250325_0078.jpg,Aush,0,Aush/g42,train
+Original_Images/Aush/processed_S20250325_0079.jpg,Aush,0,Aush/g43,train
+Original_Images/Aush/processed_S20250325_0080.jpg,Aush,0,Aush/g44,train
+Original_Images/Aush/processed_S20250325_0081.jpg,Aush,0,Aush/g45,train
+Original_Images/Aush/processed_S20250325_0082.jpg,Aush,0,Aush/g46,test
+Original_Images/Aush/processed_S20250325_0083.jpg,Aush,0,Aush/g47,train
+Original_Images/Aush/processed_S20250325_0084.jpg,Aush,0,Aush/g48,val
+Original_Images/Aush/processed_S20250325_0085.jpg,Aush,0,Aush/g49,train
+Original_Images/Aush/processed_S20250325_0086.jpg,Aush,0,Aush/g50,val
+Original_Images/Aush/processed_S20250325_0087.jpg,Aush,0,Aush/g51,test
+Original_Images/Aush/processed_S20250325_0088.jpg,Aush,0,Aush/g52,train
+Original_Images/Aush/processed_S20250325_0089.jpg,Aush,0,Aush/g53,train
+Original_Images/Aush/processed_S20250325_0090.jpg,Aush,0,Aush/g54,val
+Original_Images/Aush/processed_S20250325_0091.jpg,Aush,0,Aush/g55,train
+Original_Images/Aush/processed_S20250325_0092.jpg,Aush,0,Aush/g56,train
+Original_Images/Aush/processed_S20250325_0094.jpg,Aush,0,Aush/g57,train
+Original_Images/Aush/processed_S20250325_0095.jpg,Aush,0,Aush/g58,val
+Original_Images/Aush/processed_S20250325_0096.jpg,Aush,0,Aush/g59,test
+Original_Images/Aush/processed_S20250325_0097.jpg,Aush,0,Aush/g60,train
+Original_Images/Aush/processed_S20250325_0098.jpg,Aush,0,Aush/g61,test
+Original_Images/Aush/processed_S20250325_0099.jpg,Aush,0,Aush/g62,train
+Original_Images/Aush/processed_S20250325_0100.jpg,Aush,0,Aush/g63,train
+Original_Images/Aush/processed_S20250325_0101.jpg,Aush,0,Aush/g64,test
+Original_Images/Aush/processed_S20250325_0103.jpg,Aush,0,Aush/g65,train
+Original_Images/Aush/processed_S20250325_0105.jpg,Aush,0,Aush/g66,val
+Original_Images/Aush/processed_S20250325_0106.jpg,Aush,0,Aush/g67,test
+Original_Images/Aush/processed_S20250325_0107.jpg,Aush,0,Aush/g68,val
+Original_Images/Aush/processed_S20250325_0108.jpg,Aush,0,Aush/g69,train
+Original_Images/Aush/processed_S20250325_0109.jpg,Aush,0,Aush/g70,train
+Original_Images/Aush/processed_S20250325_0110.jpg,Aush,0,Aush/g71,train
+Original_Images/Aush/processed_S20250325_0111.jpg,Aush,0,Aush/g72,train
+Original_Images/Aush/processed_S20250325_0112.jpg,Aush,0,Aush/g73,val
+Original_Images/Aush/processed_S20250325_0113.jpg,Aush,0,Aush/g74,train
+Original_Images/Aush/processed_S20250325_0114.jpg,Aush,0,Aush/g75,test
+Original_Images/Aush/processed_S20250325_0115.jpg,Aush,0,Aush/g76,train
+Original_Images/Aush/processed_S20250325_0116.jpg,Aush,0,Aush/g77,test
+Original_Images/Aush/processed_S20250325_0117.jpg,Aush,0,Aush/g78,train
+Original_Images/Aush/processed_S20250325_0118.jpg,Aush,0,Aush/g79,val
+Original_Images/Aush/processed_S20250325_0119.jpg,Aush,0,Aush/g80,train
+Original_Images/Aush/processed_S20250325_0120.jpg,Aush,0,Aush/g81,val
+Original_Images/Aush/processed_S20250325_0121.jpg,Aush,0,Aush/g82,test
+Original_Images/Aush/processed_S20250325_0122.jpg,Aush,0,Aush/g83,train
+Original_Images/Aush/processed_S20250325_0123.jpg,Aush,0,Aush/g84,val
+Original_Images/Aush/processed_S20250325_0124.jpg,Aush,0,Aush/g85,train
+Original_Images/Aush/processed_S20250325_0125.jpg,Aush,0,Aush/g86,train
+Original_Images/Aush/processed_S20250325_0126.jpg,Aush,0,Aush/g87,train
+Original_Images/Aush/processed_S20250325_0127.jpg,Aush,0,Aush/g88,train
+Original_Images/Aush/processed_S20250325_0128.jpg,Aush,0,Aush/g89,train
+Original_Images/Aush/processed_S20250325_0129.jpg,Aush,0,Aush/g90,train
+Original_Images/Aush/processed_S20250325_0130.jpg,Aush,0,Aush/g91,test
+Original_Images/Aush/processed_S20250325_0131.jpg,Aush,0,Aush/g92,train
+Original_Images/Aush/processed_S20250325_0132.jpg,Aush,0,Aush/g93,test
+Original_Images/Aush/processed_S20250325_0133.jpg,Aush,0,Aush/g94,train
+Original_Images/Aush/processed_S20250325_0134.jpg,Aush,0,Aush/g95,val
+Original_Images/Aush/processed_S20250325_0135.jpg,Aush,0,Aush/g96,train
+Original_Images/Aush/processed_S20250325_0136.jpg,Aush,0,Aush/g97,test
+Original_Images/Aush/processed_S20250325_0137.jpg,Aush,0,Aush/g98,test
+Original_Images/Aush/processed_S20250325_0138.jpg,Aush,0,Aush/g99,train
+Original_Images/Aush/processed_S20250325_0139.jpg,Aush,0,Aush/g100,train
+Original_Images/Aush/processed_S20250325_0140.jpg,Aush,0,Aush/g101,val
+Original_Images/Aush/processed_S20250325_0141.jpg,Aush,0,Aush/g102,train
+Original_Images/Aush/processed_S20250325_0142.jpg,Aush,0,Aush/g103,test
+Original_Images/Aush/processed_S20250325_0143.jpg,Aush,0,Aush/g104,train
+Original_Images/Aush/processed_S20250325_0144.jpg,Aush,0,Aush/g105,val
+Original_Images/Aush/processed_S20250325_0145.jpg,Aush,0,Aush/g106,train
+Original_Images/Aush/processed_S20250325_0146.jpg,Aush,0,Aush/g107,train
+Original_Images/Aush/processed_S20250325_0147.jpg,Aush,0,Aush/g108,test
+Original_Images/Aush/processed_S20250325_0148.jpg,Aush,0,Aush/g109,train
+Original_Images/Aush/processed_S20250325_0149.jpg,Aush,0,Aush/g110,val
+Original_Images/Aush/processed_S20250325_0150.jpg,Aush,0,Aush/g111,train
+Original_Images/Aush/processed_S20250325_0151.jpg,Aush,0,Aush/g112,test
+Original_Images/Aush/processed_S20250325_0152.jpg,Aush,0,Aush/g113,train
+Original_Images/Aush/processed_S20250325_0153.jpg,Aush,0,Aush/g114,train
+Original_Images/Aush/processed_S20250325_0154.jpg,Aush,0,Aush/g115,val
+Original_Images/Aush/processed_S20250325_0155.jpg,Aush,0,Aush/g116,train
+Original_Images/Aush/processed_S20250325_0156.jpg,Aush,0,Aush/g117,test
+Original_Images/Aush/processed_S20250325_0157.jpg,Aush,0,Aush/g118,val
+Original_Images/Aush/processed_S20250325_0158.jpg,Aush,0,Aush/g119,train
+Original_Images/Aush/processed_S20250325_0159.jpg,Aush,0,Aush/g120,test
+Original_Images/Aush/processed_S20250325_0160.jpg,Aush,0,Aush/g121,train
+Original_Images/Aush/processed_S20250325_0161.jpg,Aush,0,Aush/g122,train
+Original_Images/Aush/processed_S20250325_0162.jpg,Aush,0,Aush/g123,train
+Original_Images/Aush/processed_S20250325_0163.jpg,Aush,0,Aush/g124,val
+Original_Images/Aush/processed_S20250325_0164.jpg,Aush,0,Aush/g125,train
+Original_Images/Aush/processed_S20250325_0165.jpg,Aush,0,Aush/g126,test
+Original_Images/Aush/processed_S20250325_0166.jpg,Aush,0,Aush/g127,train
+Original_Images/Aush/processed_S20250325_0167.jpg,Aush,0,Aush/g128,train
+Original_Images/Aush/processed_S20250325_0168.jpg,Aush,0,Aush/g129,train
+Original_Images/Aush/processed_S20250325_0169.jpg,Aush,0,Aush/g130,train
+Original_Images/Aush/processed_S20250325_0170.jpg,Aush,0,Aush/g131,val
+Original_Images/Aush/processed_S20250325_0171.jpg,Aush,0,Aush/g132,train
+Original_Images/Aush/processed_S20250325_0176.jpg,Aush,0,Aush/g133,train
+Original_Images/Aush/processed_S20250325_0177.jpg,Aush,0,Aush/g134,val
+Original_Images/Aush/processed_S20250325_0178.jpg,Aush,0,Aush/g135,train
+Original_Images/Aush/processed_S20250325_0179.jpg,Aush,0,Aush/g136,test
+Original_Images/Aush/processed_S20250325_0180.jpg,Aush,0,Aush/g137,train
+Original_Images/Aush/processed_S20250325_0182.jpg,Aush,0,Aush/g138,test
+Original_Images/Aush/processed_S20250325_0183.jpg,Aush,0,Aush/g139,val
+Original_Images/Aush/processed_S20250325_0184.jpg,Aush,0,Aush/g140,val
+Original_Images/Aush/processed_S20250325_0185.jpg,Aush,0,Aush/g141,train
+Original_Images/Aush/processed_S20250325_0186.jpg,Aush,0,Aush/g142,train
+Original_Images/Aush/processed_S20250325_0187.jpg,Aush,0,Aush/g143,test
+Original_Images/Aush/processed_S20250325_0188.jpg,Aush,0,Aush/g144,train
+Original_Images/Aush/processed_S20250325_0189.jpg,Aush,0,Aush/g145,train
+Original_Images/Aush/processed_S20250325_0190.jpg,Aush,0,Aush/g146,train
+Original_Images/Aush/processed_S20250325_0191.jpg,Aush,0,Aush/g147,train
+Original_Images/Aush/processed_S20250325_0192.jpg,Aush,0,Aush/g148,val
+Original_Images/Aush/processed_S20250325_0193.jpg,Aush,0,Aush/g149,train
+Original_Images/Aush/processed_S20250325_0194.jpg,Aush,0,Aush/g150,train
+Original_Images/Aush/processed_S20250325_0195.jpg,Aush,0,Aush/g151,val
+Original_Images/Aush/processed_S20250325_0196.jpg,Aush,0,Aush/g152,train
+Original_Images/Aush/processed_S20250325_0197.jpg,Aush,0,Aush/g153,train
+Original_Images/Aush/processed_S20250325_0198.jpg,Aush,0,Aush/g154,train
+Original_Images/Aush/processed_S20250325_0199.jpg,Aush,0,Aush/g155,val
+Original_Images/Aush/processed_S20250325_0200.jpg,Aush,0,Aush/g156,test
+Original_Images/Aush/processed_S20250325_0201.jpg,Aush,0,Aush/g157,train
+Original_Images/Aush/processed_S20250325_0202.jpg,Aush,0,Aush/g158,val
+Original_Images/Aush/processed_S20250325_0203.jpg,Aush,0,Aush/g159,test
+Original_Images/Aush/processed_S20250325_0204.jpg,Aush,0,Aush/g160,train
+Original_Images/Aush/processed_S20250325_0205.jpg,Aush,0,Aush/g161,train
+Original_Images/Aush/processed_S20250325_0206.jpg,Aush,0,Aush/g162,train
+Original_Images/Aush/processed_S20250325_0207.jpg,Aush,0,Aush/g163,val
+Original_Images/Aush/processed_S20250325_0208.jpg,Aush,0,Aush/g164,test
+Original_Images/Aush/processed_S20250325_0209.jpg,Aush,0,Aush/g165,train
+Original_Images/Aush/processed_S20250325_0210.jpg,Aush,0,Aush/g166,val
+Original_Images/Aush/processed_S20250325_0211.jpg,Aush,0,Aush/g167,train
+Original_Images/Aush/processed_S20250325_0212.jpg,Aush,0,Aush/g168,test
+Original_Images/Aush/processed_S20250325_0213.jpg,Aush,0,Aush/g169,train
+Original_Images/Aush/processed_S20250325_0214.jpg,Aush,0,Aush/g170,test
+Original_Images/Aush/processed_S20250325_0215.jpg,Aush,0,Aush/g171,train
+Original_Images/Aush/processed_S20250325_0216.jpg,Aush,0,Aush/g172,train
+Original_Images/Aush/processed_S20250325_0217.jpg,Aush,0,Aush/g173,train
+Original_Images/Aush/processed_S20250325_0218.jpg,Aush,0,Aush/g174,train
+Original_Images/Aush/processed_S20250325_0219.jpg,Aush,0,Aush/g175,val
+Original_Images/Aush/processed_S20250325_0220.jpg,Aush,0,Aush/g176,test
+Original_Images/Aush/processed_S20250325_0221.jpg,Aush,0,Aush/g177,train
+Original_Images/Aush/processed_S20250325_0222.jpg,Aush,0,Aush/g178,train
+Original_Images/Aush/processed_S20250325_0223.jpg,Aush,0,Aush/g179,train
+Original_Images/Aush/processed_S20250325_0224.jpg,Aush,0,Aush/g180,train
+Original_Images/Aush/processed_S20250325_0225.jpg,Aush,0,Aush/g181,val
+Original_Images/Aush/processed_S20250325_0226.jpg,Aush,0,Aush/g182,train
+Original_Images/Aush/processed_S20250325_0227.jpg,Aush,0,Aush/g183,train
+Original_Images/Aush/processed_S20250325_0228.jpg,Aush,0,Aush/g184,train
+Original_Images/Aush/processed_S20250325_0229.jpg,Aush,0,Aush/g185,test
+Original_Images/Aush/processed_S20250325_0230.jpg,Aush,0,Aush/g186,test
+Original_Images/Aush/processed_S20250325_0231.jpg,Aush,0,Aush/g187,train
+Original_Images/Aush/processed_S20250325_0232.jpg,Aush,0,Aush/g188,val
+Original_Images/Aush/processed_S20250325_0233.jpg,Aush,0,Aush/g189,train
+Original_Images/Aush/processed_S20250325_0234.jpg,Aush,0,Aush/g190,test
+Original_Images/Aush/processed_S20250325_0235.jpg,Aush,0,Aush/g191,train
+Original_Images/Aush/processed_S20250325_0236.jpg,Aush,0,Aush/g192,val
+Original_Images/Aush/processed_S20250325_0237.jpg,Aush,0,Aush/g193,train
+Original_Images/Aush/processed_S20250325_0238.jpg,Aush,0,Aush/g194,test
+Original_Images/Aush/processed_S20250325_0239.jpg,Aush,0,Aush/g195,train
+Original_Images/Aush/processed_S20250325_0240.jpg,Aush,0,Aush/g196,val
+Original_Images/Aush/processed_S20250325_0241.jpg,Aush,0,Aush/g197,train
+Original_Images/Aush/processed_S20250325_0242.jpg,Aush,0,Aush/g198,train
+Original_Images/Aush/processed_S20250325_0243.jpg,Aush,0,Aush/g199,test
+Original_Images/BR-28/processed_S20250311_0137.jpg,BR-28,1,BR-28/g200,train
+Original_Images/BR-28/processed_S20250311_0138.jpg,BR-28,1,BR-28/g201,train
+Original_Images/BR-28/processed_S20250311_0139.jpg,BR-28,1,BR-28/g202,train
+Original_Images/BR-28/processed_S20250311_0140.jpg,BR-28,1,BR-28/g203,val
+Original_Images/BR-28/processed_S20250311_0141.jpg,BR-28,1,BR-28/g204,val
+Original_Images/BR-28/processed_S20250311_0142.jpg,BR-28,1,BR-28/g205,train
+Original_Images/BR-28/processed_S20250311_0144.jpg,BR-28,1,BR-28/g206,test
+Original_Images/BR-28/processed_S20250311_0145.jpg,BR-28,1,BR-28/g207,train
+Original_Images/BR-28/processed_S20250311_0146.jpg,BR-28,1,BR-28/g207,train
+Original_Images/BR-28/processed_S20250311_0147.jpg,BR-28,1,BR-28/g208,train
+Original_Images/BR-28/processed_S20250311_0148.jpg,BR-28,1,BR-28/g209,train
+Original_Images/BR-28/processed_S20250311_0152.jpg,BR-28,1,BR-28/g210,train
+Original_Images/BR-28/processed_S20250311_0153.jpg,BR-28,1,BR-28/g211,val
+Original_Images/BR-28/processed_S20250311_0154.jpg,BR-28,1,BR-28/g212,test
+Original_Images/BR-28/processed_S20250311_0155.jpg,BR-28,1,BR-28/g213,train
+Original_Images/BR-28/processed_S20250311_0157.jpg,BR-28,1,BR-28/g214,val
+Original_Images/BR-28/processed_S20250311_0158.jpg,BR-28,1,BR-28/g215,train
+Original_Images/BR-28/processed_S20250311_0159.jpg,BR-28,1,BR-28/g216,train
+Original_Images/BR-28/processed_S20250311_0212.jpg,BR-28,1,BR-28/g217,test
+Original_Images/BR-28/processed_S20250311_0213.jpg,BR-28,1,BR-28/g218,train
+Original_Images/BR-28/processed_S20250311_0214.jpg,BR-28,1,BR-28/g219,test
+Original_Images/BR-28/processed_S20250311_0215.jpg,BR-28,1,BR-28/g220,train
+Original_Images/BR-28/processed_S20250311_0216.jpg,BR-28,1,BR-28/g221,train
+Original_Images/BR-28/processed_S20250311_0217.jpg,BR-28,1,BR-28/g222,val
+Original_Images/BR-28/processed_S20250311_0218.jpg,BR-28,1,BR-28/g223,train
+Original_Images/BR-28/processed_S20250311_0221.jpg,BR-28,1,BR-28/g224,train
+Original_Images/BR-28/processed_S20250311_0226.jpg,BR-28,1,BR-28/g225,val
+Original_Images/BR-28/processed_S20250311_0227.jpg,BR-28,1,BR-28/g226,train
+Original_Images/BR-28/processed_S20250311_0228.jpg,BR-28,1,BR-28/g227,val
+Original_Images/BR-28/processed_S20250311_0229.jpg,BR-28,1,BR-28/g228,test
+Original_Images/BR-28/processed_S20250311_0231.jpg,BR-28,1,BR-28/g229,train
+Original_Images/BR-28/processed_S20250311_0232.jpg,BR-28,1,BR-28/g230,train
+Original_Images/BR-28/processed_S20250311_0234.jpg,BR-28,1,BR-28/g231,train
+Original_Images/BR-28/processed_S20250311_0235.jpg,BR-28,1,BR-28/g232,test
+Original_Images/BR-28/processed_S20250311_0237.jpg,BR-28,1,BR-28/g233,train
+Original_Images/BR-28/processed_S20250311_0238.jpg,BR-28,1,BR-28/g234,test
+Original_Images/BR-28/processed_S20250311_0239.jpg,BR-28,1,BR-28/g235,train
+Original_Images/BR-28/processed_S20250311_0240.jpg,BR-28,1,BR-28/g236,val
+Original_Images/BR-28/processed_S20250311_0241.jpg,BR-28,1,BR-28/g237,train
+Original_Images/BR-28/processed_S20250312_0001.jpg,BR-28,1,BR-28/g238,train
+Original_Images/BR-28/processed_S20250312_0002.jpg,BR-28,1,BR-28/g239,train
+Original_Images/BR-28/processed_S20250312_0003.jpg,BR-28,1,BR-28/g240,train
+Original_Images/BR-28/processed_S20250312_0005.jpg,BR-28,1,BR-28/g241,test
+Original_Images/BR-28/processed_S20250312_0006.jpg,BR-28,1,BR-28/g242,train
+Original_Images/BR-28/processed_S20250312_0007.jpg,BR-28,1,BR-28/g243,val
+Original_Images/BR-28/processed_S20250312_0018.jpg,BR-28,1,BR-28/g244,train
+Original_Images/BR-28/processed_S20250312_0024.jpg,BR-28,1,BR-28/g245,train
+Original_Images/BR-28/processed_S20250312_0026.jpg,BR-28,1,BR-28/g246,val
+Original_Images/BR-28/processed_S20250312_0031.jpg,BR-28,1,BR-28/g247,train
+Original_Images/BR-28/processed_S20250312_0032.jpg,BR-28,1,BR-28/g248,test
+Original_Images/BR-28/processed_S20250312_0037.jpg,BR-28,1,BR-28/g249,train
+Original_Images/BR-28/processed_S20250312_0038.jpg,BR-28,1,BR-28/g250,val
+Original_Images/BR-28/processed_S20250312_0045.jpg,BR-28,1,BR-28/g251,train
+Original_Images/BR-28/processed_S20250312_0046.jpg,BR-28,1,BR-28/g252,train
+Original_Images/BR-28/processed_S20250312_0047.jpg,BR-28,1,BR-28/g253,train
+Original_Images/BR-28/processed_S20250312_0048.jpg,BR-28,1,BR-28/g254,test
+Original_Images/BR-28/processed_S20250312_0049.jpg,BR-28,1,BR-28/g255,val
+Original_Images/BR-28/processed_S20250312_0050.jpg,BR-28,1,BR-28/g256,test
+Original_Images/BR-28/processed_S20250312_0051.jpg,BR-28,1,BR-28/g257,train
+Original_Images/BR-28/processed_S20250312_0052.jpg,BR-28,1,BR-28/g258,train
+Original_Images/BR-28/processed_S20250312_0054.jpg,BR-28,1,BR-28/g259,val
+Original_Images/BR-28/processed_S20250312_0057.jpg,BR-28,1,BR-28/g260,train
+Original_Images/BR-28/processed_S20250312_0058.jpg,BR-28,1,BR-28/g261,test
+Original_Images/BR-28/processed_S20250312_0059.jpg,BR-28,1,BR-28/g262,train
+Original_Images/BR-28/processed_S20250312_0064.jpg,BR-28,1,BR-28/g263,train
+Original_Images/BR-28/processed_S20250312_0065.jpg,BR-28,1,BR-28/g264,train
+Original_Images/BR-28/processed_S20250312_0066.jpg,BR-28,1,BR-28/g265,val
+Original_Images/BR-28/processed_S20250312_0067.jpg,BR-28,1,BR-28/g266,train
+Original_Images/BR-28/processed_S20250312_0068.jpg,BR-28,1,BR-28/g267,train
+Original_Images/BR-28/processed_S20250312_0070.jpg,BR-28,1,BR-28/g268,test
+Original_Images/BR-28/processed_S20250312_0071.jpg,BR-28,1,BR-28/g269,train
+Original_Images/BR-28/processed_S20250312_0072.jpg,BR-28,1,BR-28/g270,train
+Original_Images/BR-28/processed_S20250312_0073.jpg,BR-28,1,BR-28/g271,test
+Original_Images/BR-28/processed_S20250312_0074.jpg,BR-28,1,BR-28/g272,val
+Original_Images/BR-28/processed_S20250312_0075.jpg,BR-28,1,BR-28/g273,train
+Original_Images/BR-28/processed_S20250312_0076.jpg,BR-28,1,BR-28/g274,train
+Original_Images/BR-28/processed_S20250312_0077.jpg,BR-28,1,BR-28/g275,val
+Original_Images/BR-28/processed_S20250312_0078.jpg,BR-28,1,BR-28/g276,test
+Original_Images/BR-28/processed_S20250312_0079.jpg,BR-28,1,BR-28/g277,train
+Original_Images/BR-28/processed_S20250312_0080.jpg,BR-28,1,BR-28/g278,train
+Original_Images/BR-28/processed_S20250312_0081.jpg,BR-28,1,BR-28/g279,val
+Original_Images/BR-28/processed_S20250312_0091.jpg,BR-28,1,BR-28/g280,train
+Original_Images/BR-28/processed_S20250312_0092.jpg,BR-28,1,BR-28/g281,test
+Original_Images/BR-28/processed_S20250312_0094.jpg,BR-28,1,BR-28/g282,train
+Original_Images/BR-28/processed_S20250312_0097.jpg,BR-28,1,BR-28/g283,train
+Original_Images/BR-28/processed_S20250312_0107.jpg,BR-28,1,BR-28/g284,train
+Original_Images/BR-28/processed_S20250312_0108.jpg,BR-28,1,BR-28/g285,train
+Original_Images/BR-28/processed_S20250312_0109.jpg,BR-28,1,BR-28/g286,train
+Original_Images/BR-28/processed_S20250312_0132.jpg,BR-28,1,BR-28/g287,val
+Original_Images/BR-28/processed_S20250312_0133.jpg,BR-28,1,BR-28/g288,test
+Original_Images/BR-28/processed_S20250312_0134.jpg,BR-28,1,BR-28/g289,train
+Original_Images/BR-28/processed_S20250312_0138.jpg,BR-28,1,BR-28/g290,val
+Original_Images/BR-28/processed_S20250312_0139.jpg,BR-28,1,BR-28/g291,test
+Original_Images/BR-28/processed_S20250312_0140.jpg,BR-28,1,BR-28/g292,train
+Original_Images/BR-28/processed_S20250312_0142.jpg,BR-28,1,BR-28/g293,train
+Original_Images/BR-28/processed_S20250312_0143.jpg,BR-28,1,BR-28/g294,train
+Original_Images/BR-28/processed_S20250312_0144.jpg,BR-28,1,BR-28/g295,train
+Original_Images/BR-28/processed_S20250312_0145.jpg,BR-28,1,BR-28/g296,test
+Original_Images/BR-28/processed_S20250312_0146.jpg,BR-28,1,BR-28/g297,val
+Original_Images/BR-28/processed_S20250312_0147.jpg,BR-28,1,BR-28/g298,train
+Original_Images/BR-28/processed_S20250312_0148.jpg,BR-28,1,BR-28/g299,train
+Original_Images/BR-28/processed_S20250312_0149.jpg,BR-28,1,BR-28/g300,val
+Original_Images/BR-28/processed_S20250312_0150.jpg,BR-28,1,BR-28/g299,train
+Original_Images/BR-28/processed_S20250312_0151.jpg,BR-28,1,BR-28/g301,test
+Original_Images/BR-28/processed_S20250312_0153.jpg,BR-28,1,BR-28/g302,train
+Original_Images/BR-28/processed_S20250312_0154.jpg,BR-28,1,BR-28/g303,train
+Original_Images/BR-28/processed_S20250312_0155.jpg,BR-28,1,BR-28/g304,train
+Original_Images/BR-28/processed_S20250312_0156.jpg,BR-28,1,BR-28/g305,val
+Original_Images/BR-28/processed_S20250312_0157.jpg,BR-28,1,BR-28/g306,train
+Original_Images/BR-28/processed_S20250312_0158.jpg,BR-28,1,BR-28/g307,test
+Original_Images/BR-28/processed_S20250312_0161.jpg,BR-28,1,BR-28/g308,train
+Original_Images/BR-28/processed_S20250312_0162.jpg,BR-28,1,BR-28/g309,train
+Original_Images/BR-28/processed_S20250312_0163.jpg,BR-28,1,BR-28/g310,train
+Original_Images/BR-28/processed_S20250312_0164.jpg,BR-28,1,BR-28/g311,test
+Original_Images/BR-28/processed_S20250312_0168.jpg,BR-28,1,BR-28/g312,train
+Original_Images/BR-28/processed_S20250312_0169.jpg,BR-28,1,BR-28/g313,val
+Original_Images/BR-28/processed_S20250312_0170.jpg,BR-28,1,BR-28/g314,test
+Original_Images/BR-28/processed_S20250312_0176.jpg,BR-28,1,BR-28/g315,train
+Original_Images/BR-28/processed_S20250312_0177.jpg,BR-28,1,BR-28/g316,val
+Original_Images/BR-28/processed_S20250312_0178.jpg,BR-28,1,BR-28/g317,train
+Original_Images/BR-28/processed_S20250312_0179.jpg,BR-28,1,BR-28/g318,train
+Original_Images/BR-28/processed_S20250312_0180.jpg,BR-28,1,BR-28/g319,train
+Original_Images/BR-28/processed_S20250312_0181.jpg,BR-28,1,BR-28/g320,test
+Original_Images/BR-28/processed_S20250312_0182.jpg,BR-28,1,BR-28/g321,val
+Original_Images/BR-28/processed_S20250312_0183.jpg,BR-28,1,BR-28/g322,train
+Original_Images/BR-28/processed_S20250312_0184.jpg,BR-28,1,BR-28/g323,test
+Original_Images/BR-28/processed_S20250312_0188.jpg,BR-28,1,BR-28/g324,train
+Original_Images/BR-28/processed_S20250312_0189.jpg,BR-28,1,BR-28/g325,train
+Original_Images/BR-28/processed_S20250312_0190.jpg,BR-28,1,BR-28/g326,val
+Original_Images/BR-28/processed_S20250312_0191.jpg,BR-28,1,BR-28/g327,train
+Original_Images/BR-28/processed_S20250312_0192.jpg,BR-28,1,BR-28/g328,train
+Original_Images/BR-28/processed_S20250312_0193.jpg,BR-28,1,BR-28/g329,train
+Original_Images/BR-28/processed_S20250312_0194.jpg,BR-28,1,BR-28/g330,train
+Original_Images/BR-28/processed_S20250312_0195.jpg,BR-28,1,BR-28/g331,val
+Original_Images/BR-28/processed_S20250312_0196.jpg,BR-28,1,BR-28/g332,test
+Original_Images/BR-28/processed_S20250312_0197.jpg,BR-28,1,BR-28/g333,train
+Original_Images/BR-28/processed_S20250312_0198.jpg,BR-28,1,BR-28/g334,train
+Original_Images/BR-28/processed_S20250312_0199.jpg,BR-28,1,BR-28/g335,train
+Original_Images/BR-28/processed_S20250312_0200.jpg,BR-28,1,BR-28/g336,val
+Original_Images/BR-28/processed_S20250312_0201.jpg,BR-28,1,BR-28/g337,train
+Original_Images/BR-28/processed_S20250312_0202.jpg,BR-28,1,BR-28/g338,test
+Original_Images/BR-28/processed_S20250312_0203.jpg,BR-28,1,BR-28/g339,train
+Original_Images/BR-28/processed_S20250312_0204.jpg,BR-28,1,BR-28/g340,train
+Original_Images/BR-28/processed_S20250312_0205.jpg,BR-28,1,BR-28/g341,train
+Original_Images/BR-28/processed_S20250312_0206.jpg,BR-28,1,BR-28/g342,test
+Original_Images/BR-28/processed_S20250312_0207.jpg,BR-28,1,BR-28/g343,val
+Original_Images/BR-28/processed_S20250312_0208.jpg,BR-28,1,BR-28/g344,train
+Original_Images/BR-28/processed_S20250312_0209.jpg,BR-28,1,BR-28/g345,train
+Original_Images/BR-28/processed_S20250312_0210.jpg,BR-28,1,BR-28/g346,test
+Original_Images/BR-28/processed_S20250312_0211.jpg,BR-28,1,BR-28/g347,val
+Original_Images/BR-28/processed_S20250312_0212.jpg,BR-28,1,BR-28/g348,train
+Original_Images/BR-28/processed_S20250312_0213.jpg,BR-28,1,BR-28/g349,train
+Original_Images/BR-28/processed_S20250312_0214.jpg,BR-28,1,BR-28/g350,val
+Original_Images/BR-28/processed_S20250312_0215.jpg,BR-28,1,BR-28/g351,train
+Original_Images/BR-28/processed_S20250312_0216.jpg,BR-28,1,BR-28/g352,train
+Original_Images/BR-28/processed_S20250312_0217.jpg,BR-28,1,BR-28/g353,test
+Original_Images/BR-28/processed_S20250312_0218.jpg,BR-28,1,BR-28/g354,train
+Original_Images/BR-28/processed_S20250312_0219.jpg,BR-28,1,BR-28/g355,val
+Original_Images/BR-28/processed_S20250312_0220.jpg,BR-28,1,BR-28/g356,test
+Original_Images/BR-28/processed_S20250312_0221.jpg,BR-28,1,BR-28/g357,train
+Original_Images/BR-28/processed_S20250312_0222.jpg,BR-28,1,BR-28/g358,train
+Original_Images/BR-28/processed_S20250312_0223.jpg,BR-28,1,BR-28/g359,train
+Original_Images/BR-28/processed_S20250312_0224.jpg,BR-28,1,BR-28/g360,val
+Original_Images/BR-28/processed_S20250312_0225.jpg,BR-28,1,BR-28/g361,test
+Original_Images/BR-28/processed_S20250312_0226.jpg,BR-28,1,BR-28/g362,train
+Original_Images/BR-28/processed_S20250312_0227.jpg,BR-28,1,BR-28/g363,train
+Original_Images/BR-28/processed_S20250312_0228.jpg,BR-28,1,BR-28/g364,train
+Original_Images/BR-28/processed_S20250312_0229.jpg,BR-28,1,BR-28/g365,val
+Original_Images/BR-28/processed_S20250312_0230.jpg,BR-28,1,BR-28/g366,test
+Original_Images/BR-28/processed_S20250312_0231.jpg,BR-28,1,BR-28/g367,train
+Original_Images/BR-28/processed_S20250312_0232.jpg,BR-28,1,BR-28/g368,train
+Original_Images/BR-28/processed_S20250312_0233.jpg,BR-28,1,BR-28/g369,train
+Original_Images/BR-28/processed_S20250312_0234.jpg,BR-28,1,BR-28/g370,train
+Original_Images/BR-28/processed_S20250312_0235.jpg,BR-28,1,BR-28/g371,test
+Original_Images/BR-28/processed_S20250312_0272.jpg,BR-28,1,BR-28/g372,val
+Original_Images/BR-28/processed_S20250312_0273.jpg,BR-28,1,BR-28/g373,train
+Original_Images/BR-28/processed_S20250312_0274.jpg,BR-28,1,BR-28/g374,train
+Original_Images/BR-28/processed_S20250312_0275.jpg,BR-28,1,BR-28/g375,train
+Original_Images/BR-28/processed_S20250312_0276.jpg,BR-28,1,BR-28/g376,val
+Original_Images/BR-28/processed_S20250312_0277.jpg,BR-28,1,BR-28/g377,test
+Original_Images/BR-28/processed_S20250312_0278.jpg,BR-28,1,BR-28/g378,train
+Original_Images/BR-28/processed_S20250312_0279.jpg,BR-28,1,BR-28/g379,test
+Original_Images/BR-28/processed_S20250312_0280.jpg,BR-28,1,BR-28/g380,train
+Original_Images/BR-28/processed_S20250312_0281.jpg,BR-28,1,BR-28/g381,val
+Original_Images/BR-28/processed_S20250312_0282.jpg,BR-28,1,BR-28/g382,train
+Original_Images/BR-28/processed_S20250312_0283.jpg,BR-28,1,BR-28/g383,train
+Original_Images/BR-28/processed_S20250312_0284.jpg,BR-28,1,BR-28/g384,train
+Original_Images/BR-28/processed_S20250312_0285.jpg,BR-28,1,BR-28/g385,train
+Original_Images/BR-28/processed_S20250312_0286.jpg,BR-28,1,BR-28/g386,train
+Original_Images/BR-28/processed_S20250312_0287.jpg,BR-28,1,BR-28/g387,train
+Original_Images/BR-28/processed_S20250312_0288.jpg,BR-28,1,BR-28/g388,test
+Original_Images/BR-28/processed_S20250312_0289.jpg,BR-28,1,BR-28/g389,train
+Original_Images/BR-28/processed_S20250312_0290.jpg,BR-28,1,BR-28/g390,val
+Original_Images/BR-28/processed_S20250312_0291.jpg,BR-28,1,BR-28/g391,train
+Original_Images/BR-28/processed_S20250312_0292.jpg,BR-28,1,BR-28/g392,test
+Original_Images/BR-28/processed_S20250312_0293.jpg,BR-28,1,BR-28/g393,val
+Original_Images/BR-28/processed_S20250312_0294.jpg,BR-28,1,BR-28/g394,train
+Original_Images/BR-28/processed_S20250312_0295.jpg,BR-28,1,BR-28/g395,train
+Original_Images/BR-28/processed_S20250312_0296.jpg,BR-28,1,BR-28/g396,test
+Original_Images/BR-28/processed_S20250312_0297.jpg,BR-28,1,BR-28/g397,train
+Original_Images/BR-29/processed_S20250323_0001.jpg,BR-29,2,BR-29/g398,val
+Original_Images/BR-29/processed_S20250323_0002.jpg,BR-29,2,BR-29/g399,train
+Original_Images/BR-29/processed_S20250323_0003.jpg,BR-29,2,BR-29/g400,train
+Original_Images/BR-29/processed_S20250323_0004.jpg,BR-29,2,BR-29/g401,test
+Original_Images/BR-29/processed_S20250323_0005.jpg,BR-29,2,BR-29/g402,train
+Original_Images/BR-29/processed_S20250323_0006.jpg,BR-29,2,BR-29/g403,train
+Original_Images/BR-29/processed_S20250323_0007.jpg,BR-29,2,BR-29/g404,train
+Original_Images/BR-29/processed_S20250323_0008.jpg,BR-29,2,BR-29/g405,val
+Original_Images/BR-29/processed_S20250323_0009.jpg,BR-29,2,BR-29/g406,test
+Original_Images/BR-29/processed_S20250323_0010.jpg,BR-29,2,BR-29/g407,val
+Original_Images/BR-29/processed_S20250323_0011.jpg,BR-29,2,BR-29/g408,train
+Original_Images/BR-29/processed_S20250323_0012.jpg,BR-29,2,BR-29/g409,train
+Original_Images/BR-29/processed_S20250323_0013.jpg,BR-29,2,BR-29/g410,val
+Original_Images/BR-29/processed_S20250323_0014.jpg,BR-29,2,BR-29/g411,test
+Original_Images/BR-29/processed_S20250323_0015.jpg,BR-29,2,BR-29/g412,train
+Original_Images/BR-29/processed_S20250323_0016.jpg,BR-29,2,BR-29/g413,train
+Original_Images/BR-29/processed_S20250323_0017.jpg,BR-29,2,BR-29/g414,test
+Original_Images/BR-29/processed_S20250323_0018.jpg,BR-29,2,BR-29/g415,train
+Original_Images/BR-29/processed_S20250323_0019.jpg,BR-29,2,BR-29/g416,train
+Original_Images/BR-29/processed_S20250323_0020.jpg,BR-29,2,BR-29/g417,val
+Original_Images/BR-29/processed_S20250323_0021.jpg,BR-29,2,BR-29/g418,train
+Original_Images/BR-29/processed_S20250323_0022.jpg,BR-29,2,BR-29/g419,train
+Original_Images/BR-29/processed_S20250323_0023.jpg,BR-29,2,BR-29/g420,val
+Original_Images/BR-29/processed_S20250323_0024.jpg,BR-29,2,BR-29/g421,train
+Original_Images/BR-29/processed_S20250323_0025.jpg,BR-29,2,BR-29/g422,test
+Original_Images/BR-29/processed_S20250323_0026.jpg,BR-29,2,BR-29/g423,train
+Original_Images/BR-29/processed_S20250323_0027.jpg,BR-29,2,BR-29/g424,train
+Original_Images/BR-29/processed_S20250323_0028.jpg,BR-29,2,BR-29/g425,test
+Original_Images/BR-29/processed_S20250323_0029.jpg,BR-29,2,BR-29/g426,val
+Original_Images/BR-29/processed_S20250323_0030.jpg,BR-29,2,BR-29/g427,train
+Original_Images/BR-29/processed_S20250323_0031.jpg,BR-29,2,BR-29/g428,val
+Original_Images/BR-29/processed_S20250323_0032.jpg,BR-29,2,BR-29/g429,train
+Original_Images/BR-29/processed_S20250323_0033.jpg,BR-29,2,BR-29/g430,train
+Original_Images/BR-29/processed_S20250323_0034.jpg,BR-29,2,BR-29/g431,train
+Original_Images/BR-29/processed_S20250323_0035.jpg,BR-29,2,BR-29/g432,test
+Original_Images/BR-29/processed_S20250323_0036.jpg,BR-29,2,BR-29/g433,train
+Original_Images/BR-29/processed_S20250323_0037.jpg,BR-29,2,BR-29/g434,train
+Original_Images/BR-29/processed_S20250323_0038.jpg,BR-29,2,BR-29/g435,val
+Original_Images/BR-29/processed_S20250323_0039.jpg,BR-29,2,BR-29/g436,test
+Original_Images/BR-29/processed_S20250323_0040.jpg,BR-29,2,BR-29/g437,train
+Original_Images/BR-29/processed_S20250323_0041.jpg,BR-29,2,BR-29/g438,val
+Original_Images/BR-29/processed_S20250323_0042.jpg,BR-29,2,BR-29/g439,train
+Original_Images/BR-29/processed_S20250323_0043.jpg,BR-29,2,BR-29/g440,train
+Original_Images/BR-29/processed_S20250323_0044.jpg,BR-29,2,BR-29/g441,train
+Original_Images/BR-29/processed_S20250323_0045.jpg,BR-29,2,BR-29/g442,train
+Original_Images/BR-29/processed_S20250323_0046.jpg,BR-29,2,BR-29/g443,test
+Original_Images/BR-29/processed_S20250323_0047.jpg,BR-29,2,BR-29/g444,train
+Original_Images/BR-29/processed_S20250323_0048.jpg,BR-29,2,BR-29/g445,val
+Original_Images/BR-29/processed_S20250323_0049.jpg,BR-29,2,BR-29/g446,test
+Original_Images/BR-29/processed_S20250323_0050.jpg,BR-29,2,BR-29/g447,train
+Original_Images/BR-29/processed_S20250323_0051.jpg,BR-29,2,BR-29/g448,train
+Original_Images/BR-29/processed_S20250323_0052.jpg,BR-29,2,BR-29/g449,val
+Original_Images/BR-29/processed_S20250323_0053.jpg,BR-29,2,BR-29/g450,train
+Original_Images/BR-29/processed_S20250323_0054.jpg,BR-29,2,BR-29/g451,train
+Original_Images/BR-29/processed_S20250323_0055.jpg,BR-29,2,BR-29/g452,train
+Original_Images/BR-29/processed_S20250323_0056.jpg,BR-29,2,BR-29/g453,test
+Original_Images/BR-29/processed_S20250323_0057.jpg,BR-29,2,BR-29/g454,train
+Original_Images/BR-29/processed_S20250323_0058.jpg,BR-29,2,BR-29/g455,train
+Original_Images/BR-29/processed_S20250323_0059.jpg,BR-29,2,BR-29/g456,test
+Original_Images/BR-29/processed_S20250323_0060.jpg,BR-29,2,BR-29/g457,val
+Original_Images/BR-29/processed_S20250323_0061.jpg,BR-29,2,BR-29/g458,train
+Original_Images/BR-29/processed_S20250323_0062.jpg,BR-29,2,BR-29/g459,train
+Original_Images/BR-29/processed_S20250323_0063.jpg,BR-29,2,BR-29/g460,train
+Original_Images/BR-29/processed_S20250323_0064.jpg,BR-29,2,BR-29/g461,test
+Original_Images/BR-29/processed_S20250323_0065.jpg,BR-29,2,BR-29/g462,val
+Original_Images/BR-29/processed_S20250323_0066.jpg,BR-29,2,BR-29/g463,train
+Original_Images/BR-29/processed_S20250323_0067.jpg,BR-29,2,BR-29/g464,train
+Original_Images/BR-29/processed_S20250323_0068.jpg,BR-29,2,BR-29/g465,val
+Original_Images/BR-29/processed_S20250323_0069.jpg,BR-29,2,BR-29/g466,test
+Original_Images/BR-29/processed_S20250323_0070.jpg,BR-29,2,BR-29/g467,train
+Original_Images/BR-29/processed_S20250323_0071.jpg,BR-29,2,BR-29/g468,train
+Original_Images/BR-29/processed_S20250323_0072.jpg,BR-29,2,BR-29/g469,train
+Original_Images/BR-29/processed_S20250323_0073.jpg,BR-29,2,BR-29/g470,val
+Original_Images/BR-29/processed_S20250323_0074.jpg,BR-29,2,BR-29/g471,test
+Original_Images/BR-29/processed_S20250323_0075.jpg,BR-29,2,BR-29/g472,train
+Original_Images/BR-29/processed_S20250323_0076.jpg,BR-29,2,BR-29/g473,train
+Original_Images/BR-29/processed_S20250323_0077.jpg,BR-29,2,BR-29/g474,train
+Original_Images/BR-29/processed_S20250323_0078.jpg,BR-29,2,BR-29/g475,train
+Original_Images/BR-29/processed_S20250323_0079.jpg,BR-29,2,BR-29/g476,val
+Original_Images/BR-29/processed_S20250323_0080.jpg,BR-29,2,BR-29/g477,train
+Original_Images/BR-29/processed_S20250323_0081.jpg,BR-29,2,BR-29/g478,train
+Original_Images/BR-29/processed_S20250323_0082.jpg,BR-29,2,BR-29/g479,val
+Original_Images/BR-29/processed_S20250323_0083.jpg,BR-29,2,BR-29/g480,test
+Original_Images/BR-29/processed_S20250323_0084.jpg,BR-29,2,BR-29/g481,test
+Original_Images/BR-29/processed_S20250323_0085.jpg,BR-29,2,BR-29/g482,train
+Original_Images/BR-29/processed_S20250323_0086.jpg,BR-29,2,BR-29/g483,train
+Original_Images/BR-29/processed_S20250323_0087.jpg,BR-29,2,BR-29/g484,train
+Original_Images/BR-29/processed_S20250323_0088.jpg,BR-29,2,BR-29/g485,val
+Original_Images/BR-29/processed_S20250323_0089.jpg,BR-29,2,BR-29/g486,train
+Original_Images/BR-29/processed_S20250323_0090.jpg,BR-29,2,BR-29/g487,train
+Original_Images/BR-29/processed_S20250323_0091.jpg,BR-29,2,BR-29/g488,train
+Original_Images/BR-29/processed_S20250323_0092.jpg,BR-29,2,BR-29/g489,train
+Original_Images/BR-29/processed_S20250323_0093.jpg,BR-29,2,BR-29/g490,val
+Original_Images/BR-29/processed_S20250323_0094.jpg,BR-29,2,BR-29/g491,test
+Original_Images/BR-29/processed_S20250323_0095.jpg,BR-29,2,BR-29/g492,train
+Original_Images/BR-29/processed_S20250323_0096.jpg,BR-29,2,BR-29/g493,test
+Original_Images/BR-29/processed_S20250323_0097.jpg,BR-29,2,BR-29/g494,train
+Original_Images/BR-29/processed_S20250323_0098.jpg,BR-29,2,BR-29/g495,val
+Original_Images/BR-29/processed_S20250323_0099.jpg,BR-29,2,BR-29/g496,test
+Original_Images/BR-29/processed_S20250323_0100.jpg,BR-29,2,BR-29/g497,train
+Original_Images/BR-29/processed_S20250323_0101.jpg,BR-29,2,BR-29/g498,train
+Original_Images/BR-29/processed_S20250323_0102.jpg,BR-29,2,BR-29/g499,train
+Original_Images/BR-29/processed_S20250323_0103.jpg,BR-29,2,BR-29/g500,train
+Original_Images/BR-29/processed_S20250323_0104.jpg,BR-29,2,BR-29/g501,train
+Original_Images/BR-29/processed_S20250323_0105.jpg,BR-29,2,BR-29/g502,test
+Original_Images/BR-29/processed_S20250323_0106.jpg,BR-29,2,BR-29/g503,val
+Original_Images/BR-29/processed_S20250323_0107.jpg,BR-29,2,BR-29/g504,train
+Original_Images/BR-29/processed_S20250323_0108.jpg,BR-29,2,BR-29/g505,train
+Original_Images/BR-29/processed_S20250323_0109.jpg,BR-29,2,BR-29/g506,test
+Original_Images/BR-29/processed_S20250323_0110.jpg,BR-29,2,BR-29/g507,test
+Original_Images/BR-29/processed_S20250323_0111.jpg,BR-29,2,BR-29/g508,val
+Original_Images/BR-29/processed_S20250323_0112.jpg,BR-29,2,BR-29/g509,train
+Original_Images/BR-29/processed_S20250323_0113.jpg,BR-29,2,BR-29/g510,train
+Original_Images/BR-29/processed_S20250323_0114.jpg,BR-29,2,BR-29/g511,val
+Original_Images/BR-29/processed_S20250323_0122.jpg,BR-29,2,BR-29/g512,train
+Original_Images/BR-29/processed_S20250323_0123.jpg,BR-29,2,BR-29/g513,train
+Original_Images/BR-29/processed_S20250323_0124.jpg,BR-29,2,BR-29/g514,train
+Original_Images/BR-29/processed_S20250323_0125.jpg,BR-29,2,BR-29/g515,val
+Original_Images/BR-29/processed_S20250323_0126.jpg,BR-29,2,BR-29/g516,test
+Original_Images/BR-29/processed_S20250323_0127.jpg,BR-29,2,BR-29/g517,train
+Original_Images/BR-29/processed_S20250323_0128.jpg,BR-29,2,BR-29/g518,test
+Original_Images/BR-29/processed_S20250323_0129.jpg,BR-29,2,BR-29/g519,train
+Original_Images/BR-29/processed_S20250323_0130.jpg,BR-29,2,BR-29/g520,val
+Original_Images/BR-29/processed_S20250323_0131.jpg,BR-29,2,BR-29/g521,test
+Original_Images/BR-29/processed_S20250323_0132.jpg,BR-29,2,BR-29/g522,train
+Original_Images/BR-29/processed_S20250323_0133.jpg,BR-29,2,BR-29/g523,train
+Original_Images/BR-29/processed_S20250323_0134.jpg,BR-29,2,BR-29/g524,train
+Original_Images/BR-29/processed_S20250323_0135.jpg,BR-29,2,BR-29/g525,train
+Original_Images/BR-29/processed_S20250323_0136.jpg,BR-29,2,BR-29/g526,train
+Original_Images/BR-29/processed_S20250323_0137.jpg,BR-29,2,BR-29/g527,val
+Original_Images/BR-29/processed_S20250323_0138.jpg,BR-29,2,BR-29/g528,train
+Original_Images/BR-29/processed_S20250323_0139.jpg,BR-29,2,BR-29/g529,train
+Original_Images/BR-29/processed_S20250323_0140.jpg,BR-29,2,BR-29/g530,val
+Original_Images/BR-29/processed_S20250323_0141.jpg,BR-29,2,BR-29/g531,train
+Original_Images/BR-29/processed_S20250323_0142.jpg,BR-29,2,BR-29/g532,train
+Original_Images/BR-29/processed_S20250323_0143.jpg,BR-29,2,BR-29/g533,test
+Original_Images/BR-29/processed_S20250323_0144.jpg,BR-29,2,BR-29/g534,train
+Original_Images/BR-29/processed_S20250323_0145.jpg,BR-29,2,BR-29/g535,train
+Original_Images/BR-29/processed_S20250323_0146.jpg,BR-29,2,BR-29/g536,test
+Original_Images/BR-29/processed_S20250323_0147.jpg,BR-29,2,BR-29/g537,val
+Original_Images/BR-29/processed_S20250323_0148.jpg,BR-29,2,BR-29/g538,train
+Original_Images/BR-29/processed_S20250323_0149.jpg,BR-29,2,BR-29/g539,train
+Original_Images/BR-29/processed_S20250323_0150.jpg,BR-29,2,BR-29/g540,train
+Original_Images/BR-29/processed_S20250323_0151.jpg,BR-29,2,BR-29/g541,val
+Original_Images/BR-29/processed_S20250323_0152.jpg,BR-29,2,BR-29/g542,test
+Original_Images/BR-29/processed_S20250323_0153.jpg,BR-29,2,BR-29/g543,train
+Original_Images/BR-29/processed_S20250323_0154.jpg,BR-29,2,BR-29/g544,train
+Original_Images/BR-29/processed_S20250323_0155.jpg,BR-29,2,BR-29/g545,train
+Original_Images/BR-29/processed_S20250323_0156.jpg,BR-29,2,BR-29/g546,test
+Original_Images/BR-29/processed_S20250323_0157.jpg,BR-29,2,BR-29/g547,val
+Original_Images/BR-29/processed_S20250323_0158.jpg,BR-29,2,BR-29/g548,train
+Original_Images/BR-29/processed_S20250323_0159.jpg,BR-29,2,BR-29/g549,test
+Original_Images/BR-29/processed_S20250323_0160.jpg,BR-29,2,BR-29/g550,val
+Original_Images/BR-29/processed_S20250323_0161.jpg,BR-29,2,BR-29/g551,train
+Original_Images/BR-29/processed_S20250323_0162.jpg,BR-29,2,BR-29/g552,train
+Original_Images/BR-29/processed_S20250323_0163.jpg,BR-29,2,BR-29/g553,val
+Original_Images/BR-29/processed_S20250323_0164.jpg,BR-29,2,BR-29/g554,train
+Original_Images/BR-29/processed_S20250323_0165.jpg,BR-29,2,BR-29/g555,train
+Original_Images/BR-29/processed_S20250323_0166.jpg,BR-29,2,BR-29/g556,train
+Original_Images/BR-29/processed_S20250323_0167.jpg,BR-29,2,BR-29/g557,train
+Original_Images/BR-29/processed_S20250323_0168.jpg,BR-29,2,BR-29/g558,train
+Original_Images/BR-29/processed_S20250323_0169.jpg,BR-29,2,BR-29/g559,train
+Original_Images/BR-29/processed_S20250323_0170.jpg,BR-29,2,BR-29/g560,test
+Original_Images/BR-29/processed_S20250323_0171.jpg,BR-29,2,BR-29/g561,test
+Original_Images/BR-29/processed_S20250323_0172.jpg,BR-29,2,BR-29/g562,train
+Original_Images/BR-29/processed_S20250323_0173.jpg,BR-29,2,BR-29/g563,val
+Original_Images/BR-29/processed_S20250323_0174.jpg,BR-29,2,BR-29/g564,train
+Original_Images/BR-29/processed_S20250323_0175.jpg,BR-29,2,BR-29/g565,val
+Original_Images/BR-29/processed_S20250323_0176.jpg,BR-29,2,BR-29/g566,test
+Original_Images/BR-29/processed_S20250323_0177.jpg,BR-29,2,BR-29/g567,train
+Original_Images/BR-29/processed_S20250323_0178.jpg,BR-29,2,BR-29/g568,train
+Original_Images/BR-29/processed_S20250323_0179.jpg,BR-29,2,BR-29/g569,val
+Original_Images/BR-29/processed_S20250323_0180.jpg,BR-29,2,BR-29/g570,train
+Original_Images/BR-29/processed_S20250323_0181.jpg,BR-29,2,BR-29/g571,train
+Original_Images/BR-29/processed_S20250323_0182.jpg,BR-29,2,BR-29/g572,val
+Original_Images/BR-29/processed_S20250323_0183.jpg,BR-29,2,BR-29/g573,train
+Original_Images/BR-29/processed_S20250323_0184.jpg,BR-29,2,BR-29/g574,test
+Original_Images/BR-29/processed_S20250323_0185.jpg,BR-29,2,BR-29/g575,train
+Original_Images/BR-29/processed_S20250323_0186.jpg,BR-29,2,BR-29/g576,train
+Original_Images/BR-29/processed_S20250323_0187.jpg,BR-29,2,BR-29/g577,train
+Original_Images/BR-29/processed_S20250323_0188.jpg,BR-29,2,BR-29/g578,train
+Original_Images/BR-29/processed_S20250323_0189.jpg,BR-29,2,BR-29/g579,test
+Original_Images/BR-29/processed_S20250323_0190.jpg,BR-29,2,BR-29/g580,val
+Original_Images/BR-29/processed_S20250323_0191.jpg,BR-29,2,BR-29/g581,test
+Original_Images/BR-29/processed_S20250323_0192.jpg,BR-29,2,BR-29/g582,test
+Original_Images/BR-29/processed_S20250323_0193.jpg,BR-29,2,BR-29/g583,train
+Original_Images/BR-29/processed_S20250323_0194.jpg,BR-29,2,BR-29/g584,train
+Original_Images/BR-29/processed_S20250323_0195.jpg,BR-29,2,BR-29/g585,val
+Original_Images/BR-29/processed_S20250323_0196.jpg,BR-29,2,BR-29/g586,train
+Original_Images/BR-29/processed_S20250323_0197.jpg,BR-29,2,BR-29/g587,train
+Original_Images/BR-29/processed_S20250323_0198.jpg,BR-29,2,BR-29/g588,train
+Original_Images/BR-29/processed_S20250323_0199.jpg,BR-29,2,BR-29/g589,train
+Original_Images/BR-29/processed_S20250323_0200.jpg,BR-29,2,BR-29/g590,train
+Original_Images/BR-29/processed_S20250323_0201.jpg,BR-29,2,BR-29/g591,test
+Original_Images/BR-29/processed_S20250323_0202.jpg,BR-29,2,BR-29/g592,train
+Original_Images/BR-29/processed_S20250323_0203.jpg,BR-29,2,BR-29/g593,val
+Original_Images/BR-29/processed_S20250323_0204.jpg,BR-29,2,BR-29/g594,train
+Original_Images/BR-29/processed_S20250323_0205.jpg,BR-29,2,BR-29/g595,val
+Original_Images/BR-29/processed_S20250323_0206.jpg,BR-29,2,BR-29/g596,train
+Original_Images/BR-29/processed_S20250323_0207.jpg,BR-29,2,BR-29/g597,train
+Original_Images/Beroi/processed_S20250323_0001.jpg,Beroi,3,Beroi/g598,test
+Original_Images/Beroi/processed_S20250323_0002.jpg,Beroi,3,Beroi/g599,train
+Original_Images/Beroi/processed_S20250323_0003.jpg,Beroi,3,Beroi/g600,val
+Original_Images/Beroi/processed_S20250323_0004.jpg,Beroi,3,Beroi/g601,train
+Original_Images/Beroi/processed_S20250323_0005.jpg,Beroi,3,Beroi/g602,test
+Original_Images/Beroi/processed_S20250323_0006.jpg,Beroi,3,Beroi/g603,train
+Original_Images/Beroi/processed_S20250323_0007.jpg,Beroi,3,Beroi/g604,val
+Original_Images/Beroi/processed_S20250323_0008.jpg,Beroi,3,Beroi/g605,train
+Original_Images/Beroi/processed_S20250323_0009.jpg,Beroi,3,Beroi/g606,test
+Original_Images/Beroi/processed_S20250323_0010.jpg,Beroi,3,Beroi/g607,train
+Original_Images/Beroi/processed_S20250323_0011.jpg,Beroi,3,Beroi/g608,train
+Original_Images/Beroi/processed_S20250323_0013.jpg,Beroi,3,Beroi/g609,train
+Original_Images/Beroi/processed_S20250323_0014.jpg,Beroi,3,Beroi/g610,val
+Original_Images/Beroi/processed_S20250323_0015.jpg,Beroi,3,Beroi/g611,train
+Original_Images/Beroi/processed_S20250323_0016.jpg,Beroi,3,Beroi/g612,train
+Original_Images/Beroi/processed_S20250323_0017.jpg,Beroi,3,Beroi/g613,test
+Original_Images/Beroi/processed_S20250323_0018.jpg,Beroi,3,Beroi/g614,train
+Original_Images/Beroi/processed_S20250323_0019.jpg,Beroi,3,Beroi/g615,train
+Original_Images/Beroi/processed_S20250323_0020.jpg,Beroi,3,Beroi/g616,test
+Original_Images/Beroi/processed_S20250323_0021.jpg,Beroi,3,Beroi/g617,train
+Original_Images/Beroi/processed_S20250323_0022.jpg,Beroi,3,Beroi/g618,train
+Original_Images/Beroi/processed_S20250323_0023.jpg,Beroi,3,Beroi/g619,val
+Original_Images/Beroi/processed_S20250323_0024.jpg,Beroi,3,Beroi/g620,test
+Original_Images/Beroi/processed_S20250323_0025.jpg,Beroi,3,Beroi/g621,train
+Original_Images/Beroi/processed_S20250323_0026.jpg,Beroi,3,Beroi/g622,val
+Original_Images/Beroi/processed_S20250323_0027.jpg,Beroi,3,Beroi/g623,train
+Original_Images/Beroi/processed_S20250323_0028.jpg,Beroi,3,Beroi/g624,train
+Original_Images/Beroi/processed_S20250323_0029.jpg,Beroi,3,Beroi/g625,val
+Original_Images/Beroi/processed_S20250323_0030.jpg,Beroi,3,Beroi/g626,train
+Original_Images/Beroi/processed_S20250323_0031.jpg,Beroi,3,Beroi/g627,train
+Original_Images/Beroi/processed_S20250323_0032.jpg,Beroi,3,Beroi/g628,train
+Original_Images/Beroi/processed_S20250323_0033.jpg,Beroi,3,Beroi/g629,train
+Original_Images/Beroi/processed_S20250323_0034.jpg,Beroi,3,Beroi/g630,train
+Original_Images/Beroi/processed_S20250323_0035.jpg,Beroi,3,Beroi/g631,test
+Original_Images/Beroi/processed_S20250323_0036.jpg,Beroi,3,Beroi/g632,train
+Original_Images/Beroi/processed_S20250323_0037.jpg,Beroi,3,Beroi/g633,test
+Original_Images/Beroi/processed_S20250323_0038.jpg,Beroi,3,Beroi/g634,val
+Original_Images/Beroi/processed_S20250323_0039.jpg,Beroi,3,Beroi/g635,train
+Original_Images/Beroi/processed_S20250323_0040.jpg,Beroi,3,Beroi/g636,test
+Original_Images/Beroi/processed_S20250323_0041.jpg,Beroi,3,Beroi/g637,train
+Original_Images/Beroi/processed_S20250323_0042.jpg,Beroi,3,Beroi/g638,train
+Original_Images/Beroi/processed_S20250323_0043.jpg,Beroi,3,Beroi/g639,train
+Original_Images/Beroi/processed_S20250323_0044.jpg,Beroi,3,Beroi/g640,val
+Original_Images/Beroi/processed_S20250323_0045.jpg,Beroi,3,Beroi/g641,val
+Original_Images/Beroi/processed_S20250323_0046.jpg,Beroi,3,Beroi/g642,test
+Original_Images/Beroi/processed_S20250323_0047.jpg,Beroi,3,Beroi/g643,val
+Original_Images/Beroi/processed_S20250323_0048.jpg,Beroi,3,Beroi/g644,train
+Original_Images/Beroi/processed_S20250323_0050.jpg,Beroi,3,Beroi/g645,train
+Original_Images/Beroi/processed_S20250323_0051.jpg,Beroi,3,Beroi/g646,test
+Original_Images/Beroi/processed_S20250323_0052.jpg,Beroi,3,Beroi/g647,train
+Original_Images/Beroi/processed_S20250323_0053.jpg,Beroi,3,Beroi/g648,train
+Original_Images/Beroi/processed_S20250323_0054.jpg,Beroi,3,Beroi/g649,train
+Original_Images/Beroi/processed_S20250323_0055.jpg,Beroi,3,Beroi/g650,val
+Original_Images/Beroi/processed_S20250323_0056.jpg,Beroi,3,Beroi/g651,test
+Original_Images/Beroi/processed_S20250323_0057.jpg,Beroi,3,Beroi/g652,train
+Original_Images/Beroi/processed_S20250323_0058.jpg,Beroi,3,Beroi/g653,val
+Original_Images/Beroi/processed_S20250323_0059.jpg,Beroi,3,Beroi/g654,test
+Original_Images/Beroi/processed_S20250323_0060.jpg,Beroi,3,Beroi/g655,train
+Original_Images/Beroi/processed_S20250323_0061.jpg,Beroi,3,Beroi/g656,train
+Original_Images/Beroi/processed_S20250323_0062.jpg,Beroi,3,Beroi/g657,train
+Original_Images/Beroi/processed_S20250323_0063.jpg,Beroi,3,Beroi/g658,test
+Original_Images/Beroi/processed_S20250323_0064.jpg,Beroi,3,Beroi/g659,train
+Original_Images/Beroi/processed_S20250323_0065.jpg,Beroi,3,Beroi/g660,val
+Original_Images/Beroi/processed_S20250323_0066.jpg,Beroi,3,Beroi/g661,train
+Original_Images/Beroi/processed_S20250323_0067.jpg,Beroi,3,Beroi/g662,train
+Original_Images/Beroi/processed_S20250323_0068.jpg,Beroi,3,Beroi/g663,train
+Original_Images/Beroi/processed_S20250323_0069.jpg,Beroi,3,Beroi/g664,train
+Original_Images/Beroi/processed_S20250323_0070.jpg,Beroi,3,Beroi/g665,train
+Original_Images/Beroi/processed_S20250323_0071.jpg,Beroi,3,Beroi/g666,train
+Original_Images/Beroi/processed_S20250323_0072.jpg,Beroi,3,Beroi/g667,test
+Original_Images/Beroi/processed_S20250323_0073.jpg,Beroi,3,Beroi/g668,val
+Original_Images/Beroi/processed_S20250323_0074.jpg,Beroi,3,Beroi/g669,test
+Original_Images/Beroi/processed_S20250323_0075.jpg,Beroi,3,Beroi/g670,train
+Original_Images/Beroi/processed_S20250323_0076.jpg,Beroi,3,Beroi/g671,train
+Original_Images/Beroi/processed_S20250323_0078.jpg,Beroi,3,Beroi/g672,train
+Original_Images/Beroi/processed_S20250323_0079.jpg,Beroi,3,Beroi/g673,val
+Original_Images/Beroi/processed_S20250323_0080.jpg,Beroi,3,Beroi/g674,train
+Original_Images/Beroi/processed_S20250323_0081.jpg,Beroi,3,Beroi/g675,val
+Original_Images/Beroi/processed_S20250323_0082.jpg,Beroi,3,Beroi/g676,train
+Original_Images/Beroi/processed_S20250323_0083.jpg,Beroi,3,Beroi/g677,train
+Original_Images/Beroi/processed_S20250323_0084.jpg,Beroi,3,Beroi/g678,test
+Original_Images/Beroi/processed_S20250323_0085.jpg,Beroi,3,Beroi/g679,train
+Original_Images/Beroi/processed_S20250323_0086.jpg,Beroi,3,Beroi/g680,test
+Original_Images/Beroi/processed_S20250323_0088.jpg,Beroi,3,Beroi/g681,val
+Original_Images/Beroi/processed_S20250323_0089.jpg,Beroi,3,Beroi/g682,train
+Original_Images/Beroi/processed_S20250323_0090.jpg,Beroi,3,Beroi/g683,train
+Original_Images/Beroi/processed_S20250323_0091.jpg,Beroi,3,Beroi/g684,train
+Original_Images/Beroi/processed_S20250323_0092.jpg,Beroi,3,Beroi/g685,train
+Original_Images/Beroi/processed_S20250323_0093.jpg,Beroi,3,Beroi/g686,test
+Original_Images/Beroi/processed_S20250323_0094.jpg,Beroi,3,Beroi/g687,train
+Original_Images/Beroi/processed_S20250323_0095.jpg,Beroi,3,Beroi/g688,train
+Original_Images/Beroi/processed_S20250323_0096.jpg,Beroi,3,Beroi/g689,train
+Original_Images/Beroi/processed_S20250323_0097.jpg,Beroi,3,Beroi/g690,val
+Original_Images/Beroi/processed_S20250323_0098.jpg,Beroi,3,Beroi/g691,train
+Original_Images/Beroi/processed_S20250323_0099.jpg,Beroi,3,Beroi/g692,val
+Original_Images/Beroi/processed_S20250323_0100.jpg,Beroi,3,Beroi/g693,train
+Original_Images/Beroi/processed_S20250323_0101.jpg,Beroi,3,Beroi/g694,train
+Original_Images/Beroi/processed_S20250323_0102.jpg,Beroi,3,Beroi/g695,val
+Original_Images/Beroi/processed_S20250323_0103.jpg,Beroi,3,Beroi/g696,test
+Original_Images/Beroi/processed_S20250323_0104.jpg,Beroi,3,Beroi/g697,train
+Original_Images/Beroi/processed_S20250323_0105.jpg,Beroi,3,Beroi/g698,train
+Original_Images/Beroi/processed_S20250323_0106.jpg,Beroi,3,Beroi/g699,val
+Original_Images/Beroi/processed_S20250323_0107.jpg,Beroi,3,Beroi/g700,test
+Original_Images/Beroi/processed_S20250323_0108.jpg,Beroi,3,Beroi/g701,train
+Original_Images/Beroi/processed_S20250323_0109.jpg,Beroi,3,Beroi/g702,train
+Original_Images/Beroi/processed_S20250323_0110.jpg,Beroi,3,Beroi/g703,train
+Original_Images/Beroi/processed_S20250323_0111.jpg,Beroi,3,Beroi/g704,test
+Original_Images/Beroi/processed_S20250323_0112.jpg,Beroi,3,Beroi/g705,train
+Original_Images/Beroi/processed_S20250323_0113.jpg,Beroi,3,Beroi/g706,val
+Original_Images/Beroi/processed_S20250323_0114.jpg,Beroi,3,Beroi/g707,test
+Original_Images/Beroi/processed_S20250323_0115.jpg,Beroi,3,Beroi/g708,train
+Original_Images/Beroi/processed_S20250323_0116.jpg,Beroi,3,Beroi/g709,train
+Original_Images/Beroi/processed_S20250323_0117.jpg,Beroi,3,Beroi/g710,train
+Original_Images/Beroi/processed_S20250323_0118.jpg,Beroi,3,Beroi/g711,val
+Original_Images/Beroi/processed_S20250323_0119.jpg,Beroi,3,Beroi/g712,test
+Original_Images/Beroi/processed_S20250323_0120.jpg,Beroi,3,Beroi/g713,train
+Original_Images/Beroi/processed_S20250323_0121.jpg,Beroi,3,Beroi/g714,train
+Original_Images/Beroi/processed_S20250323_0122.jpg,Beroi,3,Beroi/g715,val
+Original_Images/Beroi/processed_S20250323_0123.jpg,Beroi,3,Beroi/g716,train
+Original_Images/Beroi/processed_S20250323_0124.jpg,Beroi,3,Beroi/g717,test
+Original_Images/Beroi/processed_S20250323_0125.jpg,Beroi,3,Beroi/g718,train
+Original_Images/Beroi/processed_S20250323_0126.jpg,Beroi,3,Beroi/g719,val
+Original_Images/Beroi/processed_S20250323_0127.jpg,Beroi,3,Beroi/g720,train
+Original_Images/Beroi/processed_S20250323_0128.jpg,Beroi,3,Beroi/g721,test
+Original_Images/Beroi/processed_S20250323_0129.jpg,Beroi,3,Beroi/g722,train
+Original_Images/Beroi/processed_S20250323_0130.jpg,Beroi,3,Beroi/g723,train
+Original_Images/Beroi/processed_S20250323_0131.jpg,Beroi,3,Beroi/g724,train
+Original_Images/Beroi/processed_S20250323_0133.jpg,Beroi,3,Beroi/g725,test
+Original_Images/Beroi/processed_S20250323_0137.jpg,Beroi,3,Beroi/g726,train
+Original_Images/Beroi/processed_S20250323_0138.jpg,Beroi,3,Beroi/g727,val
+Original_Images/Beroi/processed_S20250323_0139.jpg,Beroi,3,Beroi/g728,test
+Original_Images/Beroi/processed_S20250323_0140.jpg,Beroi,3,Beroi/g729,train
+Original_Images/Beroi/processed_S20250323_0141.jpg,Beroi,3,Beroi/g730,train
+Original_Images/Beroi/processed_S20250323_0142.jpg,Beroi,3,Beroi/g731,train
+Original_Images/Beroi/processed_S20250323_0143.jpg,Beroi,3,Beroi/g732,val
+Original_Images/Beroi/processed_S20250323_0144.jpg,Beroi,3,Beroi/g733,val
+Original_Images/Beroi/processed_S20250323_0145.jpg,Beroi,3,Beroi/g734,train
+Original_Images/Beroi/processed_S20250323_0146.jpg,Beroi,3,Beroi/g735,train
+Original_Images/Beroi/processed_S20250323_0147.jpg,Beroi,3,Beroi/g736,train
+Original_Images/Beroi/processed_S20250323_0148.jpg,Beroi,3,Beroi/g737,test
+Original_Images/Beroi/processed_S20250323_0149.jpg,Beroi,3,Beroi/g738,train
+Original_Images/Beroi/processed_S20250323_0150.jpg,Beroi,3,Beroi/g739,test
+Original_Images/Beroi/processed_S20250323_0151.jpg,Beroi,3,Beroi/g740,train
+Original_Images/Beroi/processed_S20250323_0152.jpg,Beroi,3,Beroi/g741,train
+Original_Images/Beroi/processed_S20250323_0153.jpg,Beroi,3,Beroi/g742,val
+Original_Images/Beroi/processed_S20250323_0154.jpg,Beroi,3,Beroi/g743,train
+Original_Images/Beroi/processed_S20250323_0155.jpg,Beroi,3,Beroi/g744,train
+Original_Images/Beroi/processed_S20250323_0156.jpg,Beroi,3,Beroi/g745,val
+Original_Images/Beroi/processed_S20250323_0157.jpg,Beroi,3,Beroi/g746,train
+Original_Images/Beroi/processed_S20250323_0158.jpg,Beroi,3,Beroi/g747,train
+Original_Images/Beroi/processed_S20250323_0159.jpg,Beroi,3,Beroi/g748,test
+Original_Images/Beroi/processed_S20250323_0160.jpg,Beroi,3,Beroi/g749,train
+Original_Images/Beroi/processed_S20250323_0161.jpg,Beroi,3,Beroi/g750,val
+Original_Images/Beroi/processed_S20250323_0162.jpg,Beroi,3,Beroi/g751,test
+Original_Images/Beroi/processed_S20250323_0163.jpg,Beroi,3,Beroi/g752,train
+Original_Images/Beroi/processed_S20250323_0164.jpg,Beroi,3,Beroi/g753,train
+Original_Images/Beroi/processed_S20250323_0165.jpg,Beroi,3,Beroi/g754,val
+Original_Images/Beroi/processed_S20250323_0168.jpg,Beroi,3,Beroi/g755,train
+Original_Images/Beroi/processed_S20250323_0169.jpg,Beroi,3,Beroi/g756,train
+Original_Images/Beroi/processed_S20250323_0170.jpg,Beroi,3,Beroi/g757,train
+Original_Images/Beroi/processed_S20250323_0171.jpg,Beroi,3,Beroi/g758,test
+Original_Images/Beroi/processed_S20250323_0172.jpg,Beroi,3,Beroi/g759,train
+Original_Images/Beroi/processed_S20250323_0173.jpg,Beroi,3,Beroi/g760,test
+Original_Images/Beroi/processed_S20250323_0174.jpg,Beroi,3,Beroi/g761,val
+Original_Images/Beroi/processed_S20250323_0175.jpg,Beroi,3,Beroi/g762,train
+Original_Images/Beroi/processed_S20250323_0176.jpg,Beroi,3,Beroi/g763,train
+Original_Images/Beroi/processed_S20250323_0177.jpg,Beroi,3,Beroi/g764,train
+Original_Images/Beroi/processed_S20250323_0178.jpg,Beroi,3,Beroi/g765,val
+Original_Images/Beroi/processed_S20250323_0179.jpg,Beroi,3,Beroi/g766,train
+Original_Images/Beroi/processed_S20250323_0180.jpg,Beroi,3,Beroi/g767,test
+Original_Images/Beroi/processed_S20250323_0181.jpg,Beroi,3,Beroi/g768,train
+Original_Images/Beroi/processed_S20250323_0182.jpg,Beroi,3,Beroi/g769,train
+Original_Images/Beroi/processed_S20250323_0183.jpg,Beroi,3,Beroi/g770,val
+Original_Images/Beroi/processed_S20250323_0184.jpg,Beroi,3,Beroi/g771,test
+Original_Images/Beroi/processed_S20250323_0185.jpg,Beroi,3,Beroi/g772,train
+Original_Images/Beroi/processed_S20250323_0186.jpg,Beroi,3,Beroi/g773,train
+Original_Images/Beroi/processed_S20250323_0187.jpg,Beroi,3,Beroi/g774,train
+Original_Images/Beroi/processed_S20250323_0188.jpg,Beroi,3,Beroi/g775,train
+Original_Images/Beroi/processed_S20250323_0189.jpg,Beroi,3,Beroi/g776,test
+Original_Images/Beroi/processed_S20250323_0190.jpg,Beroi,3,Beroi/g777,val
+Original_Images/Beroi/processed_S20250323_0191.jpg,Beroi,3,Beroi/g778,train
+Original_Images/Beroi/processed_S20250323_0192.jpg,Beroi,3,Beroi/g779,val
+Original_Images/Beroi/processed_S20250323_0193.jpg,Beroi,3,Beroi/g780,train
+Original_Images/Beroi/processed_S20250323_0194.jpg,Beroi,3,Beroi/g781,train
+Original_Images/Beroi/processed_S20250323_0195.jpg,Beroi,3,Beroi/g782,test
+Original_Images/Beroi/processed_S20250323_0196.jpg,Beroi,3,Beroi/g783,train
+Original_Images/Beroi/processed_S20250323_0197.jpg,Beroi,3,Beroi/g784,train
+Original_Images/Beroi/processed_S20250323_0198.jpg,Beroi,3,Beroi/g785,val
+Original_Images/Beroi/processed_S20250323_0199.jpg,Beroi,3,Beroi/g786,train
+Original_Images/Beroi/processed_S20250323_0200.jpg,Beroi,3,Beroi/g787,test
+Original_Images/Beroi/processed_S20250323_0201.jpg,Beroi,3,Beroi/g788,train
+Original_Images/Beroi/processed_S20250323_0202.jpg,Beroi,3,Beroi/g789,train
+Original_Images/Beroi/processed_S20250323_0203.jpg,Beroi,3,Beroi/g790,val
+Original_Images/Beroi/processed_S20250323_0204.jpg,Beroi,3,Beroi/g791,train
+Original_Images/Beroi/processed_S20250323_0205.jpg,Beroi,3,Beroi/g792,train
+Original_Images/Beroi/processed_S20250323_0206.jpg,Beroi,3,Beroi/g793,test
+Original_Images/Beroi/processed_S20250323_0207.jpg,Beroi,3,Beroi/g794,train
+Original_Images/Beroi/processed_S20250323_0208.jpg,Beroi,3,Beroi/g795,val
+Original_Images/Beroi/processed_S20250323_0209.jpg,Beroi,3,Beroi/g796,train
+Original_Images/Beroi/processed_S20250323_0211.jpg,Beroi,3,Beroi/g797,train
+Original_Images/Chinigura/processed_S20250423_0001.jpg,Chinigura,4,Chinigura/g798,train
+Original_Images/Chinigura/processed_S20250423_0002.jpg,Chinigura,4,Chinigura/g799,test
+Original_Images/Chinigura/processed_S20250423_0003.jpg,Chinigura,4,Chinigura/g800,train
+Original_Images/Chinigura/processed_S20250423_0004.jpg,Chinigura,4,Chinigura/g801,test
+Original_Images/Chinigura/processed_S20250423_0005.jpg,Chinigura,4,Chinigura/g802,train
+Original_Images/Chinigura/processed_S20250423_0006.jpg,Chinigura,4,Chinigura/g803,val
+Original_Images/Chinigura/processed_S20250423_0007.jpg,Chinigura,4,Chinigura/g804,val
+Original_Images/Chinigura/processed_S20250423_0008.jpg,Chinigura,4,Chinigura/g805,train
+Original_Images/Chinigura/processed_S20250423_0009.jpg,Chinigura,4,Chinigura/g806,test
+Original_Images/Chinigura/processed_S20250423_0010.jpg,Chinigura,4,Chinigura/g807,val
+Original_Images/Chinigura/processed_S20250423_0011.jpg,Chinigura,4,Chinigura/g808,train
+Original_Images/Chinigura/processed_S20250423_0012.jpg,Chinigura,4,Chinigura/g809,train
+Original_Images/Chinigura/processed_S20250423_0013.jpg,Chinigura,4,Chinigura/g810,train
+Original_Images/Chinigura/processed_S20250423_0014.jpg,Chinigura,4,Chinigura/g811,train
+Original_Images/Chinigura/processed_S20250423_0015.jpg,Chinigura,4,Chinigura/g812,test
+Original_Images/Chinigura/processed_S20250423_0016.jpg,Chinigura,4,Chinigura/g813,train
+Original_Images/Chinigura/processed_S20250423_0017.jpg,Chinigura,4,Chinigura/g814,train
+Original_Images/Chinigura/processed_S20250423_0018.jpg,Chinigura,4,Chinigura/g815,train
+Original_Images/Chinigura/processed_S20250423_0019.jpg,Chinigura,4,Chinigura/g816,val
+Original_Images/Chinigura/processed_S20250423_0020.jpg,Chinigura,4,Chinigura/g817,train
+Original_Images/Chinigura/processed_S20250423_0021.jpg,Chinigura,4,Chinigura/g818,test
+Original_Images/Chinigura/processed_S20250423_0022.jpg,Chinigura,4,Chinigura/g819,train
+Original_Images/Chinigura/processed_S20250423_0023.jpg,Chinigura,4,Chinigura/g820,test
+Original_Images/Chinigura/processed_S20250423_0024.jpg,Chinigura,4,Chinigura/g821,train
+Original_Images/Chinigura/processed_S20250423_0025.jpg,Chinigura,4,Chinigura/g822,val
+Original_Images/Chinigura/processed_S20250423_0026.jpg,Chinigura,4,Chinigura/g823,train
+Original_Images/Chinigura/processed_S20250423_0027.jpg,Chinigura,4,Chinigura/g824,train
+Original_Images/Chinigura/processed_S20250423_0028.jpg,Chinigura,4,Chinigura/g825,train
+Original_Images/Chinigura/processed_S20250423_0029.jpg,Chinigura,4,Chinigura/g826,val
+Original_Images/Chinigura/processed_S20250423_0030.jpg,Chinigura,4,Chinigura/g827,test
+Original_Images/Chinigura/processed_S20250423_0031.jpg,Chinigura,4,Chinigura/g828,train
+Original_Images/Chinigura/processed_S20250423_0032.jpg,Chinigura,4,Chinigura/g829,train
+Original_Images/Chinigura/processed_S20250423_0033.jpg,Chinigura,4,Chinigura/g830,val
+Original_Images/Chinigura/processed_S20250423_0034.jpg,Chinigura,4,Chinigura/g831,train
+Original_Images/Chinigura/processed_S20250423_0036.jpg,Chinigura,4,Chinigura/g832,train
+Original_Images/Chinigura/processed_S20250423_0037.jpg,Chinigura,4,Chinigura/g833,train
+Original_Images/Chinigura/processed_S20250423_0038.jpg,Chinigura,4,Chinigura/g834,train
+Original_Images/Chinigura/processed_S20250423_0039.jpg,Chinigura,4,Chinigura/g835,train
+Original_Images/Chinigura/processed_S20250423_0040.jpg,Chinigura,4,Chinigura/g836,test
+Original_Images/Chinigura/processed_S20250423_0041.jpg,Chinigura,4,Chinigura/g837,test
+Original_Images/Chinigura/processed_S20250423_0042.jpg,Chinigura,4,Chinigura/g838,train
+Original_Images/Chinigura/processed_S20250423_0043.jpg,Chinigura,4,Chinigura/g839,train
+Original_Images/Chinigura/processed_S20250423_0045.jpg,Chinigura,4,Chinigura/g840,val
+Original_Images/Chinigura/processed_S20250423_0046.jpg,Chinigura,4,Chinigura/g841,val
+Original_Images/Chinigura/processed_S20250423_0047.jpg,Chinigura,4,Chinigura/g842,test
+Original_Images/Chinigura/processed_S20250423_0048.jpg,Chinigura,4,Chinigura/g843,train
+Original_Images/Chinigura/processed_S20250423_0049.jpg,Chinigura,4,Chinigura/g844,train
+Original_Images/Chinigura/processed_S20250423_0050.jpg,Chinigura,4,Chinigura/g845,val
+Original_Images/Chinigura/processed_S20250423_0051.jpg,Chinigura,4,Chinigura/g846,test
+Original_Images/Chinigura/processed_S20250423_0052.jpg,Chinigura,4,Chinigura/g847,train
+Original_Images/Chinigura/processed_S20250423_0053.jpg,Chinigura,4,Chinigura/g848,train
+Original_Images/Chinigura/processed_S20250423_0054.jpg,Chinigura,4,Chinigura/g849,val
+Original_Images/Chinigura/processed_S20250423_0056.jpg,Chinigura,4,Chinigura/g850,train
+Original_Images/Chinigura/processed_S20250423_0057.jpg,Chinigura,4,Chinigura/g851,test
+Original_Images/Chinigura/processed_S20250423_0058.jpg,Chinigura,4,Chinigura/g852,test
+Original_Images/Chinigura/processed_S20250423_0059.jpg,Chinigura,4,Chinigura/g853,train
+Original_Images/Chinigura/processed_S20250423_0060.jpg,Chinigura,4,Chinigura/g854,train
+Original_Images/Chinigura/processed_S20250423_0073.jpg,Chinigura,4,Chinigura/g855,train
+Original_Images/Chinigura/processed_S20250423_0074.jpg,Chinigura,4,Chinigura/g856,train
+Original_Images/Chinigura/processed_S20250423_0075.jpg,Chinigura,4,Chinigura/g857,val
+Original_Images/Chinigura/processed_S20250423_0076.jpg,Chinigura,4,Chinigura/g858,train
+Original_Images/Chinigura/processed_S20250423_0077.jpg,Chinigura,4,Chinigura/g859,train
+Original_Images/Chinigura/processed_S20250423_0078.jpg,Chinigura,4,Chinigura/g860,train
+Original_Images/Chinigura/processed_S20250423_0079.jpg,Chinigura,4,Chinigura/g861,val
+Original_Images/Chinigura/processed_S20250423_0080.jpg,Chinigura,4,Chinigura/g862,test
+Original_Images/Chinigura/processed_S20250423_0081.jpg,Chinigura,4,Chinigura/g863,train
+Original_Images/Chinigura/processed_S20250423_0082.jpg,Chinigura,4,Chinigura/g864,train
+Original_Images/Chinigura/processed_S20250423_0083.jpg,Chinigura,4,Chinigura/g865,val
+Original_Images/Chinigura/processed_S20250423_0084.jpg,Chinigura,4,Chinigura/g866,test
+Original_Images/Chinigura/processed_S20250423_0085.jpg,Chinigura,4,Chinigura/g867,train
+Original_Images/Chinigura/processed_S20250423_0086.jpg,Chinigura,4,Chinigura/g868,train
+Original_Images/Chinigura/processed_S20250423_0087.jpg,Chinigura,4,Chinigura/g869,train
+Original_Images/Chinigura/processed_S20250423_0088.jpg,Chinigura,4,Chinigura/g870,train
+Original_Images/Chinigura/processed_S20250423_0089.jpg,Chinigura,4,Chinigura/g871,val
+Original_Images/Chinigura/processed_S20250423_0090.jpg,Chinigura,4,Chinigura/g872,train
+Original_Images/Chinigura/processed_S20250423_0091.jpg,Chinigura,4,Chinigura/g873,test
+Original_Images/Chinigura/processed_S20250423_0092.jpg,Chinigura,4,Chinigura/g874,test
+Original_Images/Chinigura/processed_S20250423_0093.jpg,Chinigura,4,Chinigura/g875,train
+Original_Images/Chinigura/processed_S20250423_0094.jpg,Chinigura,4,Chinigura/g876,train
+Original_Images/Chinigura/processed_S20250423_0095.jpg,Chinigura,4,Chinigura/g877,val
+Original_Images/Chinigura/processed_S20250423_0096.jpg,Chinigura,4,Chinigura/g878,train
+Original_Images/Chinigura/processed_S20250423_0097.jpg,Chinigura,4,Chinigura/g879,train
+Original_Images/Chinigura/processed_S20250423_0098.jpg,Chinigura,4,Chinigura/g880,train
+Original_Images/Chinigura/processed_S20250423_0099.jpg,Chinigura,4,Chinigura/g881,test
+Original_Images/Chinigura/processed_S20250423_0100.jpg,Chinigura,4,Chinigura/g882,val
+Original_Images/Chinigura/processed_S20250423_0101.jpg,Chinigura,4,Chinigura/g883,train
+Original_Images/Chinigura/processed_S20250423_0102.jpg,Chinigura,4,Chinigura/g884,train
+Original_Images/Chinigura/processed_S20250423_0103.jpg,Chinigura,4,Chinigura/g885,val
+Original_Images/Chinigura/processed_S20250423_0104.jpg,Chinigura,4,Chinigura/g886,train
+Original_Images/Chinigura/processed_S20250423_0105.jpg,Chinigura,4,Chinigura/g887,test
+Original_Images/Chinigura/processed_S20250423_0106.jpg,Chinigura,4,Chinigura/g888,train
+Original_Images/Chinigura/processed_S20250423_0107.jpg,Chinigura,4,Chinigura/g889,train
+Original_Images/Chinigura/processed_S20250423_0108.jpg,Chinigura,4,Chinigura/g890,train
+Original_Images/Chinigura/processed_S20250423_0109.jpg,Chinigura,4,Chinigura/g891,val
+Original_Images/Chinigura/processed_S20250423_0110.jpg,Chinigura,4,Chinigura/g892,train
+Original_Images/Chinigura/processed_S20250423_0111.jpg,Chinigura,4,Chinigura/g893,test
+Original_Images/Chinigura/processed_S20250423_0112.jpg,Chinigura,4,Chinigura/g894,train
+Original_Images/Chinigura/processed_S20250423_0113.jpg,Chinigura,4,Chinigura/g895,val
+Original_Images/Chinigura/processed_S20250423_0114.jpg,Chinigura,4,Chinigura/g896,train
+Original_Images/Chinigura/processed_S20250423_0115.jpg,Chinigura,4,Chinigura/g897,test
+Original_Images/Chinigura/processed_S20250423_0116.jpg,Chinigura,4,Chinigura/g898,train
+Original_Images/Chinigura/processed_S20250423_0117.jpg,Chinigura,4,Chinigura/g899,train
+Original_Images/Chinigura/processed_S20250423_0118.jpg,Chinigura,4,Chinigura/g900,val
+Original_Images/Chinigura/processed_S20250423_0119.jpg,Chinigura,4,Chinigura/g901,train
+Original_Images/Chinigura/processed_S20250423_0120.jpg,Chinigura,4,Chinigura/g902,train
+Original_Images/Chinigura/processed_S20250423_0121.jpg,Chinigura,4,Chinigura/g903,train
+Original_Images/Chinigura/processed_S20250423_0122.jpg,Chinigura,4,Chinigura/g904,test
+Original_Images/Chinigura/processed_S20250423_0123.jpg,Chinigura,4,Chinigura/g905,val
+Original_Images/Chinigura/processed_S20250423_0124.jpg,Chinigura,4,Chinigura/g906,val
+Original_Images/Chinigura/processed_S20250423_0125.jpg,Chinigura,4,Chinigura/g907,test
+Original_Images/Chinigura/processed_S20250423_0126.jpg,Chinigura,4,Chinigura/g908,test
+Original_Images/Chinigura/processed_S20250423_0127.jpg,Chinigura,4,Chinigura/g909,train
+Original_Images/Chinigura/processed_S20250423_0128.jpg,Chinigura,4,Chinigura/g910,train
+Original_Images/Chinigura/processed_S20250423_0129.jpg,Chinigura,4,Chinigura/g911,test
+Original_Images/Chinigura/processed_S20250423_0130.jpg,Chinigura,4,Chinigura/g912,train
+Original_Images/Chinigura/processed_S20250423_0131.jpg,Chinigura,4,Chinigura/g913,val
+Original_Images/Chinigura/processed_S20250423_0132.jpg,Chinigura,4,Chinigura/g914,train
+Original_Images/Chinigura/processed_S20250423_0133.jpg,Chinigura,4,Chinigura/g915,train
+Original_Images/Chinigura/processed_S20250423_0134.jpg,Chinigura,4,Chinigura/g916,train
+Original_Images/Chinigura/processed_S20250423_0135.jpg,Chinigura,4,Chinigura/g917,train
+Original_Images/Chinigura/processed_S20250423_0136.jpg,Chinigura,4,Chinigura/g918,train
+Original_Images/Chinigura/processed_S20250423_0137.jpg,Chinigura,4,Chinigura/g919,train
+Original_Images/Chinigura/processed_S20250423_0138.jpg,Chinigura,4,Chinigura/g920,train
+Original_Images/Chinigura/processed_S20250423_0139.jpg,Chinigura,4,Chinigura/g921,val
+Original_Images/Chinigura/processed_S20250423_0140.jpg,Chinigura,4,Chinigura/g922,train
+Original_Images/Chinigura/processed_S20250423_0141.jpg,Chinigura,4,Chinigura/g923,train
+Original_Images/Chinigura/processed_S20250423_0142.jpg,Chinigura,4,Chinigura/g924,val
+Original_Images/Chinigura/processed_S20250423_0143.jpg,Chinigura,4,Chinigura/g925,test
+Original_Images/Chinigura/processed_S20250423_0144.jpg,Chinigura,4,Chinigura/g926,train
+Original_Images/Chinigura/processed_S20250423_0145.jpg,Chinigura,4,Chinigura/g927,test
+Original_Images/Chinigura/processed_S20250423_0146.jpg,Chinigura,4,Chinigura/g928,train
+Original_Images/Chinigura/processed_S20250423_0147.jpg,Chinigura,4,Chinigura/g929,train
+Original_Images/Chinigura/processed_S20250423_0148.jpg,Chinigura,4,Chinigura/g930,train
+Original_Images/Chinigura/processed_S20250423_0149.jpg,Chinigura,4,Chinigura/g931,train
+Original_Images/Chinigura/processed_S20250423_0150.jpg,Chinigura,4,Chinigura/g932,test
+Original_Images/Chinigura/processed_S20250423_0151.jpg,Chinigura,4,Chinigura/g933,val
+Original_Images/Chinigura/processed_S20250423_0152.jpg,Chinigura,4,Chinigura/g934,train
+Original_Images/Chinigura/processed_S20250423_0153.jpg,Chinigura,4,Chinigura/g935,val
+Original_Images/Chinigura/processed_S20250423_0154.jpg,Chinigura,4,Chinigura/g936,test
+Original_Images/Chinigura/processed_S20250423_0155.jpg,Chinigura,4,Chinigura/g937,train
+Original_Images/Chinigura/processed_S20250423_0156.jpg,Chinigura,4,Chinigura/g938,train
+Original_Images/Chinigura/processed_S20250423_0157.jpg,Chinigura,4,Chinigura/g939,train
+Original_Images/Chinigura/processed_S20250423_0158.jpg,Chinigura,4,Chinigura/g940,val
+Original_Images/Chinigura/processed_S20250423_0159.jpg,Chinigura,4,Chinigura/g941,train
+Original_Images/Chinigura/processed_S20250423_0160.jpg,Chinigura,4,Chinigura/g942,test
+Original_Images/Chinigura/processed_S20250423_0161.jpg,Chinigura,4,Chinigura/g943,train
+Original_Images/Chinigura/processed_S20250423_0162.jpg,Chinigura,4,Chinigura/g944,train
+Original_Images/Chinigura/processed_S20250423_0163.jpg,Chinigura,4,Chinigura/g945,test
+Original_Images/Chinigura/processed_S20250423_0164.jpg,Chinigura,4,Chinigura/g946,train
+Original_Images/Chinigura/processed_S20250423_0165.jpg,Chinigura,4,Chinigura/g947,val
+Original_Images/Chinigura/processed_S20250423_0166.jpg,Chinigura,4,Chinigura/g948,train
+Original_Images/Chinigura/processed_S20250423_0167.jpg,Chinigura,4,Chinigura/g949,train
+Original_Images/Chinigura/processed_S20250423_0168.jpg,Chinigura,4,Chinigura/g950,val
+Original_Images/Chinigura/processed_S20250423_0169.jpg,Chinigura,4,Chinigura/g951,train
+Original_Images/Chinigura/processed_S20250423_0170.jpg,Chinigura,4,Chinigura/g952,test
+Original_Images/Chinigura/processed_S20250423_0171.jpg,Chinigura,4,Chinigura/g953,val
+Original_Images/Chinigura/processed_S20250423_0172.jpg,Chinigura,4,Chinigura/g954,train
+Original_Images/Chinigura/processed_S20250423_0173.jpg,Chinigura,4,Chinigura/g955,train
+Original_Images/Chinigura/processed_S20250423_0174.jpg,Chinigura,4,Chinigura/g956,test
+Original_Images/Chinigura/processed_S20250423_0175.jpg,Chinigura,4,Chinigura/g957,train
+Original_Images/Chinigura/processed_S20250423_0176.jpg,Chinigura,4,Chinigura/g958,train
+Original_Images/Chinigura/processed_S20250423_0177.jpg,Chinigura,4,Chinigura/g959,train
+Original_Images/Chinigura/processed_S20250423_0178.jpg,Chinigura,4,Chinigura/g960,train
+Original_Images/Chinigura/processed_S20250423_0179.jpg,Chinigura,4,Chinigura/g961,val
+Original_Images/Chinigura/processed_S20250423_0180.jpg,Chinigura,4,Chinigura/g962,train
+Original_Images/Chinigura/processed_S20250423_0181.jpg,Chinigura,4,Chinigura/g963,test
+Original_Images/Chinigura/processed_S20250423_0182.jpg,Chinigura,4,Chinigura/g964,train
+Original_Images/Chinigura/processed_S20250423_0183.jpg,Chinigura,4,Chinigura/g965,train
+Original_Images/Chinigura/processed_S20250423_0184.jpg,Chinigura,4,Chinigura/g966,val
+Original_Images/Chinigura/processed_S20250423_0185.jpg,Chinigura,4,Chinigura/g967,test
+Original_Images/Chinigura/processed_S20250423_0186.jpg,Chinigura,4,Chinigura/g968,train
+Original_Images/Chinigura/processed_S20250423_0187.jpg,Chinigura,4,Chinigura/g969,train
+Original_Images/Chinigura/processed_S20250423_0188.jpg,Chinigura,4,Chinigura/g970,val
+Original_Images/Chinigura/processed_S20250423_0189.jpg,Chinigura,4,Chinigura/g971,train
+Original_Images/Chinigura/processed_S20250423_0190.jpg,Chinigura,4,Chinigura/g972,test
+Original_Images/Chinigura/processed_S20250423_0191.jpg,Chinigura,4,Chinigura/g973,train
+Original_Images/Chinigura/processed_S20250423_0192.jpg,Chinigura,4,Chinigura/g974,train
+Original_Images/Chinigura/processed_S20250423_0193.jpg,Chinigura,4,Chinigura/g975,train
+Original_Images/Chinigura/processed_S20250423_0194.jpg,Chinigura,4,Chinigura/g976,train
+Original_Images/Chinigura/processed_S20250423_0195.jpg,Chinigura,4,Chinigura/g977,test
+Original_Images/Chinigura/processed_S20250423_0196.jpg,Chinigura,4,Chinigura/g978,val
+Original_Images/Chinigura/processed_S20250423_0197.jpg,Chinigura,4,Chinigura/g979,train
+Original_Images/Chinigura/processed_S20250423_0198.jpg,Chinigura,4,Chinigura/g980,train
+Original_Images/Chinigura/processed_S20250423_0199.jpg,Chinigura,4,Chinigura/g981,val
+Original_Images/Chinigura/processed_S20250423_0200.jpg,Chinigura,4,Chinigura/g982,test
+Original_Images/Chinigura/processed_S20250423_0201.jpg,Chinigura,4,Chinigura/g983,test
+Original_Images/Chinigura/processed_S20250423_0202.jpg,Chinigura,4,Chinigura/g984,train
+Original_Images/Chinigura/processed_S20250423_0203.jpg,Chinigura,4,Chinigura/g985,train
+Original_Images/Chinigura/processed_S20250423_0204.jpg,Chinigura,4,Chinigura/g986,train
+Original_Images/Chinigura/processed_S20250423_0205.jpg,Chinigura,4,Chinigura/g987,val
+Original_Images/Chinigura/processed_S20250423_0206.jpg,Chinigura,4,Chinigura/g988,train
+Original_Images/Chinigura/processed_S20250423_0207.jpg,Chinigura,4,Chinigura/g989,train
+Original_Images/Chinigura/processed_S20250423_0208.jpg,Chinigura,4,Chinigura/g990,test
+Original_Images/Chinigura/processed_S20250423_0209.jpg,Chinigura,4,Chinigura/g991,val
+Original_Images/Chinigura/processed_S20250423_0210.jpg,Chinigura,4,Chinigura/g992,train
+Original_Images/Chinigura/processed_S20250423_0211.jpg,Chinigura,4,Chinigura/g993,train
+Original_Images/Chinigura/processed_S20250423_0212.jpg,Chinigura,4,Chinigura/g994,train
+Original_Images/Chinigura/processed_S20250423_0213.jpg,Chinigura,4,Chinigura/g995,test
+Original_Images/Chinigura/processed_S20250423_0227.jpg,Chinigura,4,Chinigura/g996,val
+Original_Images/Chinigura/processed_S20250423_0228.jpg,Chinigura,4,Chinigura/g997,test
+Original_Images/Ghee Bhog/processed_S20250323_0001.jpg,Ghee Bhog,5,Ghee Bhog/g998,train
+Original_Images/Ghee Bhog/processed_S20250323_0002.jpg,Ghee Bhog,5,Ghee Bhog/g999,test
+Original_Images/Ghee Bhog/processed_S20250323_0003.jpg,Ghee Bhog,5,Ghee Bhog/g1000,test
+Original_Images/Ghee Bhog/processed_S20250323_0004.jpg,Ghee Bhog,5,Ghee Bhog/g1001,train
+Original_Images/Ghee Bhog/processed_S20250323_0005.jpg,Ghee Bhog,5,Ghee Bhog/g1002,train
+Original_Images/Ghee Bhog/processed_S20250323_0006.jpg,Ghee Bhog,5,Ghee Bhog/g1003,train
+Original_Images/Ghee Bhog/processed_S20250323_0007.jpg,Ghee Bhog,5,Ghee Bhog/g1004,train
+Original_Images/Ghee Bhog/processed_S20250323_0008.jpg,Ghee Bhog,5,Ghee Bhog/g1005,train
+Original_Images/Ghee Bhog/processed_S20250323_0009.jpg,Ghee Bhog,5,Ghee Bhog/g1006,train
+Original_Images/Ghee Bhog/processed_S20250323_0010.jpg,Ghee Bhog,5,Ghee Bhog/g1007,train
+Original_Images/Ghee Bhog/processed_S20250323_0011.jpg,Ghee Bhog,5,Ghee Bhog/g1008,test
+Original_Images/Ghee Bhog/processed_S20250323_0012.jpg,Ghee Bhog,5,Ghee Bhog/g1009,val
+Original_Images/Ghee Bhog/processed_S20250323_0013.jpg,Ghee Bhog,5,Ghee Bhog/g1010,val
+Original_Images/Ghee Bhog/processed_S20250323_0014.jpg,Ghee Bhog,5,Ghee Bhog/g1011,train
+Original_Images/Ghee Bhog/processed_S20250323_0015.jpg,Ghee Bhog,5,Ghee Bhog/g1012,train
+Original_Images/Ghee Bhog/processed_S20250323_0016.jpg,Ghee Bhog,5,Ghee Bhog/g1013,val
+Original_Images/Ghee Bhog/processed_S20250323_0017.jpg,Ghee Bhog,5,Ghee Bhog/g1014,val
+Original_Images/Ghee Bhog/processed_S20250323_0018.jpg,Ghee Bhog,5,Ghee Bhog/g1015,train
+Original_Images/Ghee Bhog/processed_S20250323_0019.jpg,Ghee Bhog,5,Ghee Bhog/g1016,test
+Original_Images/Ghee Bhog/processed_S20250323_0020.jpg,Ghee Bhog,5,Ghee Bhog/g1017,train
+Original_Images/Ghee Bhog/processed_S20250323_0021.jpg,Ghee Bhog,5,Ghee Bhog/g1018,train
+Original_Images/Ghee Bhog/processed_S20250323_0022.jpg,Ghee Bhog,5,Ghee Bhog/g1019,train
+Original_Images/Ghee Bhog/processed_S20250323_0023.jpg,Ghee Bhog,5,Ghee Bhog/g1020,val
+Original_Images/Ghee Bhog/processed_S20250323_0024.jpg,Ghee Bhog,5,Ghee Bhog/g1021,test
+Original_Images/Ghee Bhog/processed_S20250323_0025.jpg,Ghee Bhog,5,Ghee Bhog/g1022,train
+Original_Images/Ghee Bhog/processed_S20250323_0026.jpg,Ghee Bhog,5,Ghee Bhog/g1023,train
+Original_Images/Ghee Bhog/processed_S20250323_0027.jpg,Ghee Bhog,5,Ghee Bhog/g1024,train
+Original_Images/Ghee Bhog/processed_S20250323_0028.jpg,Ghee Bhog,5,Ghee Bhog/g1025,test
+Original_Images/Ghee Bhog/processed_S20250323_0029.jpg,Ghee Bhog,5,Ghee Bhog/g1026,train
+Original_Images/Ghee Bhog/processed_S20250323_0031.jpg,Ghee Bhog,5,Ghee Bhog/g1027,train
+Original_Images/Ghee Bhog/processed_S20250323_0032.jpg,Ghee Bhog,5,Ghee Bhog/g1028,test
+Original_Images/Ghee Bhog/processed_S20250323_0033.jpg,Ghee Bhog,5,Ghee Bhog/g1029,train
+Original_Images/Ghee Bhog/processed_S20250323_0034.jpg,Ghee Bhog,5,Ghee Bhog/g1030,val
+Original_Images/Ghee Bhog/processed_S20250323_0035.jpg,Ghee Bhog,5,Ghee Bhog/g1031,train
+Original_Images/Ghee Bhog/processed_S20250323_0036.jpg,Ghee Bhog,5,Ghee Bhog/g1032,train
+Original_Images/Ghee Bhog/processed_S20250323_0037.jpg,Ghee Bhog,5,Ghee Bhog/g1033,train
+Original_Images/Ghee Bhog/processed_S20250323_0038.jpg,Ghee Bhog,5,Ghee Bhog/g1034,val
+Original_Images/Ghee Bhog/processed_S20250323_0039.jpg,Ghee Bhog,5,Ghee Bhog/g1035,train
+Original_Images/Ghee Bhog/processed_S20250323_0040.jpg,Ghee Bhog,5,Ghee Bhog/g1036,test
+Original_Images/Ghee Bhog/processed_S20250323_0041.jpg,Ghee Bhog,5,Ghee Bhog/g1037,train
+Original_Images/Ghee Bhog/processed_S20250323_0042.jpg,Ghee Bhog,5,Ghee Bhog/g1038,val
+Original_Images/Ghee Bhog/processed_S20250323_0043.jpg,Ghee Bhog,5,Ghee Bhog/g1039,test
+Original_Images/Ghee Bhog/processed_S20250323_0044.jpg,Ghee Bhog,5,Ghee Bhog/g1040,train
+Original_Images/Ghee Bhog/processed_S20250323_0045.jpg,Ghee Bhog,5,Ghee Bhog/g1041,train
+Original_Images/Ghee Bhog/processed_S20250323_0046.jpg,Ghee Bhog,5,Ghee Bhog/g1042,train
+Original_Images/Ghee Bhog/processed_S20250323_0047.jpg,Ghee Bhog,5,Ghee Bhog/g1043,val
+Original_Images/Ghee Bhog/processed_S20250323_0057.jpg,Ghee Bhog,5,Ghee Bhog/g1044,test
+Original_Images/Ghee Bhog/processed_S20250323_0058.jpg,Ghee Bhog,5,Ghee Bhog/g1045,train
+Original_Images/Ghee Bhog/processed_S20250323_0067.jpg,Ghee Bhog,5,Ghee Bhog/g1046,train
+Original_Images/Ghee Bhog/processed_S20250323_0068.jpg,Ghee Bhog,5,Ghee Bhog/g1047,train
+Original_Images/Ghee Bhog/processed_S20250323_0069.jpg,Ghee Bhog,5,Ghee Bhog/g1048,train
+Original_Images/Ghee Bhog/processed_S20250323_0070.jpg,Ghee Bhog,5,Ghee Bhog/g1049,val
+Original_Images/Ghee Bhog/processed_S20250323_0071.jpg,Ghee Bhog,5,Ghee Bhog/g1050,test
+Original_Images/Ghee Bhog/processed_S20250323_0072.jpg,Ghee Bhog,5,Ghee Bhog/g1051,train
+Original_Images/Ghee Bhog/processed_S20250323_0073.jpg,Ghee Bhog,5,Ghee Bhog/g1052,val
+Original_Images/Ghee Bhog/processed_S20250323_0074.jpg,Ghee Bhog,5,Ghee Bhog/g1053,train
+Original_Images/Ghee Bhog/processed_S20250323_0075.jpg,Ghee Bhog,5,Ghee Bhog/g1054,train
+Original_Images/Ghee Bhog/processed_S20250323_0076.jpg,Ghee Bhog,5,Ghee Bhog/g1055,test
+Original_Images/Ghee Bhog/processed_S20250323_0077.jpg,Ghee Bhog,5,Ghee Bhog/g1056,train
+Original_Images/Ghee Bhog/processed_S20250323_0078.jpg,Ghee Bhog,5,Ghee Bhog/g1057,train
+Original_Images/Ghee Bhog/processed_S20250323_0079.jpg,Ghee Bhog,5,Ghee Bhog/g1058,train
+Original_Images/Ghee Bhog/processed_S20250323_0080.jpg,Ghee Bhog,5,Ghee Bhog/g1059,test
+Original_Images/Ghee Bhog/processed_S20250323_0081.jpg,Ghee Bhog,5,Ghee Bhog/g1060,val
+Original_Images/Ghee Bhog/processed_S20250323_0082.jpg,Ghee Bhog,5,Ghee Bhog/g1061,train
+Original_Images/Ghee Bhog/processed_S20250323_0083.jpg,Ghee Bhog,5,Ghee Bhog/g1062,train
+Original_Images/Ghee Bhog/processed_S20250323_0084.jpg,Ghee Bhog,5,Ghee Bhog/g1063,test
+Original_Images/Ghee Bhog/processed_S20250323_0085.jpg,Ghee Bhog,5,Ghee Bhog/g1064,val
+Original_Images/Ghee Bhog/processed_S20250323_0086.jpg,Ghee Bhog,5,Ghee Bhog/g1065,train
+Original_Images/Ghee Bhog/processed_S20250323_0087.jpg,Ghee Bhog,5,Ghee Bhog/g1066,val
+Original_Images/Ghee Bhog/processed_S20250323_0088.jpg,Ghee Bhog,5,Ghee Bhog/g1067,train
+Original_Images/Ghee Bhog/processed_S20250323_0089.jpg,Ghee Bhog,5,Ghee Bhog/g1068,train
+Original_Images/Ghee Bhog/processed_S20250323_0090.jpg,Ghee Bhog,5,Ghee Bhog/g1069,test
+Original_Images/Ghee Bhog/processed_S20250323_0091.jpg,Ghee Bhog,5,Ghee Bhog/g1070,train
+Original_Images/Ghee Bhog/processed_S20250323_0092.jpg,Ghee Bhog,5,Ghee Bhog/g1071,train
+Original_Images/Ghee Bhog/processed_S20250323_0093.jpg,Ghee Bhog,5,Ghee Bhog/g1072,train
+Original_Images/Ghee Bhog/processed_S20250323_0094.jpg,Ghee Bhog,5,Ghee Bhog/g1073,val
+Original_Images/Ghee Bhog/processed_S20250323_0095.jpg,Ghee Bhog,5,Ghee Bhog/g1074,train
+Original_Images/Ghee Bhog/processed_S20250323_0096.jpg,Ghee Bhog,5,Ghee Bhog/g1075,test
+Original_Images/Ghee Bhog/processed_S20250323_0097.jpg,Ghee Bhog,5,Ghee Bhog/g1076,train
+Original_Images/Ghee Bhog/processed_S20250323_0098.jpg,Ghee Bhog,5,Ghee Bhog/g1077,train
+Original_Images/Ghee Bhog/processed_S20250323_0099.jpg,Ghee Bhog,5,Ghee Bhog/g1078,test
+Original_Images/Ghee Bhog/processed_S20250323_0100.jpg,Ghee Bhog,5,Ghee Bhog/g1079,train
+Original_Images/Ghee Bhog/processed_S20250323_0101.jpg,Ghee Bhog,5,Ghee Bhog/g1080,val
+Original_Images/Ghee Bhog/processed_S20250323_0102.jpg,Ghee Bhog,5,Ghee Bhog/g1081,train
+Original_Images/Ghee Bhog/processed_S20250323_0103.jpg,Ghee Bhog,5,Ghee Bhog/g1082,val
+Original_Images/Ghee Bhog/processed_S20250323_0104.jpg,Ghee Bhog,5,Ghee Bhog/g1083,train
+Original_Images/Ghee Bhog/processed_S20250323_0105.jpg,Ghee Bhog,5,Ghee Bhog/g1084,val
+Original_Images/Ghee Bhog/processed_S20250323_0106.jpg,Ghee Bhog,5,Ghee Bhog/g1085,train
+Original_Images/Ghee Bhog/processed_S20250323_0107.jpg,Ghee Bhog,5,Ghee Bhog/g1086,test
+Original_Images/Ghee Bhog/processed_S20250323_0108.jpg,Ghee Bhog,5,Ghee Bhog/g1087,train
+Original_Images/Ghee Bhog/processed_S20250323_0109.jpg,Ghee Bhog,5,Ghee Bhog/g1088,train
+Original_Images/Ghee Bhog/processed_S20250323_0110.jpg,Ghee Bhog,5,Ghee Bhog/g1089,train
+Original_Images/Ghee Bhog/processed_S20250323_0111.jpg,Ghee Bhog,5,Ghee Bhog/g1090,test
+Original_Images/Ghee Bhog/processed_S20250323_0112.jpg,Ghee Bhog,5,Ghee Bhog/g1091,train
+Original_Images/Ghee Bhog/processed_S20250323_0113.jpg,Ghee Bhog,5,Ghee Bhog/g1092,train
+Original_Images/Ghee Bhog/processed_S20250323_0114.jpg,Ghee Bhog,5,Ghee Bhog/g1093,val
+Original_Images/Ghee Bhog/processed_S20250323_0115.jpg,Ghee Bhog,5,Ghee Bhog/g1094,test
+Original_Images/Ghee Bhog/processed_S20250323_0116.jpg,Ghee Bhog,5,Ghee Bhog/g1095,train
+Original_Images/Ghee Bhog/processed_S20250323_0117.jpg,Ghee Bhog,5,Ghee Bhog/g1096,train
+Original_Images/Ghee Bhog/processed_S20250323_0118.jpg,Ghee Bhog,5,Ghee Bhog/g1097,train
+Original_Images/Ghee Bhog/processed_S20250323_0119.jpg,Ghee Bhog,5,Ghee Bhog/g1098,train
+Original_Images/Ghee Bhog/processed_S20250323_0120.jpg,Ghee Bhog,5,Ghee Bhog/g1099,test
+Original_Images/Ghee Bhog/processed_S20250323_0121.jpg,Ghee Bhog,5,Ghee Bhog/g1100,val
+Original_Images/Ghee Bhog/processed_S20250323_0122.jpg,Ghee Bhog,5,Ghee Bhog/g1101,train
+Original_Images/Ghee Bhog/processed_S20250323_0123.jpg,Ghee Bhog,5,Ghee Bhog/g1102,train
+Original_Images/Ghee Bhog/processed_S20250323_0124.jpg,Ghee Bhog,5,Ghee Bhog/g1103,train
+Original_Images/Ghee Bhog/processed_S20250323_0125.jpg,Ghee Bhog,5,Ghee Bhog/g1104,test
+Original_Images/Ghee Bhog/processed_S20250323_0126.jpg,Ghee Bhog,5,Ghee Bhog/g1105,val
+Original_Images/Ghee Bhog/processed_S20250323_0127.jpg,Ghee Bhog,5,Ghee Bhog/g1106,train
+Original_Images/Ghee Bhog/processed_S20250323_0128.jpg,Ghee Bhog,5,Ghee Bhog/g1107,train
+Original_Images/Ghee Bhog/processed_S20250323_0129.jpg,Ghee Bhog,5,Ghee Bhog/g1108,val
+Original_Images/Ghee Bhog/processed_S20250323_0130.jpg,Ghee Bhog,5,Ghee Bhog/g1109,train
+Original_Images/Ghee Bhog/processed_S20250323_0131.jpg,Ghee Bhog,5,Ghee Bhog/g1110,train
+Original_Images/Ghee Bhog/processed_S20250323_0132.jpg,Ghee Bhog,5,Ghee Bhog/g1111,train
+Original_Images/Ghee Bhog/processed_S20250323_0133.jpg,Ghee Bhog,5,Ghee Bhog/g1112,val
+Original_Images/Ghee Bhog/processed_S20250323_0134.jpg,Ghee Bhog,5,Ghee Bhog/g1113,train
+Original_Images/Ghee Bhog/processed_S20250323_0135.jpg,Ghee Bhog,5,Ghee Bhog/g1114,test
+Original_Images/Ghee Bhog/processed_S20250323_0136.jpg,Ghee Bhog,5,Ghee Bhog/g1115,val
+Original_Images/Ghee Bhog/processed_S20250323_0137.jpg,Ghee Bhog,5,Ghee Bhog/g1116,test
+Original_Images/Ghee Bhog/processed_S20250323_0138.jpg,Ghee Bhog,5,Ghee Bhog/g1117,train
+Original_Images/Ghee Bhog/processed_S20250323_0139.jpg,Ghee Bhog,5,Ghee Bhog/g1118,train
+Original_Images/Ghee Bhog/processed_S20250323_0140.jpg,Ghee Bhog,5,Ghee Bhog/g1119,val
+Original_Images/Ghee Bhog/processed_S20250323_0141.jpg,Ghee Bhog,5,Ghee Bhog/g1120,test
+Original_Images/Ghee Bhog/processed_S20250323_0142.jpg,Ghee Bhog,5,Ghee Bhog/g1121,train
+Original_Images/Ghee Bhog/processed_S20250323_0143.jpg,Ghee Bhog,5,Ghee Bhog/g1122,val
+Original_Images/Ghee Bhog/processed_S20250323_0144.jpg,Ghee Bhog,5,Ghee Bhog/g1123,train
+Original_Images/Ghee Bhog/processed_S20250323_0145.jpg,Ghee Bhog,5,Ghee Bhog/g1124,train
+Original_Images/Ghee Bhog/processed_S20250323_0146.jpg,Ghee Bhog,5,Ghee Bhog/g1125,train
+Original_Images/Ghee Bhog/processed_S20250323_0147.jpg,Ghee Bhog,5,Ghee Bhog/g1126,train
+Original_Images/Ghee Bhog/processed_S20250323_0148.jpg,Ghee Bhog,5,Ghee Bhog/g1127,train
+Original_Images/Ghee Bhog/processed_S20250323_0149.jpg,Ghee Bhog,5,Ghee Bhog/g1128,train
+Original_Images/Ghee Bhog/processed_S20250323_0150.jpg,Ghee Bhog,5,Ghee Bhog/g1129,train
+Original_Images/Ghee Bhog/processed_S20250323_0151.jpg,Ghee Bhog,5,Ghee Bhog/g1130,train
+Original_Images/Ghee Bhog/processed_S20250323_0152.jpg,Ghee Bhog,5,Ghee Bhog/g1131,test
+Original_Images/Ghee Bhog/processed_S20250323_0153.jpg,Ghee Bhog,5,Ghee Bhog/g1132,val
+Original_Images/Ghee Bhog/processed_S20250323_0154.jpg,Ghee Bhog,5,Ghee Bhog/g1133,test
+Original_Images/Ghee Bhog/processed_S20250323_0155.jpg,Ghee Bhog,5,Ghee Bhog/g1134,train
+Original_Images/Ghee Bhog/processed_S20250323_0156.jpg,Ghee Bhog,5,Ghee Bhog/g1135,test
+Original_Images/Ghee Bhog/processed_S20250323_0157.jpg,Ghee Bhog,5,Ghee Bhog/g1136,train
+Original_Images/Ghee Bhog/processed_S20250323_0158.jpg,Ghee Bhog,5,Ghee Bhog/g1137,train
+Original_Images/Ghee Bhog/processed_S20250323_0159.jpg,Ghee Bhog,5,Ghee Bhog/g1138,train
+Original_Images/Ghee Bhog/processed_S20250323_0160.jpg,Ghee Bhog,5,Ghee Bhog/g1139,test
+Original_Images/Ghee Bhog/processed_S20250323_0161.jpg,Ghee Bhog,5,Ghee Bhog/g1140,val
+Original_Images/Ghee Bhog/processed_S20250323_0162.jpg,Ghee Bhog,5,Ghee Bhog/g1141,train
+Original_Images/Ghee Bhog/processed_S20250323_0163.jpg,Ghee Bhog,5,Ghee Bhog/g1142,val
+Original_Images/Ghee Bhog/processed_S20250323_0164.jpg,Ghee Bhog,5,Ghee Bhog/g1143,test
+Original_Images/Ghee Bhog/processed_S20250323_0165.jpg,Ghee Bhog,5,Ghee Bhog/g1144,train
+Original_Images/Ghee Bhog/processed_S20250323_0166.jpg,Ghee Bhog,5,Ghee Bhog/g1145,train
+Original_Images/Ghee Bhog/processed_S20250323_0167.jpg,Ghee Bhog,5,Ghee Bhog/g1146,train
+Original_Images/Ghee Bhog/processed_S20250323_0168.jpg,Ghee Bhog,5,Ghee Bhog/g1147,train
+Original_Images/Ghee Bhog/processed_S20250323_0169.jpg,Ghee Bhog,5,Ghee Bhog/g1148,train
+Original_Images/Ghee Bhog/processed_S20250323_0170.jpg,Ghee Bhog,5,Ghee Bhog/g1149,val
+Original_Images/Ghee Bhog/processed_S20250323_0171.jpg,Ghee Bhog,5,Ghee Bhog/g1150,val
+Original_Images/Ghee Bhog/processed_S20250323_0172.jpg,Ghee Bhog,5,Ghee Bhog/g1151,train
+Original_Images/Ghee Bhog/processed_S20250323_0173.jpg,Ghee Bhog,5,Ghee Bhog/g1152,train
+Original_Images/Ghee Bhog/processed_S20250323_0174.jpg,Ghee Bhog,5,Ghee Bhog/g1153,test
+Original_Images/Ghee Bhog/processed_S20250323_0175.jpg,Ghee Bhog,5,Ghee Bhog/g1154,train
+Original_Images/Ghee Bhog/processed_S20250323_0176.jpg,Ghee Bhog,5,Ghee Bhog/g1155,test
+Original_Images/Ghee Bhog/processed_S20250323_0177.jpg,Ghee Bhog,5,Ghee Bhog/g1156,train
+Original_Images/Ghee Bhog/processed_S20250323_0178.jpg,Ghee Bhog,5,Ghee Bhog/g1157,train
+Original_Images/Ghee Bhog/processed_S20250323_0179.jpg,Ghee Bhog,5,Ghee Bhog/g1158,val
+Original_Images/Ghee Bhog/processed_S20250323_0180.jpg,Ghee Bhog,5,Ghee Bhog/g1159,train
+Original_Images/Ghee Bhog/processed_S20250323_0181.jpg,Ghee Bhog,5,Ghee Bhog/g1160,train
+Original_Images/Ghee Bhog/processed_S20250323_0182.jpg,Ghee Bhog,5,Ghee Bhog/g1161,test
+Original_Images/Ghee Bhog/processed_S20250323_0183.jpg,Ghee Bhog,5,Ghee Bhog/g1162,train
+Original_Images/Ghee Bhog/processed_S20250323_0184.jpg,Ghee Bhog,5,Ghee Bhog/g1163,train
+Original_Images/Ghee Bhog/processed_S20250323_0185.jpg,Ghee Bhog,5,Ghee Bhog/g1164,val
+Original_Images/Ghee Bhog/processed_S20250323_0186.jpg,Ghee Bhog,5,Ghee Bhog/g1165,train
+Original_Images/Ghee Bhog/processed_S20250323_0187.jpg,Ghee Bhog,5,Ghee Bhog/g1166,test
+Original_Images/Ghee Bhog/processed_S20250323_0188.jpg,Ghee Bhog,5,Ghee Bhog/g1167,train
+Original_Images/Ghee Bhog/processed_S20250323_0189.jpg,Ghee Bhog,5,Ghee Bhog/g1168,val
+Original_Images/Ghee Bhog/processed_S20250323_0190.jpg,Ghee Bhog,5,Ghee Bhog/g1169,test
+Original_Images/Ghee Bhog/processed_S20250323_0191.jpg,Ghee Bhog,5,Ghee Bhog/g1170,train
+Original_Images/Ghee Bhog/processed_S20250323_0192.jpg,Ghee Bhog,5,Ghee Bhog/g1171,train
+Original_Images/Ghee Bhog/processed_S20250323_0193.jpg,Ghee Bhog,5,Ghee Bhog/g1172,train
+Original_Images/Ghee Bhog/processed_S20250323_0194.jpg,Ghee Bhog,5,Ghee Bhog/g1173,train
+Original_Images/Ghee Bhog/processed_S20250323_0195.jpg,Ghee Bhog,5,Ghee Bhog/g1174,test
+Original_Images/Ghee Bhog/processed_S20250323_0196.jpg,Ghee Bhog,5,Ghee Bhog/g1175,val
+Original_Images/Ghee Bhog/processed_S20250323_0197.jpg,Ghee Bhog,5,Ghee Bhog/g1176,train
+Original_Images/Ghee Bhog/processed_S20250323_0198.jpg,Ghee Bhog,5,Ghee Bhog/g1177,train
+Original_Images/Ghee Bhog/processed_S20250323_0199.jpg,Ghee Bhog,5,Ghee Bhog/g1178,test
+Original_Images/Ghee Bhog/processed_S20250323_0200.jpg,Ghee Bhog,5,Ghee Bhog/g1179,val
+Original_Images/Ghee Bhog/processed_S20250323_0201.jpg,Ghee Bhog,5,Ghee Bhog/g1180,train
+Original_Images/Ghee Bhog/processed_S20250323_0202.jpg,Ghee Bhog,5,Ghee Bhog/g1181,val
+Original_Images/Ghee Bhog/processed_S20250323_0203.jpg,Ghee Bhog,5,Ghee Bhog/g1182,train
+Original_Images/Ghee Bhog/processed_S20250323_0204.jpg,Ghee Bhog,5,Ghee Bhog/g1183,train
+Original_Images/Ghee Bhog/processed_S20250323_0205.jpg,Ghee Bhog,5,Ghee Bhog/g1184,test
+Original_Images/Ghee Bhog/processed_S20250323_0206.jpg,Ghee Bhog,5,Ghee Bhog/g1185,train
+Original_Images/Ghee Bhog/processed_S20250323_0207.jpg,Ghee Bhog,5,Ghee Bhog/g1186,train
+Original_Images/Ghee Bhog/processed_S20250323_0208.jpg,Ghee Bhog,5,Ghee Bhog/g1187,test
+Original_Images/Ghee Bhog/processed_S20250323_0209.jpg,Ghee Bhog,5,Ghee Bhog/g1188,train
+Original_Images/Ghee Bhog/processed_S20250323_0210.jpg,Ghee Bhog,5,Ghee Bhog/g1189,train
+Original_Images/Ghee Bhog/processed_S20250323_0211.jpg,Ghee Bhog,5,Ghee Bhog/g1190,val
+Original_Images/Ghee Bhog/processed_S20250323_0212.jpg,Ghee Bhog,5,Ghee Bhog/g1191,train
+Original_Images/Ghee Bhog/processed_S20250323_0213.jpg,Ghee Bhog,5,Ghee Bhog/g1192,test
+Original_Images/Ghee Bhog/processed_S20250323_0214.jpg,Ghee Bhog,5,Ghee Bhog/g1193,train
+Original_Images/Ghee Bhog/processed_S20250323_0215.jpg,Ghee Bhog,5,Ghee Bhog/g1194,val
+Original_Images/Ghee Bhog/processed_S20250323_0216.jpg,Ghee Bhog,5,Ghee Bhog/g1195,val
+Original_Images/Ghee Bhog/processed_S20250323_0217.jpg,Ghee Bhog,5,Ghee Bhog/g1196,train
+Original_Images/Ghee Bhog/processed_S20250323_0218.jpg,Ghee Bhog,5,Ghee Bhog/g1197,train
+Original_Images/Katari Najir/processed_S20250325_0001.jpg,Katari Najir,6,Katari Najir/g1198,train
+Original_Images/Katari Najir/processed_S20250325_0002.jpg,Katari Najir,6,Katari Najir/g1199,train
+Original_Images/Katari Najir/processed_S20250325_0003.jpg,Katari Najir,6,Katari Najir/g1200,train
+Original_Images/Katari Najir/processed_S20250325_0004.jpg,Katari Najir,6,Katari Najir/g1201,val
+Original_Images/Katari Najir/processed_S20250325_0005.jpg,Katari Najir,6,Katari Najir/g1202,test
+Original_Images/Katari Najir/processed_S20250325_0006.jpg,Katari Najir,6,Katari Najir/g1203,train
+Original_Images/Katari Najir/processed_S20250325_0007.jpg,Katari Najir,6,Katari Najir/g1204,train
+Original_Images/Katari Najir/processed_S20250325_0008.jpg,Katari Najir,6,Katari Najir/g1205,train
+Original_Images/Katari Najir/processed_S20250325_0009.jpg,Katari Najir,6,Katari Najir/g1206,train
+Original_Images/Katari Najir/processed_S20250325_0021.jpg,Katari Najir,6,Katari Najir/g1207,val
+Original_Images/Katari Najir/processed_S20250325_0022.jpg,Katari Najir,6,Katari Najir/g1208,test
+Original_Images/Katari Najir/processed_S20250325_0023.jpg,Katari Najir,6,Katari Najir/g1209,train
+Original_Images/Katari Najir/processed_S20250325_0024.jpg,Katari Najir,6,Katari Najir/g1210,train
+Original_Images/Katari Najir/processed_S20250325_0034.jpg,Katari Najir,6,Katari Najir/g1211,val
+Original_Images/Katari Najir/processed_S20250325_0035.jpg,Katari Najir,6,Katari Najir/g1212,test
+Original_Images/Katari Najir/processed_S20250325_0036.jpg,Katari Najir,6,Katari Najir/g1213,train
+Original_Images/Katari Najir/processed_S20250325_0037.jpg,Katari Najir,6,Katari Najir/g1214,val
+Original_Images/Katari Najir/processed_S20250325_0038.jpg,Katari Najir,6,Katari Najir/g1215,train
+Original_Images/Katari Najir/processed_S20250325_0039.jpg,Katari Najir,6,Katari Najir/g1216,train
+Original_Images/Katari Najir/processed_S20250325_0040.jpg,Katari Najir,6,Katari Najir/g1217,train
+Original_Images/Katari Najir/processed_S20250325_0041.jpg,Katari Najir,6,Katari Najir/g1218,test
+Original_Images/Katari Najir/processed_S20250325_0042.jpg,Katari Najir,6,Katari Najir/g1219,train
+Original_Images/Katari Najir/processed_S20250325_0043.jpg,Katari Najir,6,Katari Najir/g1220,train
+Original_Images/Katari Najir/processed_S20250325_0044.jpg,Katari Najir,6,Katari Najir/g1221,val
+Original_Images/Katari Najir/processed_S20250325_0045.jpg,Katari Najir,6,Katari Najir/g1222,train
+Original_Images/Katari Najir/processed_S20250325_0046.jpg,Katari Najir,6,Katari Najir/g1223,train
+Original_Images/Katari Najir/processed_S20250325_0047.jpg,Katari Najir,6,Katari Najir/g1224,test
+Original_Images/Katari Najir/processed_S20250325_0048.jpg,Katari Najir,6,Katari Najir/g1225,train
+Original_Images/Katari Najir/processed_S20250325_0049.jpg,Katari Najir,6,Katari Najir/g1226,train
+Original_Images/Katari Najir/processed_S20250325_0050.jpg,Katari Najir,6,Katari Najir/g1227,test
+Original_Images/Katari Najir/processed_S20250325_0051.jpg,Katari Najir,6,Katari Najir/g1228,val
+Original_Images/Katari Najir/processed_S20250325_0052.jpg,Katari Najir,6,Katari Najir/g1229,train
+Original_Images/Katari Najir/processed_S20250325_0053.jpg,Katari Najir,6,Katari Najir/g1230,train
+Original_Images/Katari Najir/processed_S20250325_0054.jpg,Katari Najir,6,Katari Najir/g1231,val
+Original_Images/Katari Najir/processed_S20250325_0055.jpg,Katari Najir,6,Katari Najir/g1232,train
+Original_Images/Katari Najir/processed_S20250325_0056.jpg,Katari Najir,6,Katari Najir/g1233,test
+Original_Images/Katari Najir/processed_S20250325_0057.jpg,Katari Najir,6,Katari Najir/g1234,train
+Original_Images/Katari Najir/processed_S20250325_0058.jpg,Katari Najir,6,Katari Najir/g1235,train
+Original_Images/Katari Najir/processed_S20250325_0059.jpg,Katari Najir,6,Katari Najir/g1236,val
+Original_Images/Katari Najir/processed_S20250325_0060.jpg,Katari Najir,6,Katari Najir/g1237,train
+Original_Images/Katari Najir/processed_S20250325_0061.jpg,Katari Najir,6,Katari Najir/g1238,test
+Original_Images/Katari Najir/processed_S20250325_0062.jpg,Katari Najir,6,Katari Najir/g1239,train
+Original_Images/Katari Najir/processed_S20250325_0063.jpg,Katari Najir,6,Katari Najir/g1240,train
+Original_Images/Katari Najir/processed_S20250325_0064.jpg,Katari Najir,6,Katari Najir/g1241,train
+Original_Images/Katari Najir/processed_S20250325_0065.jpg,Katari Najir,6,Katari Najir/g1242,test
+Original_Images/Katari Najir/processed_S20250325_0066.jpg,Katari Najir,6,Katari Najir/g1243,val
+Original_Images/Katari Najir/processed_S20250325_0067.jpg,Katari Najir,6,Katari Najir/g1244,train
+Original_Images/Katari Najir/processed_S20250325_0068.jpg,Katari Najir,6,Katari Najir/g1245,val
+Original_Images/Katari Najir/processed_S20250325_0069.jpg,Katari Najir,6,Katari Najir/g1246,train
+Original_Images/Katari Najir/processed_S20250325_0070.jpg,Katari Najir,6,Katari Najir/g1247,test
+Original_Images/Katari Najir/processed_S20250325_0071.jpg,Katari Najir,6,Katari Najir/g1248,train
+Original_Images/Katari Najir/processed_S20250325_0072.jpg,Katari Najir,6,Katari Najir/g1249,test
+Original_Images/Katari Najir/processed_S20250325_0073.jpg,Katari Najir,6,Katari Najir/g1250,train
+Original_Images/Katari Najir/processed_S20250325_0074.jpg,Katari Najir,6,Katari Najir/g1251,train
+Original_Images/Katari Najir/processed_S20250325_0075.jpg,Katari Najir,6,Katari Najir/g1252,val
+Original_Images/Katari Najir/processed_S20250325_0076.jpg,Katari Najir,6,Katari Najir/g1253,train
+Original_Images/Katari Najir/processed_S20250325_0077.jpg,Katari Najir,6,Katari Najir/g1254,test
+Original_Images/Katari Najir/processed_S20250325_0078.jpg,Katari Najir,6,Katari Najir/g1255,train
+Original_Images/Katari Najir/processed_S20250325_0079.jpg,Katari Najir,6,Katari Najir/g1256,train
+Original_Images/Katari Najir/processed_S20250325_0080.jpg,Katari Najir,6,Katari Najir/g1257,train
+Original_Images/Katari Najir/processed_S20250325_0081.jpg,Katari Najir,6,Katari Najir/g1258,val
+Original_Images/Katari Najir/processed_S20250325_0082.jpg,Katari Najir,6,Katari Najir/g1259,val
+Original_Images/Katari Najir/processed_S20250325_0083.jpg,Katari Najir,6,Katari Najir/g1260,test
+Original_Images/Katari Najir/processed_S20250325_0084.jpg,Katari Najir,6,Katari Najir/g1261,train
+Original_Images/Katari Najir/processed_S20250325_0085.jpg,Katari Najir,6,Katari Najir/g1262,train
+Original_Images/Katari Najir/processed_S20250325_0086.jpg,Katari Najir,6,Katari Najir/g1263,train
+Original_Images/Katari Najir/processed_S20250325_0087.jpg,Katari Najir,6,Katari Najir/g1264,train
+Original_Images/Katari Najir/processed_S20250325_0088.jpg,Katari Najir,6,Katari Najir/g1265,train
+Original_Images/Katari Najir/processed_S20250325_0089.jpg,Katari Najir,6,Katari Najir/g1266,train
+Original_Images/Katari Najir/processed_S20250325_0090.jpg,Katari Najir,6,Katari Najir/g1267,train
+Original_Images/Katari Najir/processed_S20250325_0091.jpg,Katari Najir,6,Katari Najir/g1268,train
+Original_Images/Katari Najir/processed_S20250325_0092.jpg,Katari Najir,6,Katari Najir/g1269,test
+Original_Images/Katari Najir/processed_S20250325_0093.jpg,Katari Najir,6,Katari Najir/g1270,val
+Original_Images/Katari Najir/processed_S20250325_0094.jpg,Katari Najir,6,Katari Najir/g1271,train
+Original_Images/Katari Najir/processed_S20250325_0108.jpg,Katari Najir,6,Katari Najir/g1272,val
+Original_Images/Katari Najir/processed_S20250325_0109.jpg,Katari Najir,6,Katari Najir/g1273,train
+Original_Images/Katari Najir/processed_S20250325_0110.jpg,Katari Najir,6,Katari Najir/g1274,test
+Original_Images/Katari Najir/processed_S20250325_0111.jpg,Katari Najir,6,Katari Najir/g1275,train
+Original_Images/Katari Najir/processed_S20250325_0112.jpg,Katari Najir,6,Katari Najir/g1276,val
+Original_Images/Katari Najir/processed_S20250325_0113.jpg,Katari Najir,6,Katari Najir/g1277,train
+Original_Images/Katari Najir/processed_S20250325_0114.jpg,Katari Najir,6,Katari Najir/g1278,test
+Original_Images/Katari Najir/processed_S20250325_0115.jpg,Katari Najir,6,Katari Najir/g1279,train
+Original_Images/Katari Najir/processed_S20250325_0116.jpg,Katari Najir,6,Katari Najir/g1280,train
+Original_Images/Katari Najir/processed_S20250325_0117.jpg,Katari Najir,6,Katari Najir/g1281,val
+Original_Images/Katari Najir/processed_S20250325_0118.jpg,Katari Najir,6,Katari Najir/g1282,test
+Original_Images/Katari Najir/processed_S20250325_0119.jpg,Katari Najir,6,Katari Najir/g1283,train
+Original_Images/Katari Najir/processed_S20250325_0120.jpg,Katari Najir,6,Katari Najir/g1284,train
+Original_Images/Katari Najir/processed_S20250325_0121.jpg,Katari Najir,6,Katari Najir/g1285,test
+Original_Images/Katari Najir/processed_S20250325_0122.jpg,Katari Najir,6,Katari Najir/g1286,train
+Original_Images/Katari Najir/processed_S20250325_0123.jpg,Katari Najir,6,Katari Najir/g1287,val
+Original_Images/Katari Najir/processed_S20250325_0124.jpg,Katari Najir,6,Katari Najir/g1288,train
+Original_Images/Katari Najir/processed_S20250325_0125.jpg,Katari Najir,6,Katari Najir/g1289,train
+Original_Images/Katari Najir/processed_S20250325_0126.jpg,Katari Najir,6,Katari Najir/g1290,test
+Original_Images/Katari Najir/processed_S20250325_0127.jpg,Katari Najir,6,Katari Najir/g1291,train
+Original_Images/Katari Najir/processed_S20250325_0128.jpg,Katari Najir,6,Katari Najir/g1292,train
+Original_Images/Katari Najir/processed_S20250325_0129.jpg,Katari Najir,6,Katari Najir/g1293,val
+Original_Images/Katari Najir/processed_S20250325_0137.jpg,Katari Najir,6,Katari Najir/g1294,val
+Original_Images/Katari Najir/processed_S20250325_0138.jpg,Katari Najir,6,Katari Najir/g1295,train
+Original_Images/Katari Najir/processed_S20250325_0139.jpg,Katari Najir,6,Katari Najir/g1296,train
+Original_Images/Katari Najir/processed_S20250325_0140.jpg,Katari Najir,6,Katari Najir/g1297,train
+Original_Images/Katari Najir/processed_S20250325_0141.jpg,Katari Najir,6,Katari Najir/g1298,train
+Original_Images/Katari Najir/processed_S20250325_0142.jpg,Katari Najir,6,Katari Najir/g1299,test
+Original_Images/Katari Najir/processed_S20250325_0143.jpg,Katari Najir,6,Katari Najir/g1300,train
+Original_Images/Katari Najir/processed_S20250325_0144.jpg,Katari Najir,6,Katari Najir/g1301,val
+Original_Images/Katari Najir/processed_S20250325_0145.jpg,Katari Najir,6,Katari Najir/g1302,train
+Original_Images/Katari Najir/processed_S20250325_0146.jpg,Katari Najir,6,Katari Najir/g1303,test
+Original_Images/Katari Najir/processed_S20250325_0147.jpg,Katari Najir,6,Katari Najir/g1304,train
+Original_Images/Katari Najir/processed_S20250325_0148.jpg,Katari Najir,6,Katari Najir/g1305,train
+Original_Images/Katari Najir/processed_S20250325_0149.jpg,Katari Najir,6,Katari Najir/g1306,val
+Original_Images/Katari Najir/processed_S20250325_0150.jpg,Katari Najir,6,Katari Najir/g1307,val
+Original_Images/Katari Najir/processed_S20250325_0151.jpg,Katari Najir,6,Katari Najir/g1308,test
+Original_Images/Katari Najir/processed_S20250325_0152.jpg,Katari Najir,6,Katari Najir/g1309,train
+Original_Images/Katari Najir/processed_S20250325_0153.jpg,Katari Najir,6,Katari Najir/g1310,train
+Original_Images/Katari Najir/processed_S20250325_0154.jpg,Katari Najir,6,Katari Najir/g1311,train
+Original_Images/Katari Najir/processed_S20250325_0155.jpg,Katari Najir,6,Katari Najir/g1312,test
+Original_Images/Katari Najir/processed_S20250325_0156.jpg,Katari Najir,6,Katari Najir/g1313,train
+Original_Images/Katari Najir/processed_S20250325_0157.jpg,Katari Najir,6,Katari Najir/g1314,train
+Original_Images/Katari Najir/processed_S20250325_0158.jpg,Katari Najir,6,Katari Najir/g1315,train
+Original_Images/Katari Najir/processed_S20250325_0159.jpg,Katari Najir,6,Katari Najir/g1316,train
+Original_Images/Katari Najir/processed_S20250325_0160.jpg,Katari Najir,6,Katari Najir/g1317,train
+Original_Images/Katari Najir/processed_S20250325_0161.jpg,Katari Najir,6,Katari Najir/g1318,test
+Original_Images/Katari Najir/processed_S20250325_0162.jpg,Katari Najir,6,Katari Najir/g1319,val
+Original_Images/Katari Najir/processed_S20250325_0163.jpg,Katari Najir,6,Katari Najir/g1320,train
+Original_Images/Katari Najir/processed_S20250325_0164.jpg,Katari Najir,6,Katari Najir/g1321,val
+Original_Images/Katari Najir/processed_S20250325_0165.jpg,Katari Najir,6,Katari Najir/g1322,train
+Original_Images/Katari Najir/processed_S20250325_0166.jpg,Katari Najir,6,Katari Najir/g1323,test
+Original_Images/Katari Najir/processed_S20250325_0167.jpg,Katari Najir,6,Katari Najir/g1324,train
+Original_Images/Katari Najir/processed_S20250325_0168.jpg,Katari Najir,6,Katari Najir/g1325,test
+Original_Images/Katari Najir/processed_S20250325_0169.jpg,Katari Najir,6,Katari Najir/g1326,train
+Original_Images/Katari Najir/processed_S20250325_0170.jpg,Katari Najir,6,Katari Najir/g1327,train
+Original_Images/Katari Najir/processed_S20250325_0171.jpg,Katari Najir,6,Katari Najir/g1328,val
+Original_Images/Katari Najir/processed_S20250325_0172.jpg,Katari Najir,6,Katari Najir/g1329,train
+Original_Images/Katari Najir/processed_S20250325_0173.jpg,Katari Najir,6,Katari Najir/g1330,val
+Original_Images/Katari Najir/processed_S20250325_0174.jpg,Katari Najir,6,Katari Najir/g1331,train
+Original_Images/Katari Najir/processed_S20250325_0175.jpg,Katari Najir,6,Katari Najir/g1332,test
+Original_Images/Katari Najir/processed_S20250325_0176.jpg,Katari Najir,6,Katari Najir/g1333,train
+Original_Images/Katari Najir/processed_S20250325_0177.jpg,Katari Najir,6,Katari Najir/g1334,train
+Original_Images/Katari Najir/processed_S20250325_0178.jpg,Katari Najir,6,Katari Najir/g1335,val
+Original_Images/Katari Najir/processed_S20250325_0179.jpg,Katari Najir,6,Katari Najir/g1336,train
+Original_Images/Katari Najir/processed_S20250325_0180.jpg,Katari Najir,6,Katari Najir/g1337,train
+Original_Images/Katari Najir/processed_S20250325_0181.jpg,Katari Najir,6,Katari Najir/g1338,test
+Original_Images/Katari Najir/processed_S20250325_0182.jpg,Katari Najir,6,Katari Najir/g1339,train
+Original_Images/Katari Najir/processed_S20250325_0183.jpg,Katari Najir,6,Katari Najir/g1340,train
+Original_Images/Katari Najir/processed_S20250325_0184.jpg,Katari Najir,6,Katari Najir/g1341,val
+Original_Images/Katari Najir/processed_S20250325_0185.jpg,Katari Najir,6,Katari Najir/g1342,test
+Original_Images/Katari Najir/processed_S20250325_0186.jpg,Katari Najir,6,Katari Najir/g1343,train
+Original_Images/Katari Najir/processed_S20250325_0187.jpg,Katari Najir,6,Katari Najir/g1344,train
+Original_Images/Katari Najir/processed_S20250325_0188.jpg,Katari Najir,6,Katari Najir/g1345,test
+Original_Images/Katari Najir/processed_S20250325_0189.jpg,Katari Najir,6,Katari Najir/g1346,train
+Original_Images/Katari Najir/processed_S20250325_0190.jpg,Katari Najir,6,Katari Najir/g1347,test
+Original_Images/Katari Najir/processed_S20250325_0191.jpg,Katari Najir,6,Katari Najir/g1348,val
+Original_Images/Katari Najir/processed_S20250325_0192.jpg,Katari Najir,6,Katari Najir/g1349,train
+Original_Images/Katari Najir/processed_S20250325_0193.jpg,Katari Najir,6,Katari Najir/g1350,train
+Original_Images/Katari Najir/processed_S20250325_0194.jpg,Katari Najir,6,Katari Najir/g1351,train
+Original_Images/Katari Najir/processed_S20250325_0195.jpg,Katari Najir,6,Katari Najir/g1352,train
+Original_Images/Katari Najir/processed_S20250325_0196.jpg,Katari Najir,6,Katari Najir/g1353,train
+Original_Images/Katari Najir/processed_S20250325_0197.jpg,Katari Najir,6,Katari Najir/g1354,train
+Original_Images/Katari Najir/processed_S20250325_0198.jpg,Katari Najir,6,Katari Najir/g1355,train
+Original_Images/Katari Najir/processed_S20250325_0199.jpg,Katari Najir,6,Katari Najir/g1356,val
+Original_Images/Katari Najir/processed_S20250325_0200.jpg,Katari Najir,6,Katari Najir/g1357,test
+Original_Images/Katari Najir/processed_S20250325_0201.jpg,Katari Najir,6,Katari Najir/g1358,train
+Original_Images/Katari Najir/processed_S20250325_0202.jpg,Katari Najir,6,Katari Najir/g1359,val
+Original_Images/Katari Najir/processed_S20250325_0203.jpg,Katari Najir,6,Katari Najir/g1360,train
+Original_Images/Katari Najir/processed_S20250325_0204.jpg,Katari Najir,6,Katari Najir/g1361,train
+Original_Images/Katari Najir/processed_S20250325_0205.jpg,Katari Najir,6,Katari Najir/g1362,train
+Original_Images/Katari Najir/processed_S20250325_0206.jpg,Katari Najir,6,Katari Najir/g1363,train
+Original_Images/Katari Najir/processed_S20250325_0207.jpg,Katari Najir,6,Katari Najir/g1364,test
+Original_Images/Katari Najir/processed_S20250325_0208.jpg,Katari Najir,6,Katari Najir/g1365,val
+Original_Images/Katari Najir/processed_S20250325_0209.jpg,Katari Najir,6,Katari Najir/g1366,val
+Original_Images/Katari Najir/processed_S20250325_0210.jpg,Katari Najir,6,Katari Najir/g1367,train
+Original_Images/Katari Najir/processed_S20250325_0211.jpg,Katari Najir,6,Katari Najir/g1368,train
+Original_Images/Katari Najir/processed_S20250325_0212.jpg,Katari Najir,6,Katari Najir/g1369,test
+Original_Images/Katari Najir/processed_S20250325_0213.jpg,Katari Najir,6,Katari Najir/g1370,test
+Original_Images/Katari Najir/processed_S20250325_0214.jpg,Katari Najir,6,Katari Najir/g1371,train
+Original_Images/Katari Najir/processed_S20250325_0215.jpg,Katari Najir,6,Katari Najir/g1372,val
+Original_Images/Katari Najir/processed_S20250325_0216.jpg,Katari Najir,6,Katari Najir/g1373,train
+Original_Images/Katari Najir/processed_S20250325_0217.jpg,Katari Najir,6,Katari Najir/g1374,train
+Original_Images/Katari Najir/processed_S20250325_0218.jpg,Katari Najir,6,Katari Najir/g1375,val
+Original_Images/Katari Najir/processed_S20250325_0219.jpg,Katari Najir,6,Katari Najir/g1376,train
+Original_Images/Katari Najir/processed_S20250325_0220.jpg,Katari Najir,6,Katari Najir/g1377,train
+Original_Images/Katari Najir/processed_S20250325_0221.jpg,Katari Najir,6,Katari Najir/g1378,test
+Original_Images/Katari Najir/processed_S20250325_0222.jpg,Katari Najir,6,Katari Najir/g1379,train
+Original_Images/Katari Najir/processed_S20250325_0223.jpg,Katari Najir,6,Katari Najir/g1380,train
+Original_Images/Katari Najir/processed_S20250325_0224.jpg,Katari Najir,6,Katari Najir/g1381,train
+Original_Images/Katari Najir/processed_S20250325_0225.jpg,Katari Najir,6,Katari Najir/g1382,val
+Original_Images/Katari Najir/processed_S20250325_0226.jpg,Katari Najir,6,Katari Najir/g1383,train
+Original_Images/Katari Najir/processed_S20250325_0227.jpg,Katari Najir,6,Katari Najir/g1384,val
+Original_Images/Katari Najir/processed_S20250325_0228.jpg,Katari Najir,6,Katari Najir/g1385,test
+Original_Images/Katari Najir/processed_S20250325_0229.jpg,Katari Najir,6,Katari Najir/g1386,train
+Original_Images/Katari Najir/processed_S20250325_0230.jpg,Katari Najir,6,Katari Najir/g1387,test
+Original_Images/Katari Najir/processed_S20250325_0231.jpg,Katari Najir,6,Katari Najir/g1388,train
+Original_Images/Katari Najir/processed_S20250325_0232.jpg,Katari Najir,6,Katari Najir/g1389,train
+Original_Images/Katari Najir/processed_S20250325_0233.jpg,Katari Najir,6,Katari Najir/g1390,train
+Original_Images/Katari Najir/processed_S20250325_0234.jpg,Katari Najir,6,Katari Najir/g1391,train
+Original_Images/Katari Najir/processed_S20250325_0235.jpg,Katari Najir,6,Katari Najir/g1392,train
+Original_Images/Katari Najir/processed_S20250325_0236.jpg,Katari Najir,6,Katari Najir/g1393,train
+Original_Images/Katari Najir/processed_S20250325_0237.jpg,Katari Najir,6,Katari Najir/g1394,train
+Original_Images/Katari Najir/processed_S20250325_0238.jpg,Katari Najir,6,Katari Najir/g1395,val
+Original_Images/Katari Najir/processed_S20250325_0239.jpg,Katari Najir,6,Katari Najir/g1396,train
+Original_Images/Katari Najir/processed_S20250325_0240.jpg,Katari Najir,6,Katari Najir/g1397,test
+Original_Images/Katari Siddho/processed_S20250323_0001.jpg,Katari Siddho,7,Katari Siddho/g1398,test
+Original_Images/Katari Siddho/processed_S20250323_0002.jpg,Katari Siddho,7,Katari Siddho/g1399,train
+Original_Images/Katari Siddho/processed_S20250323_0003.jpg,Katari Siddho,7,Katari Siddho/g1400,val
+Original_Images/Katari Siddho/processed_S20250323_0004.jpg,Katari Siddho,7,Katari Siddho/g1401,train
+Original_Images/Katari Siddho/processed_S20250323_0005.jpg,Katari Siddho,7,Katari Siddho/g1402,test
+Original_Images/Katari Siddho/processed_S20250323_0006.jpg,Katari Siddho,7,Katari Siddho/g1403,test
+Original_Images/Katari Siddho/processed_S20250323_0007.jpg,Katari Siddho,7,Katari Siddho/g1404,train
+Original_Images/Katari Siddho/processed_S20250323_0008.jpg,Katari Siddho,7,Katari Siddho/g1405,train
+Original_Images/Katari Siddho/processed_S20250323_0009.jpg,Katari Siddho,7,Katari Siddho/g1406,val
+Original_Images/Katari Siddho/processed_S20250323_0010.jpg,Katari Siddho,7,Katari Siddho/g1407,val
+Original_Images/Katari Siddho/processed_S20250323_0011.jpg,Katari Siddho,7,Katari Siddho/g1408,train
+Original_Images/Katari Siddho/processed_S20250323_0012.jpg,Katari Siddho,7,Katari Siddho/g1409,train
+Original_Images/Katari Siddho/processed_S20250323_0013.jpg,Katari Siddho,7,Katari Siddho/g1410,train
+Original_Images/Katari Siddho/processed_S20250323_0014.jpg,Katari Siddho,7,Katari Siddho/g1411,train
+Original_Images/Katari Siddho/processed_S20250323_0030.jpg,Katari Siddho,7,Katari Siddho/g1412,val
+Original_Images/Katari Siddho/processed_S20250323_0031.jpg,Katari Siddho,7,Katari Siddho/g1413,test
+Original_Images/Katari Siddho/processed_S20250323_0032.jpg,Katari Siddho,7,Katari Siddho/g1414,train
+Original_Images/Katari Siddho/processed_S20250323_0033.jpg,Katari Siddho,7,Katari Siddho/g1415,train
+Original_Images/Katari Siddho/processed_S20250323_0034.jpg,Katari Siddho,7,Katari Siddho/g1416,val
+Original_Images/Katari Siddho/processed_S20250323_0035.jpg,Katari Siddho,7,Katari Siddho/g1417,train
+Original_Images/Katari Siddho/processed_S20250323_0036.jpg,Katari Siddho,7,Katari Siddho/g1418,train
+Original_Images/Katari Siddho/processed_S20250323_0037.jpg,Katari Siddho,7,Katari Siddho/g1419,test
+Original_Images/Katari Siddho/processed_S20250323_0038.jpg,Katari Siddho,7,Katari Siddho/g1420,train
+Original_Images/Katari Siddho/processed_S20250323_0039.jpg,Katari Siddho,7,Katari Siddho/g1421,val
+Original_Images/Katari Siddho/processed_S20250323_0040.jpg,Katari Siddho,7,Katari Siddho/g1422,train
+Original_Images/Katari Siddho/processed_S20250323_0041.jpg,Katari Siddho,7,Katari Siddho/g1423,test
+Original_Images/Katari Siddho/processed_S20250323_0042.jpg,Katari Siddho,7,Katari Siddho/g1424,train
+Original_Images/Katari Siddho/processed_S20250323_0043.jpg,Katari Siddho,7,Katari Siddho/g1425,test
+Original_Images/Katari Siddho/processed_S20250323_0044.jpg,Katari Siddho,7,Katari Siddho/g1426,train
+Original_Images/Katari Siddho/processed_S20250323_0045.jpg,Katari Siddho,7,Katari Siddho/g1427,train
+Original_Images/Katari Siddho/processed_S20250323_0046.jpg,Katari Siddho,7,Katari Siddho/g1428,val
+Original_Images/Katari Siddho/processed_S20250323_0047.jpg,Katari Siddho,7,Katari Siddho/g1429,train
+Original_Images/Katari Siddho/processed_S20250323_0048.jpg,Katari Siddho,7,Katari Siddho/g1430,train
+Original_Images/Katari Siddho/processed_S20250323_0055.jpg,Katari Siddho,7,Katari Siddho/g1431,val
+Original_Images/Katari Siddho/processed_S20250323_0056.jpg,Katari Siddho,7,Katari Siddho/g1432,train
+Original_Images/Katari Siddho/processed_S20250323_0057.jpg,Katari Siddho,7,Katari Siddho/g1433,test
+Original_Images/Katari Siddho/processed_S20250323_0058.jpg,Katari Siddho,7,Katari Siddho/g1434,train
+Original_Images/Katari Siddho/processed_S20250323_0059.jpg,Katari Siddho,7,Katari Siddho/g1435,train
+Original_Images/Katari Siddho/processed_S20250323_0060.jpg,Katari Siddho,7,Katari Siddho/g1436,val
+Original_Images/Katari Siddho/processed_S20250323_0061.jpg,Katari Siddho,7,Katari Siddho/g1437,train
+Original_Images/Katari Siddho/processed_S20250323_0062.jpg,Katari Siddho,7,Katari Siddho/g1438,test
+Original_Images/Katari Siddho/processed_S20250323_0063.jpg,Katari Siddho,7,Katari Siddho/g1439,train
+Original_Images/Katari Siddho/processed_S20250323_0064.jpg,Katari Siddho,7,Katari Siddho/g1440,train
+Original_Images/Katari Siddho/processed_S20250323_0065.jpg,Katari Siddho,7,Katari Siddho/g1441,train
+Original_Images/Katari Siddho/processed_S20250323_0066.jpg,Katari Siddho,7,Katari Siddho/g1442,test
+Original_Images/Katari Siddho/processed_S20250323_0067.jpg,Katari Siddho,7,Katari Siddho/g1443,train
+Original_Images/Katari Siddho/processed_S20250323_0068.jpg,Katari Siddho,7,Katari Siddho/g1444,val
+Original_Images/Katari Siddho/processed_S20250323_0069.jpg,Katari Siddho,7,Katari Siddho/g1445,train
+Original_Images/Katari Siddho/processed_S20250323_0070.jpg,Katari Siddho,7,Katari Siddho/g1446,val
+Original_Images/Katari Siddho/processed_S20250323_0071.jpg,Katari Siddho,7,Katari Siddho/g1447,train
+Original_Images/Katari Siddho/processed_S20250323_0072.jpg,Katari Siddho,7,Katari Siddho/g1448,test
+Original_Images/Katari Siddho/processed_S20250323_0073.jpg,Katari Siddho,7,Katari Siddho/g1449,train
+Original_Images/Katari Siddho/processed_S20250323_0074.jpg,Katari Siddho,7,Katari Siddho/g1450,val
+Original_Images/Katari Siddho/processed_S20250323_0075.jpg,Katari Siddho,7,Katari Siddho/g1451,train
+Original_Images/Katari Siddho/processed_S20250323_0076.jpg,Katari Siddho,7,Katari Siddho/g1452,train
+Original_Images/Katari Siddho/processed_S20250323_0077.jpg,Katari Siddho,7,Katari Siddho/g1453,test
+Original_Images/Katari Siddho/processed_S20250323_0078.jpg,Katari Siddho,7,Katari Siddho/g1454,val
+Original_Images/Katari Siddho/processed_S20250323_0079.jpg,Katari Siddho,7,Katari Siddho/g1455,train
+Original_Images/Katari Siddho/processed_S20250323_0080.jpg,Katari Siddho,7,Katari Siddho/g1456,train
+Original_Images/Katari Siddho/processed_S20250323_0081.jpg,Katari Siddho,7,Katari Siddho/g1457,test
+Original_Images/Katari Siddho/processed_S20250323_0082.jpg,Katari Siddho,7,Katari Siddho/g1458,train
+Original_Images/Katari Siddho/processed_S20250323_0083.jpg,Katari Siddho,7,Katari Siddho/g1459,train
+Original_Images/Katari Siddho/processed_S20250323_0084.jpg,Katari Siddho,7,Katari Siddho/g1460,train
+Original_Images/Katari Siddho/processed_S20250323_0085.jpg,Katari Siddho,7,Katari Siddho/g1461,train
+Original_Images/Katari Siddho/processed_S20250323_0086.jpg,Katari Siddho,7,Katari Siddho/g1462,test
+Original_Images/Katari Siddho/processed_S20250323_0087.jpg,Katari Siddho,7,Katari Siddho/g1463,val
+Original_Images/Katari Siddho/processed_S20250323_0088.jpg,Katari Siddho,7,Katari Siddho/g1464,train
+Original_Images/Katari Siddho/processed_S20250323_0089.jpg,Katari Siddho,7,Katari Siddho/g1465,val
+Original_Images/Katari Siddho/processed_S20250323_0090.jpg,Katari Siddho,7,Katari Siddho/g1466,train
+Original_Images/Katari Siddho/processed_S20250323_0091.jpg,Katari Siddho,7,Katari Siddho/g1467,test
+Original_Images/Katari Siddho/processed_S20250323_0092.jpg,Katari Siddho,7,Katari Siddho/g1468,train
+Original_Images/Katari Siddho/processed_S20250323_0093.jpg,Katari Siddho,7,Katari Siddho/g1469,train
+Original_Images/Katari Siddho/processed_S20250323_0094.jpg,Katari Siddho,7,Katari Siddho/g1470,train
+Original_Images/Katari Siddho/processed_S20250323_0095.jpg,Katari Siddho,7,Katari Siddho/g1471,test
+Original_Images/Katari Siddho/processed_S20250323_0096.jpg,Katari Siddho,7,Katari Siddho/g1472,train
+Original_Images/Katari Siddho/processed_S20250323_0097.jpg,Katari Siddho,7,Katari Siddho/g1473,val
+Original_Images/Katari Siddho/processed_S20250323_0098.jpg,Katari Siddho,7,Katari Siddho/g1474,train
+Original_Images/Katari Siddho/processed_S20250323_0099.jpg,Katari Siddho,7,Katari Siddho/g1475,train
+Original_Images/Katari Siddho/processed_S20250323_0100.jpg,Katari Siddho,7,Katari Siddho/g1476,train
+Original_Images/Katari Siddho/processed_S20250323_0101.jpg,Katari Siddho,7,Katari Siddho/g1477,train
+Original_Images/Katari Siddho/processed_S20250323_0102.jpg,Katari Siddho,7,Katari Siddho/g1478,test
+Original_Images/Katari Siddho/processed_S20250323_0103.jpg,Katari Siddho,7,Katari Siddho/g1479,val
+Original_Images/Katari Siddho/processed_S20250323_0104.jpg,Katari Siddho,7,Katari Siddho/g1480,train
+Original_Images/Katari Siddho/processed_S20250323_0105.jpg,Katari Siddho,7,Katari Siddho/g1481,train
+Original_Images/Katari Siddho/processed_S20250323_0106.jpg,Katari Siddho,7,Katari Siddho/g1482,test
+Original_Images/Katari Siddho/processed_S20250323_0107.jpg,Katari Siddho,7,Katari Siddho/g1483,val
+Original_Images/Katari Siddho/processed_S20250323_0108.jpg,Katari Siddho,7,Katari Siddho/g1484,train
+Original_Images/Katari Siddho/processed_S20250323_0109.jpg,Katari Siddho,7,Katari Siddho/g1485,test
+Original_Images/Katari Siddho/processed_S20250323_0110.jpg,Katari Siddho,7,Katari Siddho/g1486,train
+Original_Images/Katari Siddho/processed_S20250323_0111.jpg,Katari Siddho,7,Katari Siddho/g1487,val
+Original_Images/Katari Siddho/processed_S20250323_0112.jpg,Katari Siddho,7,Katari Siddho/g1488,train
+Original_Images/Katari Siddho/processed_S20250323_0113.jpg,Katari Siddho,7,Katari Siddho/g1489,train
+Original_Images/Katari Siddho/processed_S20250323_0114.jpg,Katari Siddho,7,Katari Siddho/g1490,train
+Original_Images/Katari Siddho/processed_S20250323_0115.jpg,Katari Siddho,7,Katari Siddho/g1491,test
+Original_Images/Katari Siddho/processed_S20250323_0116.jpg,Katari Siddho,7,Katari Siddho/g1492,train
+Original_Images/Katari Siddho/processed_S20250323_0117.jpg,Katari Siddho,7,Katari Siddho/g1493,train
+Original_Images/Katari Siddho/processed_S20250323_0118.jpg,Katari Siddho,7,Katari Siddho/g1494,train
+Original_Images/Katari Siddho/processed_S20250323_0119.jpg,Katari Siddho,7,Katari Siddho/g1495,train
+Original_Images/Katari Siddho/processed_S20250323_0120.jpg,Katari Siddho,7,Katari Siddho/g1496,val
+Original_Images/Katari Siddho/processed_S20250323_0121.jpg,Katari Siddho,7,Katari Siddho/g1497,val
+Original_Images/Katari Siddho/processed_S20250323_0122.jpg,Katari Siddho,7,Katari Siddho/g1498,test
+Original_Images/Katari Siddho/processed_S20250323_0123.jpg,Katari Siddho,7,Katari Siddho/g1499,train
+Original_Images/Katari Siddho/processed_S20250323_0124.jpg,Katari Siddho,7,Katari Siddho/g1500,train
+Original_Images/Katari Siddho/processed_S20250323_0125.jpg,Katari Siddho,7,Katari Siddho/g1501,val
+Original_Images/Katari Siddho/processed_S20250323_0126.jpg,Katari Siddho,7,Katari Siddho/g1502,train
+Original_Images/Katari Siddho/processed_S20250323_0127.jpg,Katari Siddho,7,Katari Siddho/g1503,test
+Original_Images/Katari Siddho/processed_S20250323_0128.jpg,Katari Siddho,7,Katari Siddho/g1504,train
+Original_Images/Katari Siddho/processed_S20250323_0129.jpg,Katari Siddho,7,Katari Siddho/g1505,train
+Original_Images/Katari Siddho/processed_S20250323_0130.jpg,Katari Siddho,7,Katari Siddho/g1506,train
+Original_Images/Katari Siddho/processed_S20250323_0131.jpg,Katari Siddho,7,Katari Siddho/g1507,val
+Original_Images/Katari Siddho/processed_S20250323_0132.jpg,Katari Siddho,7,Katari Siddho/g1508,test
+Original_Images/Katari Siddho/processed_S20250323_0133.jpg,Katari Siddho,7,Katari Siddho/g1509,val
+Original_Images/Katari Siddho/processed_S20250323_0134.jpg,Katari Siddho,7,Katari Siddho/g1510,train
+Original_Images/Katari Siddho/processed_S20250323_0135.jpg,Katari Siddho,7,Katari Siddho/g1511,train
+Original_Images/Katari Siddho/processed_S20250323_0136.jpg,Katari Siddho,7,Katari Siddho/g1512,train
+Original_Images/Katari Siddho/processed_S20250323_0137.jpg,Katari Siddho,7,Katari Siddho/g1513,train
+Original_Images/Katari Siddho/processed_S20250323_0138.jpg,Katari Siddho,7,Katari Siddho/g1514,train
+Original_Images/Katari Siddho/processed_S20250323_0139.jpg,Katari Siddho,7,Katari Siddho/g1515,test
+Original_Images/Katari Siddho/processed_S20250323_0140.jpg,Katari Siddho,7,Katari Siddho/g1516,train
+Original_Images/Katari Siddho/processed_S20250323_0141.jpg,Katari Siddho,7,Katari Siddho/g1517,test
+Original_Images/Katari Siddho/processed_S20250323_0142.jpg,Katari Siddho,7,Katari Siddho/g1518,val
+Original_Images/Katari Siddho/processed_S20250323_0143.jpg,Katari Siddho,7,Katari Siddho/g1519,train
+Original_Images/Katari Siddho/processed_S20250323_0144.jpg,Katari Siddho,7,Katari Siddho/g1520,val
+Original_Images/Katari Siddho/processed_S20250323_0145.jpg,Katari Siddho,7,Katari Siddho/g1521,train
+Original_Images/Katari Siddho/processed_S20250323_0146.jpg,Katari Siddho,7,Katari Siddho/g1522,train
+Original_Images/Katari Siddho/processed_S20250323_0147.jpg,Katari Siddho,7,Katari Siddho/g1523,train
+Original_Images/Katari Siddho/processed_S20250323_0148.jpg,Katari Siddho,7,Katari Siddho/g1524,train
+Original_Images/Katari Siddho/processed_S20250323_0149.jpg,Katari Siddho,7,Katari Siddho/g1525,test
+Original_Images/Katari Siddho/processed_S20250323_0150.jpg,Katari Siddho,7,Katari Siddho/g1526,val
+Original_Images/Katari Siddho/processed_S20250323_0151.jpg,Katari Siddho,7,Katari Siddho/g1527,test
+Original_Images/Katari Siddho/processed_S20250323_0152.jpg,Katari Siddho,7,Katari Siddho/g1528,train
+Original_Images/Katari Siddho/processed_S20250323_0153.jpg,Katari Siddho,7,Katari Siddho/g1529,train
+Original_Images/Katari Siddho/processed_S20250323_0154.jpg,Katari Siddho,7,Katari Siddho/g1530,train
+Original_Images/Katari Siddho/processed_S20250323_0155.jpg,Katari Siddho,7,Katari Siddho/g1531,test
+Original_Images/Katari Siddho/processed_S20250323_0156.jpg,Katari Siddho,7,Katari Siddho/g1532,train
+Original_Images/Katari Siddho/processed_S20250323_0157.jpg,Katari Siddho,7,Katari Siddho/g1533,train
+Original_Images/Katari Siddho/processed_S20250323_0158.jpg,Katari Siddho,7,Katari Siddho/g1534,val
+Original_Images/Katari Siddho/processed_S20250323_0159.jpg,Katari Siddho,7,Katari Siddho/g1535,val
+Original_Images/Katari Siddho/processed_S20250323_0160.jpg,Katari Siddho,7,Katari Siddho/g1536,train
+Original_Images/Katari Siddho/processed_S20250323_0161.jpg,Katari Siddho,7,Katari Siddho/g1537,train
+Original_Images/Katari Siddho/processed_S20250323_0162.jpg,Katari Siddho,7,Katari Siddho/g1538,test
+Original_Images/Katari Siddho/processed_S20250323_0163.jpg,Katari Siddho,7,Katari Siddho/g1539,train
+Original_Images/Katari Siddho/processed_S20250323_0164.jpg,Katari Siddho,7,Katari Siddho/g1540,train
+Original_Images/Katari Siddho/processed_S20250323_0165.jpg,Katari Siddho,7,Katari Siddho/g1541,train
+Original_Images/Katari Siddho/processed_S20250323_0166.jpg,Katari Siddho,7,Katari Siddho/g1542,val
+Original_Images/Katari Siddho/processed_S20250323_0167.jpg,Katari Siddho,7,Katari Siddho/g1543,test
+Original_Images/Katari Siddho/processed_S20250323_0168.jpg,Katari Siddho,7,Katari Siddho/g1544,train
+Original_Images/Katari Siddho/processed_S20250323_0169.jpg,Katari Siddho,7,Katari Siddho/g1545,train
+Original_Images/Katari Siddho/processed_S20250323_0170.jpg,Katari Siddho,7,Katari Siddho/g1546,test
+Original_Images/Katari Siddho/processed_S20250323_0171.jpg,Katari Siddho,7,Katari Siddho/g1547,train
+Original_Images/Katari Siddho/processed_S20250323_0172.jpg,Katari Siddho,7,Katari Siddho/g1548,train
+Original_Images/Katari Siddho/processed_S20250323_0173.jpg,Katari Siddho,7,Katari Siddho/g1549,val
+Original_Images/Katari Siddho/processed_S20250323_0174.jpg,Katari Siddho,7,Katari Siddho/g1550,train
+Original_Images/Katari Siddho/processed_S20250323_0175.jpg,Katari Siddho,7,Katari Siddho/g1551,train
+Original_Images/Katari Siddho/processed_S20250323_0176.jpg,Katari Siddho,7,Katari Siddho/g1552,train
+Original_Images/Katari Siddho/processed_S20250323_0177.jpg,Katari Siddho,7,Katari Siddho/g1553,test
+Original_Images/Katari Siddho/processed_S20250323_0178.jpg,Katari Siddho,7,Katari Siddho/g1554,train
+Original_Images/Katari Siddho/processed_S20250323_0179.jpg,Katari Siddho,7,Katari Siddho/g1555,val
+Original_Images/Katari Siddho/processed_S20250323_0180.jpg,Katari Siddho,7,Katari Siddho/g1556,train
+Original_Images/Katari Siddho/processed_S20250323_0181.jpg,Katari Siddho,7,Katari Siddho/g1557,test
+Original_Images/Katari Siddho/processed_S20250323_0182.jpg,Katari Siddho,7,Katari Siddho/g1558,val
+Original_Images/Katari Siddho/processed_S20250323_0183.jpg,Katari Siddho,7,Katari Siddho/g1559,train
+Original_Images/Katari Siddho/processed_S20250323_0184.jpg,Katari Siddho,7,Katari Siddho/g1560,train
+Original_Images/Katari Siddho/processed_S20250323_0185.jpg,Katari Siddho,7,Katari Siddho/g1561,test
+Original_Images/Katari Siddho/processed_S20250323_0186.jpg,Katari Siddho,7,Katari Siddho/g1562,val
+Original_Images/Katari Siddho/processed_S20250323_0187.jpg,Katari Siddho,7,Katari Siddho/g1563,train
+Original_Images/Katari Siddho/processed_S20250323_0188.jpg,Katari Siddho,7,Katari Siddho/g1564,train
+Original_Images/Katari Siddho/processed_S20250323_0189.jpg,Katari Siddho,7,Katari Siddho/g1565,train
+Original_Images/Katari Siddho/processed_S20250323_0190.jpg,Katari Siddho,7,Katari Siddho/g1566,train
+Original_Images/Katari Siddho/processed_S20250323_0191.jpg,Katari Siddho,7,Katari Siddho/g1567,test
+Original_Images/Katari Siddho/processed_S20250323_0192.jpg,Katari Siddho,7,Katari Siddho/g1568,train
+Original_Images/Katari Siddho/processed_S20250323_0193.jpg,Katari Siddho,7,Katari Siddho/g1569,train
+Original_Images/Katari Siddho/processed_S20250323_0194.jpg,Katari Siddho,7,Katari Siddho/g1570,train
+Original_Images/Katari Siddho/processed_S20250323_0195.jpg,Katari Siddho,7,Katari Siddho/g1571,val
+Original_Images/Katari Siddho/processed_S20250323_0196.jpg,Katari Siddho,7,Katari Siddho/g1572,val
+Original_Images/Katari Siddho/processed_S20250323_0197.jpg,Katari Siddho,7,Katari Siddho/g1573,test
+Original_Images/Katari Siddho/processed_S20250323_0198.jpg,Katari Siddho,7,Katari Siddho/g1574,train
+Original_Images/Katari Siddho/processed_S20250323_0199.jpg,Katari Siddho,7,Katari Siddho/g1575,val
+Original_Images/Katari Siddho/processed_S20250323_0200.jpg,Katari Siddho,7,Katari Siddho/g1576,train
+Original_Images/Katari Siddho/processed_S20250323_0201.jpg,Katari Siddho,7,Katari Siddho/g1577,test
+Original_Images/Katari Siddho/processed_S20250323_0215.jpg,Katari Siddho,7,Katari Siddho/g1578,train
+Original_Images/Katari Siddho/processed_S20250323_0216.jpg,Katari Siddho,7,Katari Siddho/g1579,train
+Original_Images/Katari Siddho/processed_S20250323_0217.jpg,Katari Siddho,7,Katari Siddho/g1580,test
+Original_Images/Katari Siddho/processed_S20250323_0218.jpg,Katari Siddho,7,Katari Siddho/g1581,train
+Original_Images/Katari Siddho/processed_S20250323_0219.jpg,Katari Siddho,7,Katari Siddho/g1582,train
+Original_Images/Katari Siddho/processed_S20250323_0220.jpg,Katari Siddho,7,Katari Siddho/g1583,train
+Original_Images/Katari Siddho/processed_S20250323_0221.jpg,Katari Siddho,7,Katari Siddho/g1584,val
+Original_Images/Katari Siddho/processed_S20250323_0222.jpg,Katari Siddho,7,Katari Siddho/g1585,train
+Original_Images/Katari Siddho/processed_S20250323_0223.jpg,Katari Siddho,7,Katari Siddho/g1586,train
+Original_Images/Katari Siddho/processed_S20250323_0224.jpg,Katari Siddho,7,Katari Siddho/g1587,test
+Original_Images/Katari Siddho/processed_S20250323_0225.jpg,Katari Siddho,7,Katari Siddho/g1588,val
+Original_Images/Katari Siddho/processed_S20250323_0226.jpg,Katari Siddho,7,Katari Siddho/g1589,val
+Original_Images/Katari Siddho/processed_S20250323_0227.jpg,Katari Siddho,7,Katari Siddho/g1590,train
+Original_Images/Katari Siddho/processed_S20250323_0228.jpg,Katari Siddho,7,Katari Siddho/g1591,train
+Original_Images/Katari Siddho/processed_S20250323_0229.jpg,Katari Siddho,7,Katari Siddho/g1592,train
+Original_Images/Katari Siddho/processed_S20250323_0230.jpg,Katari Siddho,7,Katari Siddho/g1593,train
+Original_Images/Katari Siddho/processed_S20250323_0231.jpg,Katari Siddho,7,Katari Siddho/g1594,test
+Original_Images/Katari Siddho/processed_S20250323_0232.jpg,Katari Siddho,7,Katari Siddho/g1595,test
+Original_Images/Katari Siddho/processed_S20250323_0233.jpg,Katari Siddho,7,Katari Siddho/g1596,train
+Original_Images/Katari Siddho/processed_S20250323_0234.jpg,Katari Siddho,7,Katari Siddho/g1597,val
+Original_Images/Miniket/processed_S20250423_0001.jpg,Miniket,8,Miniket/g1598,train
+Original_Images/Miniket/processed_S20250423_0002.jpg,Miniket,8,Miniket/g1599,train
+Original_Images/Miniket/processed_S20250423_0003.jpg,Miniket,8,Miniket/g1600,train
+Original_Images/Miniket/processed_S20250423_0004.jpg,Miniket,8,Miniket/g1601,train
+Original_Images/Miniket/processed_S20250423_0005.jpg,Miniket,8,Miniket/g1602,test
+Original_Images/Miniket/processed_S20250423_0006.jpg,Miniket,8,Miniket/g1603,val
+Original_Images/Miniket/processed_S20250423_0007.jpg,Miniket,8,Miniket/g1604,train
+Original_Images/Miniket/processed_S20250423_0008.jpg,Miniket,8,Miniket/g1605,train
+Original_Images/Miniket/processed_S20250423_0009.jpg,Miniket,8,Miniket/g1606,val
+Original_Images/Miniket/processed_S20250423_0010.jpg,Miniket,8,Miniket/g1607,test
+Original_Images/Miniket/processed_S20250423_0011.jpg,Miniket,8,Miniket/g1608,val
+Original_Images/Miniket/processed_S20250423_0012.jpg,Miniket,8,Miniket/g1609,train
+Original_Images/Miniket/processed_S20250423_0013.jpg,Miniket,8,Miniket/g1610,train
+Original_Images/Miniket/processed_S20250423_0014.jpg,Miniket,8,Miniket/g1611,train
+Original_Images/Miniket/processed_S20250423_0015.jpg,Miniket,8,Miniket/g1612,test
+Original_Images/Miniket/processed_S20250423_0016.jpg,Miniket,8,Miniket/g1613,train
+Original_Images/Miniket/processed_S20250423_0017.jpg,Miniket,8,Miniket/g1614,test
+Original_Images/Miniket/processed_S20250423_0018.jpg,Miniket,8,Miniket/g1615,train
+Original_Images/Miniket/processed_S20250423_0019.jpg,Miniket,8,Miniket/g1616,train
+Original_Images/Miniket/processed_S20250423_0020.jpg,Miniket,8,Miniket/g1617,train
+Original_Images/Miniket/processed_S20250423_0021.jpg,Miniket,8,Miniket/g1618,train
+Original_Images/Miniket/processed_S20250423_0022.jpg,Miniket,8,Miniket/g1619,test
+Original_Images/Miniket/processed_S20250423_0023.jpg,Miniket,8,Miniket/g1620,val
+Original_Images/Miniket/processed_S20250423_0024.jpg,Miniket,8,Miniket/g1621,val
+Original_Images/Miniket/processed_S20250423_0025.jpg,Miniket,8,Miniket/g1622,train
+Original_Images/Miniket/processed_S20250423_0026.jpg,Miniket,8,Miniket/g1623,train
+Original_Images/Miniket/processed_S20250423_0027.jpg,Miniket,8,Miniket/g1624,train
+Original_Images/Miniket/processed_S20250423_0028.jpg,Miniket,8,Miniket/g1625,train
+Original_Images/Miniket/processed_S20250423_0029.jpg,Miniket,8,Miniket/g1626,val
+Original_Images/Miniket/processed_S20250423_0030.jpg,Miniket,8,Miniket/g1627,test
+Original_Images/Miniket/processed_S20250423_0031.jpg,Miniket,8,Miniket/g1628,train
+Original_Images/Miniket/processed_S20250423_0032.jpg,Miniket,8,Miniket/g1629,train
+Original_Images/Miniket/processed_S20250423_0033.jpg,Miniket,8,Miniket/g1630,train
+Original_Images/Miniket/processed_S20250423_0034.jpg,Miniket,8,Miniket/g1631,test
+Original_Images/Miniket/processed_S20250423_0035.jpg,Miniket,8,Miniket/g1632,train
+Original_Images/Miniket/processed_S20250423_0036.jpg,Miniket,8,Miniket/g1633,train
+Original_Images/Miniket/processed_S20250423_0037.jpg,Miniket,8,Miniket/g1634,val
+Original_Images/Miniket/processed_S20250423_0038.jpg,Miniket,8,Miniket/g1635,train
+Original_Images/Miniket/processed_S20250423_0039.jpg,Miniket,8,Miniket/g1636,test
+Original_Images/Miniket/processed_S20250423_0040.jpg,Miniket,8,Miniket/g1637,train
+Original_Images/Miniket/processed_S20250423_0041.jpg,Miniket,8,Miniket/g1638,val
+Original_Images/Miniket/processed_S20250423_0042.jpg,Miniket,8,Miniket/g1639,train
+Original_Images/Miniket/processed_S20250423_0043.jpg,Miniket,8,Miniket/g1640,train
+Original_Images/Miniket/processed_S20250423_0044.jpg,Miniket,8,Miniket/g1641,train
+Original_Images/Miniket/processed_S20250423_0045.jpg,Miniket,8,Miniket/g1642,val
+Original_Images/Miniket/processed_S20250423_0046.jpg,Miniket,8,Miniket/g1643,test
+Original_Images/Miniket/processed_S20250423_0047.jpg,Miniket,8,Miniket/g1644,train
+Original_Images/Miniket/processed_S20250423_0048.jpg,Miniket,8,Miniket/g1645,train
+Original_Images/Miniket/processed_S20250423_0049.jpg,Miniket,8,Miniket/g1646,train
+Original_Images/Miniket/processed_S20250423_0050.jpg,Miniket,8,Miniket/g1647,test
+Original_Images/Miniket/processed_S20250423_0051.jpg,Miniket,8,Miniket/g1648,val
+Original_Images/Miniket/processed_S20250423_0052.jpg,Miniket,8,Miniket/g1649,val
+Original_Images/Miniket/processed_S20250423_0053.jpg,Miniket,8,Miniket/g1650,train
+Original_Images/Miniket/processed_S20250423_0054.jpg,Miniket,8,Miniket/g1651,train
+Original_Images/Miniket/processed_S20250423_0055.jpg,Miniket,8,Miniket/g1652,train
+Original_Images/Miniket/processed_S20250423_0056.jpg,Miniket,8,Miniket/g1653,train
+Original_Images/Miniket/processed_S20250423_0057.jpg,Miniket,8,Miniket/g1654,train
+Original_Images/Miniket/processed_S20250423_0058.jpg,Miniket,8,Miniket/g1655,test
+Original_Images/Miniket/processed_S20250423_0059.jpg,Miniket,8,Miniket/g1656,val
+Original_Images/Miniket/processed_S20250423_0060.jpg,Miniket,8,Miniket/g1657,train
+Original_Images/Miniket/processed_S20250423_0061.jpg,Miniket,8,Miniket/g1658,test
+Original_Images/Miniket/processed_S20250423_0062.jpg,Miniket,8,Miniket/g1659,train
+Original_Images/Miniket/processed_S20250423_0063.jpg,Miniket,8,Miniket/g1660,train
+Original_Images/Miniket/processed_S20250423_0064.jpg,Miniket,8,Miniket/g1661,train
+Original_Images/Miniket/processed_S20250423_0065.jpg,Miniket,8,Miniket/g1662,train
+Original_Images/Miniket/processed_S20250423_0066.jpg,Miniket,8,Miniket/g1663,test
+Original_Images/Miniket/processed_S20250423_0067.jpg,Miniket,8,Miniket/g1664,val
+Original_Images/Miniket/processed_S20250423_0068.jpg,Miniket,8,Miniket/g1665,train
+Original_Images/Miniket/processed_S20250423_0069.jpg,Miniket,8,Miniket/g1666,train
+Original_Images/Miniket/processed_S20250423_0070.jpg,Miniket,8,Miniket/g1667,train
+Original_Images/Miniket/processed_S20250423_0071.jpg,Miniket,8,Miniket/g1668,test
+Original_Images/Miniket/processed_S20250423_0072.jpg,Miniket,8,Miniket/g1669,train
+Original_Images/Miniket/processed_S20250423_0073.jpg,Miniket,8,Miniket/g1670,val
+Original_Images/Miniket/processed_S20250423_0074.jpg,Miniket,8,Miniket/g1671,train
+Original_Images/Miniket/processed_S20250423_0075.jpg,Miniket,8,Miniket/g1672,train
+Original_Images/Miniket/processed_S20250423_0076.jpg,Miniket,8,Miniket/g1673,test
+Original_Images/Miniket/processed_S20250423_0077.jpg,Miniket,8,Miniket/g1674,val
+Original_Images/Miniket/processed_S20250423_0078.jpg,Miniket,8,Miniket/g1675,test
+Original_Images/Miniket/processed_S20250423_0079.jpg,Miniket,8,Miniket/g1676,train
+Original_Images/Miniket/processed_S20250423_0080.jpg,Miniket,8,Miniket/g1677,train
+Original_Images/Miniket/processed_S20250423_0081.jpg,Miniket,8,Miniket/g1678,val
+Original_Images/Miniket/processed_S20250423_0082.jpg,Miniket,8,Miniket/g1679,train
+Original_Images/Miniket/processed_S20250423_0083.jpg,Miniket,8,Miniket/g1680,train
+Original_Images/Miniket/processed_S20250423_0084.jpg,Miniket,8,Miniket/g1681,val
+Original_Images/Miniket/processed_S20250423_0085.jpg,Miniket,8,Miniket/g1682,train
+Original_Images/Miniket/processed_S20250423_0086.jpg,Miniket,8,Miniket/g1683,test
+Original_Images/Miniket/processed_S20250423_0087.jpg,Miniket,8,Miniket/g1684,train
+Original_Images/Miniket/processed_S20250423_0088.jpg,Miniket,8,Miniket/g1685,train
+Original_Images/Miniket/processed_S20250423_0089.jpg,Miniket,8,Miniket/g1686,train
+Original_Images/Miniket/processed_S20250423_0090.jpg,Miniket,8,Miniket/g1687,val
+Original_Images/Miniket/processed_S20250423_0091.jpg,Miniket,8,Miniket/g1688,test
+Original_Images/Miniket/processed_S20250423_0092.jpg,Miniket,8,Miniket/g1689,train
+Original_Images/Miniket/processed_S20250423_0093.jpg,Miniket,8,Miniket/g1690,train
+Original_Images/Miniket/processed_S20250423_0094.jpg,Miniket,8,Miniket/g1691,val
+Original_Images/Miniket/processed_S20250423_0095.jpg,Miniket,8,Miniket/g1692,train
+Original_Images/Miniket/processed_S20250423_0096.jpg,Miniket,8,Miniket/g1693,train
+Original_Images/Miniket/processed_S20250423_0097.jpg,Miniket,8,Miniket/g1694,test
+Original_Images/Miniket/processed_S20250423_0098.jpg,Miniket,8,Miniket/g1695,train
+Original_Images/Miniket/processed_S20250423_0099.jpg,Miniket,8,Miniket/g1696,train
+Original_Images/Miniket/processed_S20250423_0100.jpg,Miniket,8,Miniket/g1697,val
+Original_Images/Miniket/processed_S20250423_0101.jpg,Miniket,8,Miniket/g1698,test
+Original_Images/Miniket/processed_S20250423_0102.jpg,Miniket,8,Miniket/g1699,train
+Original_Images/Miniket/processed_S20250423_0103.jpg,Miniket,8,Miniket/g1700,train
+Original_Images/Miniket/processed_S20250423_0104.jpg,Miniket,8,Miniket/g1701,train
+Original_Images/Miniket/processed_S20250423_0105.jpg,Miniket,8,Miniket/g1702,train
+Original_Images/Miniket/processed_S20250423_0106.jpg,Miniket,8,Miniket/g1703,test
+Original_Images/Miniket/processed_S20250423_0107.jpg,Miniket,8,Miniket/g1704,val
+Original_Images/Miniket/processed_S20250423_0108.jpg,Miniket,8,Miniket/g1705,val
+Original_Images/Miniket/processed_S20250423_0109.jpg,Miniket,8,Miniket/g1706,train
+Original_Images/Miniket/processed_S20250423_0110.jpg,Miniket,8,Miniket/g1707,train
+Original_Images/Miniket/processed_S20250423_0111.jpg,Miniket,8,Miniket/g1708,test
+Original_Images/Miniket/processed_S20250423_0112.jpg,Miniket,8,Miniket/g1709,train
+Original_Images/Miniket/processed_S20250423_0113.jpg,Miniket,8,Miniket/g1710,train
+Original_Images/Miniket/processed_S20250423_0114.jpg,Miniket,8,Miniket/g1711,test
+Original_Images/Miniket/processed_S20250423_0115.jpg,Miniket,8,Miniket/g1712,train
+Original_Images/Miniket/processed_S20250423_0116.jpg,Miniket,8,Miniket/g1713,val
+Original_Images/Miniket/processed_S20250423_0117.jpg,Miniket,8,Miniket/g1714,train
+Original_Images/Miniket/processed_S20250423_0118.jpg,Miniket,8,Miniket/g1715,train
+Original_Images/Miniket/processed_S20250423_0119.jpg,Miniket,8,Miniket/g1716,val
+Original_Images/Miniket/processed_S20250423_0120.jpg,Miniket,8,Miniket/g1717,test
+Original_Images/Miniket/processed_S20250423_0121.jpg,Miniket,8,Miniket/g1718,val
+Original_Images/Miniket/processed_S20250423_0122.jpg,Miniket,8,Miniket/g1719,train
+Original_Images/Miniket/processed_S20250423_0123.jpg,Miniket,8,Miniket/g1720,train
+Original_Images/Miniket/processed_S20250423_0124.jpg,Miniket,8,Miniket/g1721,train
+Original_Images/Miniket/processed_S20250423_0125.jpg,Miniket,8,Miniket/g1722,train
+Original_Images/Miniket/processed_S20250423_0126.jpg,Miniket,8,Miniket/g1723,test
+Original_Images/Miniket/processed_S20250423_0127.jpg,Miniket,8,Miniket/g1724,train
+Original_Images/Miniket/processed_S20250423_0128.jpg,Miniket,8,Miniket/g1725,val
+Original_Images/Miniket/processed_S20250423_0129.jpg,Miniket,8,Miniket/g1726,train
+Original_Images/Miniket/processed_S20250423_0130.jpg,Miniket,8,Miniket/g1727,train
+Original_Images/Miniket/processed_S20250423_0131.jpg,Miniket,8,Miniket/g1728,train
+Original_Images/Miniket/processed_S20250423_0132.jpg,Miniket,8,Miniket/g1729,val
+Original_Images/Miniket/processed_S20250423_0133.jpg,Miniket,8,Miniket/g1730,test
+Original_Images/Miniket/processed_S20250423_0134.jpg,Miniket,8,Miniket/g1731,val
+Original_Images/Miniket/processed_S20250423_0135.jpg,Miniket,8,Miniket/g1732,train
+Original_Images/Miniket/processed_S20250423_0136.jpg,Miniket,8,Miniket/g1733,train
+Original_Images/Miniket/processed_S20250423_0137.jpg,Miniket,8,Miniket/g1734,test
+Original_Images/Miniket/processed_S20250423_0138.jpg,Miniket,8,Miniket/g1735,train
+Original_Images/Miniket/processed_S20250423_0139.jpg,Miniket,8,Miniket/g1736,train
+Original_Images/Miniket/processed_S20250423_0140.jpg,Miniket,8,Miniket/g1737,train
+Original_Images/Miniket/processed_S20250423_0141.jpg,Miniket,8,Miniket/g1738,test
+Original_Images/Miniket/processed_S20250423_0142.jpg,Miniket,8,Miniket/g1739,train
+Original_Images/Miniket/processed_S20250423_0143.jpg,Miniket,8,Miniket/g1740,train
+Original_Images/Miniket/processed_S20250423_0144.jpg,Miniket,8,Miniket/g1741,train
+Original_Images/Miniket/processed_S20250423_0145.jpg,Miniket,8,Miniket/g1742,val
+Original_Images/Miniket/processed_S20250423_0146.jpg,Miniket,8,Miniket/g1743,train
+Original_Images/Miniket/processed_S20250423_0147.jpg,Miniket,8,Miniket/g1744,train
+Original_Images/Miniket/processed_S20250423_0148.jpg,Miniket,8,Miniket/g1745,test
+Original_Images/Miniket/processed_S20250423_0149.jpg,Miniket,8,Miniket/g1746,val
+Original_Images/Miniket/processed_S20250423_0150.jpg,Miniket,8,Miniket/g1747,train
+Original_Images/Miniket/processed_S20250423_0151.jpg,Miniket,8,Miniket/g1748,train
+Original_Images/Miniket/processed_S20250423_0152.jpg,Miniket,8,Miniket/g1749,train
+Original_Images/Miniket/processed_S20250423_0153.jpg,Miniket,8,Miniket/g1750,val
+Original_Images/Miniket/processed_S20250423_0154.jpg,Miniket,8,Miniket/g1751,test
+Original_Images/Miniket/processed_S20250423_0155.jpg,Miniket,8,Miniket/g1752,train
+Original_Images/Miniket/processed_S20250423_0156.jpg,Miniket,8,Miniket/g1753,train
+Original_Images/Miniket/processed_S20250423_0157.jpg,Miniket,8,Miniket/g1754,test
+Original_Images/Miniket/processed_S20250423_0158.jpg,Miniket,8,Miniket/g1755,train
+Original_Images/Miniket/processed_S20250423_0159.jpg,Miniket,8,Miniket/g1756,train
+Original_Images/Miniket/processed_S20250423_0160.jpg,Miniket,8,Miniket/g1757,train
+Original_Images/Miniket/processed_S20250423_0161.jpg,Miniket,8,Miniket/g1758,test
+Original_Images/Miniket/processed_S20250423_0162.jpg,Miniket,8,Miniket/g1759,val
+Original_Images/Miniket/processed_S20250423_0163.jpg,Miniket,8,Miniket/g1760,train
+Original_Images/Miniket/processed_S20250423_0164.jpg,Miniket,8,Miniket/g1761,val
+Original_Images/Miniket/processed_S20250423_0165.jpg,Miniket,8,Miniket/g1762,train
+Original_Images/Miniket/processed_S20250423_0166.jpg,Miniket,8,Miniket/g1763,test
+Original_Images/Miniket/processed_S20250423_0167.jpg,Miniket,8,Miniket/g1764,train
+Original_Images/Miniket/processed_S20250423_0168.jpg,Miniket,8,Miniket/g1765,train
+Original_Images/Miniket/processed_S20250423_0169.jpg,Miniket,8,Miniket/g1766,val
+Original_Images/Miniket/processed_S20250423_0170.jpg,Miniket,8,Miniket/g1767,test
+Original_Images/Miniket/processed_S20250423_0171.jpg,Miniket,8,Miniket/g1768,train
+Original_Images/Miniket/processed_S20250423_0172.jpg,Miniket,8,Miniket/g1769,train
+Original_Images/Miniket/processed_S20250423_0173.jpg,Miniket,8,Miniket/g1770,val
+Original_Images/Miniket/processed_S20250423_0174.jpg,Miniket,8,Miniket/g1771,train
+Original_Images/Miniket/processed_S20250423_0175.jpg,Miniket,8,Miniket/g1772,train
+Original_Images/Miniket/processed_S20250423_0176.jpg,Miniket,8,Miniket/g1773,test
+Original_Images/Miniket/processed_S20250423_0177.jpg,Miniket,8,Miniket/g1774,train
+Original_Images/Miniket/processed_S20250423_0178.jpg,Miniket,8,Miniket/g1775,train
+Original_Images/Miniket/processed_S20250423_0179.jpg,Miniket,8,Miniket/g1776,test
+Original_Images/Miniket/processed_S20250423_0180.jpg,Miniket,8,Miniket/g1777,val
+Original_Images/Miniket/processed_S20250423_0181.jpg,Miniket,8,Miniket/g1778,train
+Original_Images/Miniket/processed_S20250423_0182.jpg,Miniket,8,Miniket/g1779,train
+Original_Images/Miniket/processed_S20250423_0183.jpg,Miniket,8,Miniket/g1780,train
+Original_Images/Miniket/processed_S20250423_0184.jpg,Miniket,8,Miniket/g1781,train
+Original_Images/Miniket/processed_S20250423_0185.jpg,Miniket,8,Miniket/g1782,train
+Original_Images/Miniket/processed_S20250423_0186.jpg,Miniket,8,Miniket/g1783,val
+Original_Images/Miniket/processed_S20250423_0187.jpg,Miniket,8,Miniket/g1784,test
+Original_Images/Miniket/processed_S20250423_0188.jpg,Miniket,8,Miniket/g1785,test
+Original_Images/Miniket/processed_S20250423_0189.jpg,Miniket,8,Miniket/g1786,train
+Original_Images/Miniket/processed_S20250423_0190.jpg,Miniket,8,Miniket/g1787,train
+Original_Images/Miniket/processed_S20250423_0191.jpg,Miniket,8,Miniket/g1788,val
+Original_Images/Miniket/processed_S20250423_0192.jpg,Miniket,8,Miniket/g1789,train
+Original_Images/Miniket/processed_S20250423_0198.jpg,Miniket,8,Miniket/g1790,train
+Original_Images/Miniket/processed_S20250423_0199.jpg,Miniket,8,Miniket/g1791,val
+Original_Images/Miniket/processed_S20250423_0200.jpg,Miniket,8,Miniket/g1792,train
+Original_Images/Miniket/processed_S20250423_0201.jpg,Miniket,8,Miniket/g1793,train
+Original_Images/Miniket/processed_S20250423_0202.jpg,Miniket,8,Miniket/g1794,test
+Original_Images/Miniket/processed_S20250423_0203.jpg,Miniket,8,Miniket/g1795,train
+Original_Images/Miniket/processed_S20250423_0204.jpg,Miniket,8,Miniket/g1796,train
+Original_Images/Miniket/processed_S20250423_0205.jpg,Miniket,8,Miniket/g1797,test
+Original_Images/Swarna/processed_S20250322_0001.jpg,Swarna,9,Swarna/g1798,val
+Original_Images/Swarna/processed_S20250322_0002.jpg,Swarna,9,Swarna/g1799,train
+Original_Images/Swarna/processed_S20250322_0003.jpg,Swarna,9,Swarna/g1800,train
+Original_Images/Swarna/processed_S20250322_0004.jpg,Swarna,9,Swarna/g1801,train
+Original_Images/Swarna/processed_S20250322_0005.jpg,Swarna,9,Swarna/g1802,val
+Original_Images/Swarna/processed_S20250322_0006.jpg,Swarna,9,Swarna/g1803,test
+Original_Images/Swarna/processed_S20250322_0007.jpg,Swarna,9,Swarna/g1804,train
+Original_Images/Swarna/processed_S20250322_0008.jpg,Swarna,9,Swarna/g1805,train
+Original_Images/Swarna/processed_S20250322_0009.jpg,Swarna,9,Swarna/g1806,val
+Original_Images/Swarna/processed_S20250322_0010.jpg,Swarna,9,Swarna/g1807,train
+Original_Images/Swarna/processed_S20250322_0011.jpg,Swarna,9,Swarna/g1808,train
+Original_Images/Swarna/processed_S20250322_0012.jpg,Swarna,9,Swarna/g1809,test
+Original_Images/Swarna/processed_S20250322_0013.jpg,Swarna,9,Swarna/g1810,train
+Original_Images/Swarna/processed_S20250322_0014.jpg,Swarna,9,Swarna/g1811,val
+Original_Images/Swarna/processed_S20250322_0015.jpg,Swarna,9,Swarna/g1812,train
+Original_Images/Swarna/processed_S20250322_0016.jpg,Swarna,9,Swarna/g1813,train
+Original_Images/Swarna/processed_S20250322_0017.jpg,Swarna,9,Swarna/g1814,test
+Original_Images/Swarna/processed_S20250322_0018.jpg,Swarna,9,Swarna/g1815,train
+Original_Images/Swarna/processed_S20250322_0019.jpg,Swarna,9,Swarna/g1816,val
+Original_Images/Swarna/processed_S20250322_0020.jpg,Swarna,9,Swarna/g1817,train
+Original_Images/Swarna/processed_S20250322_0021.jpg,Swarna,9,Swarna/g1818,train
+Original_Images/Swarna/processed_S20250322_0022.jpg,Swarna,9,Swarna/g1819,val
+Original_Images/Swarna/processed_S20250322_0023.jpg,Swarna,9,Swarna/g1820,train
+Original_Images/Swarna/processed_S20250322_0024.jpg,Swarna,9,Swarna/g1821,test
+Original_Images/Swarna/processed_S20250322_0025.jpg,Swarna,9,Swarna/g1822,train
+Original_Images/Swarna/processed_S20250322_0026.jpg,Swarna,9,Swarna/g1823,train
+Original_Images/Swarna/processed_S20250322_0027.jpg,Swarna,9,Swarna/g1824,test
+Original_Images/Swarna/processed_S20250322_0028.jpg,Swarna,9,Swarna/g1825,train
+Original_Images/Swarna/processed_S20250322_0029.jpg,Swarna,9,Swarna/g1826,val
+Original_Images/Swarna/processed_S20250322_0030.jpg,Swarna,9,Swarna/g1827,test
+Original_Images/Swarna/processed_S20250322_0031.jpg,Swarna,9,Swarna/g1828,train
+Original_Images/Swarna/processed_S20250322_0032.jpg,Swarna,9,Swarna/g1829,val
+Original_Images/Swarna/processed_S20250322_0033.jpg,Swarna,9,Swarna/g1830,train
+Original_Images/Swarna/processed_S20250322_0034.jpg,Swarna,9,Swarna/g1831,train
+Original_Images/Swarna/processed_S20250322_0035.jpg,Swarna,9,Swarna/g1832,train
+Original_Images/Swarna/processed_S20250322_0036.jpg,Swarna,9,Swarna/g1833,train
+Original_Images/Swarna/processed_S20250322_0037.jpg,Swarna,9,Swarna/g1834,test
+Original_Images/Swarna/processed_S20250322_0038.jpg,Swarna,9,Swarna/g1835,train
+Original_Images/Swarna/processed_S20250322_0039.jpg,Swarna,9,Swarna/g1836,train
+Original_Images/Swarna/processed_S20250322_0040.jpg,Swarna,9,Swarna/g1837,val
+Original_Images/Swarna/processed_S20250322_0041.jpg,Swarna,9,Swarna/g1838,train
+Original_Images/Swarna/processed_S20250322_0042.jpg,Swarna,9,Swarna/g1839,test
+Original_Images/Swarna/processed_S20250322_0043.jpg,Swarna,9,Swarna/g1840,train
+Original_Images/Swarna/processed_S20250322_0044.jpg,Swarna,9,Swarna/g1841,train
+Original_Images/Swarna/processed_S20250322_0045.jpg,Swarna,9,Swarna/g1842,train
+Original_Images/Swarna/processed_S20250322_0046.jpg,Swarna,9,Swarna/g1843,test
+Original_Images/Swarna/processed_S20250322_0047.jpg,Swarna,9,Swarna/g1844,val
+Original_Images/Swarna/processed_S20250322_0048.jpg,Swarna,9,Swarna/g1845,train
+Original_Images/Swarna/processed_S20250322_0049.jpg,Swarna,9,Swarna/g1846,train
+Original_Images/Swarna/processed_S20250322_0050.jpg,Swarna,9,Swarna/g1847,val
+Original_Images/Swarna/processed_S20250322_0051.jpg,Swarna,9,Swarna/g1848,test
+Original_Images/Swarna/processed_S20250322_0052.jpg,Swarna,9,Swarna/g1849,train
+Original_Images/Swarna/processed_S20250322_0053.jpg,Swarna,9,Swarna/g1850,train
+Original_Images/Swarna/processed_S20250322_0054.jpg,Swarna,9,Swarna/g1851,val
+Original_Images/Swarna/processed_S20250322_0055.jpg,Swarna,9,Swarna/g1852,val
+Original_Images/Swarna/processed_S20250322_0056.jpg,Swarna,9,Swarna/g1853,test
+Original_Images/Swarna/processed_S20250322_0057.jpg,Swarna,9,Swarna/g1854,train
+Original_Images/Swarna/processed_S20250322_0058.jpg,Swarna,9,Swarna/g1855,test
+Original_Images/Swarna/processed_S20250322_0059.jpg,Swarna,9,Swarna/g1856,train
+Original_Images/Swarna/processed_S20250322_0060.jpg,Swarna,9,Swarna/g1857,train
+Original_Images/Swarna/processed_S20250322_0061.jpg,Swarna,9,Swarna/g1858,train
+Original_Images/Swarna/processed_S20250322_0062.jpg,Swarna,9,Swarna/g1859,train
+Original_Images/Swarna/processed_S20250322_0063.jpg,Swarna,9,Swarna/g1860,train
+Original_Images/Swarna/processed_S20250322_0064.jpg,Swarna,9,Swarna/g1861,train
+Original_Images/Swarna/processed_S20250322_0065.jpg,Swarna,9,Swarna/g1862,train
+Original_Images/Swarna/processed_S20250322_0066.jpg,Swarna,9,Swarna/g1863,val
+Original_Images/Swarna/processed_S20250322_0067.jpg,Swarna,9,Swarna/g1864,test
+Original_Images/Swarna/processed_S20250322_0068.jpg,Swarna,9,Swarna/g1865,train
+Original_Images/Swarna/processed_S20250322_0069.jpg,Swarna,9,Swarna/g1866,val
+Original_Images/Swarna/processed_S20250322_0070.jpg,Swarna,9,Swarna/g1867,test
+Original_Images/Swarna/processed_S20250322_0071.jpg,Swarna,9,Swarna/g1868,train
+Original_Images/Swarna/processed_S20250322_0072.jpg,Swarna,9,Swarna/g1869,train
+Original_Images/Swarna/processed_S20250322_0073.jpg,Swarna,9,Swarna/g1870,val
+Original_Images/Swarna/processed_S20250322_0074.jpg,Swarna,9,Swarna/g1871,train
+Original_Images/Swarna/processed_S20250322_0075.jpg,Swarna,9,Swarna/g1872,train
+Original_Images/Swarna/processed_S20250322_0076.jpg,Swarna,9,Swarna/g1873,val
+Original_Images/Swarna/processed_S20250322_0077.jpg,Swarna,9,Swarna/g1874,train
+Original_Images/Swarna/processed_S20250322_0078.jpg,Swarna,9,Swarna/g1875,train
+Original_Images/Swarna/processed_S20250322_0079.jpg,Swarna,9,Swarna/g1876,test
+Original_Images/Swarna/processed_S20250322_0080.jpg,Swarna,9,Swarna/g1877,train
+Original_Images/Swarna/processed_S20250322_0081.jpg,Swarna,9,Swarna/g1878,test
+Original_Images/Swarna/processed_S20250322_0082.jpg,Swarna,9,Swarna/g1879,val
+Original_Images/Swarna/processed_S20250322_0083.jpg,Swarna,9,Swarna/g1880,train
+Original_Images/Swarna/processed_S20250322_0084.jpg,Swarna,9,Swarna/g1881,train
+Original_Images/Swarna/processed_S20250322_0085.jpg,Swarna,9,Swarna/g1882,train
+Original_Images/Swarna/processed_S20250322_0086.jpg,Swarna,9,Swarna/g1883,train
+Original_Images/Swarna/processed_S20250322_0087.jpg,Swarna,9,Swarna/g1884,train
+Original_Images/Swarna/processed_S20250322_0088.jpg,Swarna,9,Swarna/g1885,test
+Original_Images/Swarna/processed_S20250322_0089.jpg,Swarna,9,Swarna/g1886,train
+Original_Images/Swarna/processed_S20250322_0090.jpg,Swarna,9,Swarna/g1887,val
+Original_Images/Swarna/processed_S20250322_0091.jpg,Swarna,9,Swarna/g1888,train
+Original_Images/Swarna/processed_S20250322_0092.jpg,Swarna,9,Swarna/g1889,test
+Original_Images/Swarna/processed_S20250322_0093.jpg,Swarna,9,Swarna/g1890,train
+Original_Images/Swarna/processed_S20250322_0094.jpg,Swarna,9,Swarna/g1891,train
+Original_Images/Swarna/processed_S20250322_0095.jpg,Swarna,9,Swarna/g1892,test
+Original_Images/Swarna/processed_S20250322_0096.jpg,Swarna,9,Swarna/g1893,val
+Original_Images/Swarna/processed_S20250322_0097.jpg,Swarna,9,Swarna/g1894,train
+Original_Images/Swarna/processed_S20250322_0098.jpg,Swarna,9,Swarna/g1895,train
+Original_Images/Swarna/processed_S20250322_0099.jpg,Swarna,9,Swarna/g1896,val
+Original_Images/Swarna/processed_S20250322_0100.jpg,Swarna,9,Swarna/g1897,train
+Original_Images/Swarna/processed_S20250322_0101.jpg,Swarna,9,Swarna/g1898,train
+Original_Images/Swarna/processed_S20250322_0102.jpg,Swarna,9,Swarna/g1899,test
+Original_Images/Swarna/processed_S20250322_0103.jpg,Swarna,9,Swarna/g1900,val
+Original_Images/Swarna/processed_S20250322_0104.jpg,Swarna,9,Swarna/g1901,train
+Original_Images/Swarna/processed_S20250322_0105.jpg,Swarna,9,Swarna/g1902,val
+Original_Images/Swarna/processed_S20250322_0106.jpg,Swarna,9,Swarna/g1903,test
+Original_Images/Swarna/processed_S20250322_0107.jpg,Swarna,9,Swarna/g1904,train
+Original_Images/Swarna/processed_S20250322_0108.jpg,Swarna,9,Swarna/g1905,train
+Original_Images/Swarna/processed_S20250322_0109.jpg,Swarna,9,Swarna/g1906,train
+Original_Images/Swarna/processed_S20250322_0110.jpg,Swarna,9,Swarna/g1907,test
+Original_Images/Swarna/processed_S20250322_0111.jpg,Swarna,9,Swarna/g1908,train
+Original_Images/Swarna/processed_S20250322_0112.jpg,Swarna,9,Swarna/g1909,train
+Original_Images/Swarna/processed_S20250322_0113.jpg,Swarna,9,Swarna/g1910,train
+Original_Images/Swarna/processed_S20250322_0114.jpg,Swarna,9,Swarna/g1911,train
+Original_Images/Swarna/processed_S20250322_0115.jpg,Swarna,9,Swarna/g1912,val
+Original_Images/Swarna/processed_S20250322_0116.jpg,Swarna,9,Swarna/g1913,train
+Original_Images/Swarna/processed_S20250322_0117.jpg,Swarna,9,Swarna/g1914,test
+Original_Images/Swarna/processed_S20250322_0118.jpg,Swarna,9,Swarna/g1915,train
+Original_Images/Swarna/processed_S20250322_0119.jpg,Swarna,9,Swarna/g1916,train
+Original_Images/Swarna/processed_S20250322_0120.jpg,Swarna,9,Swarna/g1917,val
+Original_Images/Swarna/processed_S20250322_0121.jpg,Swarna,9,Swarna/g1918,train
+Original_Images/Swarna/processed_S20250322_0122.jpg,Swarna,9,Swarna/g1919,test
+Original_Images/Swarna/processed_S20250322_0123.jpg,Swarna,9,Swarna/g1920,train
+Original_Images/Swarna/processed_S20250322_0124.jpg,Swarna,9,Swarna/g1921,train
+Original_Images/Swarna/processed_S20250322_0125.jpg,Swarna,9,Swarna/g1922,val
+Original_Images/Swarna/processed_S20250322_0126.jpg,Swarna,9,Swarna/g1923,test
+Original_Images/Swarna/processed_S20250322_0127.jpg,Swarna,9,Swarna/g1924,train
+Original_Images/Swarna/processed_S20250322_0128.jpg,Swarna,9,Swarna/g1925,test
+Original_Images/Swarna/processed_S20250322_0129.jpg,Swarna,9,Swarna/g1926,train
+Original_Images/Swarna/processed_S20250322_0130.jpg,Swarna,9,Swarna/g1927,val
+Original_Images/Swarna/processed_S20250322_0131.jpg,Swarna,9,Swarna/g1928,train
+Original_Images/Swarna/processed_S20250322_0132.jpg,Swarna,9,Swarna/g1929,val
+Original_Images/Swarna/processed_S20250322_0133.jpg,Swarna,9,Swarna/g1930,train
+Original_Images/Swarna/processed_S20250322_0134.jpg,Swarna,9,Swarna/g1931,train
+Original_Images/Swarna/processed_S20250322_0135.jpg,Swarna,9,Swarna/g1932,train
+Original_Images/Swarna/processed_S20250322_0136.jpg,Swarna,9,Swarna/g1933,val
+Original_Images/Swarna/processed_S20250322_0137.jpg,Swarna,9,Swarna/g1934,train
+Original_Images/Swarna/processed_S20250322_0138.jpg,Swarna,9,Swarna/g1935,test
+Original_Images/Swarna/processed_S20250322_0139.jpg,Swarna,9,Swarna/g1936,test
+Original_Images/Swarna/processed_S20250322_0140.jpg,Swarna,9,Swarna/g1937,train
+Original_Images/Swarna/processed_S20250322_0141.jpg,Swarna,9,Swarna/g1938,train
+Original_Images/Swarna/processed_S20250322_0142.jpg,Swarna,9,Swarna/g1939,train
+Original_Images/Swarna/processed_S20250322_0143.jpg,Swarna,9,Swarna/g1940,train
+Original_Images/Swarna/processed_S20250322_0144.jpg,Swarna,9,Swarna/g1941,train
+Original_Images/Swarna/processed_S20250322_0145.jpg,Swarna,9,Swarna/g1942,val
+Original_Images/Swarna/processed_S20250322_0146.jpg,Swarna,9,Swarna/g1943,train
+Original_Images/Swarna/processed_S20250322_0147.jpg,Swarna,9,Swarna/g1944,train
+Original_Images/Swarna/processed_S20250322_0148.jpg,Swarna,9,Swarna/g1945,test
+Original_Images/Swarna/processed_S20250322_0149.jpg,Swarna,9,Swarna/g1946,val
+Original_Images/Swarna/processed_S20250322_0150.jpg,Swarna,9,Swarna/g1947,train
+Original_Images/Swarna/processed_S20250322_0151.jpg,Swarna,9,Swarna/g1948,train
+Original_Images/Swarna/processed_S20250322_0152.jpg,Swarna,9,Swarna/g1949,train
+Original_Images/Swarna/processed_S20250322_0153.jpg,Swarna,9,Swarna/g1950,test
+Original_Images/Swarna/processed_S20250322_0154.jpg,Swarna,9,Swarna/g1951,train
+Original_Images/Swarna/processed_S20250322_0155.jpg,Swarna,9,Swarna/g1952,train
+Original_Images/Swarna/processed_S20250322_0156.jpg,Swarna,9,Swarna/g1953,test
+Original_Images/Swarna/processed_S20250322_0157.jpg,Swarna,9,Swarna/g1954,val
+Original_Images/Swarna/processed_S20250322_0158.jpg,Swarna,9,Swarna/g1955,train
+Original_Images/Swarna/processed_S20250322_0159.jpg,Swarna,9,Swarna/g1956,train
+Original_Images/Swarna/processed_S20250322_0160.jpg,Swarna,9,Swarna/g1957,test
+Original_Images/Swarna/processed_S20250322_0161.jpg,Swarna,9,Swarna/g1958,val
+Original_Images/Swarna/processed_S20250322_0162.jpg,Swarna,9,Swarna/g1959,train
+Original_Images/Swarna/processed_S20250322_0163.jpg,Swarna,9,Swarna/g1960,train
+Original_Images/Swarna/processed_S20250322_0164.jpg,Swarna,9,Swarna/g1961,train
+Original_Images/Swarna/processed_S20250322_0165.jpg,Swarna,9,Swarna/g1962,val
+Original_Images/Swarna/processed_S20250322_0166.jpg,Swarna,9,Swarna/g1963,train
+Original_Images/Swarna/processed_S20250322_0167.jpg,Swarna,9,Swarna/g1964,train
+Original_Images/Swarna/processed_S20250322_0168.jpg,Swarna,9,Swarna/g1965,test
+Original_Images/Swarna/processed_S20250322_0169.jpg,Swarna,9,Swarna/g1966,train
+Original_Images/Swarna/processed_S20250322_0170.jpg,Swarna,9,Swarna/g1967,val
+Original_Images/Swarna/processed_S20250322_0171.jpg,Swarna,9,Swarna/g1968,train
+Original_Images/Swarna/processed_S20250322_0172.jpg,Swarna,9,Swarna/g1969,test
+Original_Images/Swarna/processed_S20250322_0173.jpg,Swarna,9,Swarna/g1970,train
+Original_Images/Swarna/processed_S20250322_0174.jpg,Swarna,9,Swarna/g1971,train
+Original_Images/Swarna/processed_S20250322_0175.jpg,Swarna,9,Swarna/g1972,val
+Original_Images/Swarna/processed_S20250322_0176.jpg,Swarna,9,Swarna/g1973,test
+Original_Images/Swarna/processed_S20250322_0177.jpg,Swarna,9,Swarna/g1974,train
+Original_Images/Swarna/processed_S20250322_0178.jpg,Swarna,9,Swarna/g1975,train
+Original_Images/Swarna/processed_S20250322_0179.jpg,Swarna,9,Swarna/g1976,val
+Original_Images/Swarna/processed_S20250322_0180.jpg,Swarna,9,Swarna/g1977,train
+Original_Images/Swarna/processed_S20250322_0181.jpg,Swarna,9,Swarna/g1978,train
+Original_Images/Swarna/processed_S20250322_0182.jpg,Swarna,9,Swarna/g1979,test
+Original_Images/Swarna/processed_S20250322_0198.jpg,Swarna,9,Swarna/g1980,test
+Original_Images/Swarna/processed_S20250322_0199.jpg,Swarna,9,Swarna/g1981,train
+Original_Images/Swarna/processed_S20250322_0200.jpg,Swarna,9,Swarna/g1982,train
+Original_Images/Swarna/processed_S20250322_0201.jpg,Swarna,9,Swarna/g1983,val
+Original_Images/Swarna/processed_S20250322_0202.jpg,Swarna,9,Swarna/g1984,train
+Original_Images/Swarna/processed_S20250322_0203.jpg,Swarna,9,Swarna/g1985,test
+Original_Images/Swarna/processed_S20250322_0204.jpg,Swarna,9,Swarna/g1986,train
+Original_Images/Swarna/processed_S20250322_0205.jpg,Swarna,9,Swarna/g1987,train
+Original_Images/Swarna/processed_S20250322_0206.jpg,Swarna,9,Swarna/g1988,val
+Original_Images/Swarna/processed_S20250322_0207.jpg,Swarna,9,Swarna/g1989,train
+Original_Images/Swarna/processed_S20250322_0208.jpg,Swarna,9,Swarna/g1990,train
+Original_Images/Swarna/processed_S20250322_0209.jpg,Swarna,9,Swarna/g1991,train
+Original_Images/Swarna/processed_S20250322_0210.jpg,Swarna,9,Swarna/g1992,val
+Original_Images/Swarna/processed_S20250322_0211.jpg,Swarna,9,Swarna/g1993,test
+Original_Images/Swarna/processed_S20250322_0212.jpg,Swarna,9,Swarna/g1994,train
+Original_Images/Swarna/processed_S20250322_0213.jpg,Swarna,9,Swarna/g1995,val
+Original_Images/Swarna/processed_S20250322_0214.jpg,Swarna,9,Swarna/g1996,train
+Original_Images/Swarna/processed_S20250322_0215.jpg,Swarna,9,Swarna/g1997,train
